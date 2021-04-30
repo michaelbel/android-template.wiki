@@ -1,0 +1,68 @@
+KOTLIN QUESTIONS
+Features
+Lambda expressions - 
+Inline functions - 
+Extension functions - 
+Null-safety - 
+Smart casts - 
+String templates - 
+Properties - 
+Primary constructors - 
+First-class delegation - 
+Data classes - 
+Coroutines - 
+Sealed classes
+List & MutableList
+
+
+Keywords and operators
+https://kotlinlang.ru/docs/reference/keyword-reference.html
+
+break - завершает выполнение цикла
+continue - переходит к следующему шагу ближайшего вложенного цикла
+throw - вызывает исключение
+typealias - объявляет псевдоним типа
+Notning - тип, наследуемый от Any. Который никогда не возвращает управление назад. Используют для методов Error, которые пробрасывают ошибку. Никогда ничего не вернет. Это как прыгнуть с обрыва. Unit - прыгнуть с обрыва на веревке и вернуться назад без результата.
+Модификаторы
+
+crossline - запрещает нелокальные возвраты в лямбде, передаваемом встроенной функции
+infix - позволяет вызывать функцию в инфиксной записи
+inline - указывает компилятору встроить функцию и лямбда-выражение на стороне вызова
+open - позволяет создавать подклассы класса или переопределять элемент
+operator - обозначает функцию как перегрузку оператора или реализацию соглашения
+reified - обозначает параметр типа встроенной функции, как доступная во время выполнения
+sealed - объявляет изолированный класс (класс с ограниченным подклассом)
+suspend - обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма)
+Special Identifiers
+
+field - используется внутри метода доступа свойства для ссылки на backing field свойства
+it - используется внутри лямбды, чтобы косвенно ссылаться на ее параметр
+
+
+
+
+object
+Any - как Object в Java
+
+Coroutines 
+https://developer.android.com/topic/libraries/architecture/coroutines
+
+Dispatchers
+
+Dispatcher Default - 
+Dispatcher Main - 
+Dispatcher IO - 
+GlobalScope
+CoroutineScope
+
+
+Scope Functions
+https://kotlinlang.org/docs/reference/scope-functions.html
+
+let - 
+run - 
+with - позволяет выполнить несколько операций над одним объектом, не повторяя его имени. Функция принимает два аргумента - объект и лямбда-выражение. Первый аргумент преобразуется в получатель лямбда-выражения. К получателю можно обращаться через this.
+apply - работает почти так же, как with, но возвращает объект, переданный в аргументе. Полезна в тех случаях, когда требуется создание экземпляра, у которого следует инициализировать некоторые свойства.
+also - метод для обмена значениями между двумя переменными без участия третьей переменной.
+takeIf - 
+takeUnless - 
