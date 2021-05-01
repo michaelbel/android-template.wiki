@@ -1,5 +1,6 @@
 [Core App Quality Checklist](https://developer.android.com/quality)   
-[Recent Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)
+[Recent Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)   
+[AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
 Базовые компоненты приложения
 Activity - представляет UI и функциональность, видимы пользователю.
