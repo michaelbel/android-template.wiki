@@ -44,8 +44,9 @@ it - используется внутри лямбды, чтобы косвен
 object
 Any - как Object в Java
 
-Coroutines 
-https://developer.android.com/topic/libraries/architecture/coroutines
+# Coroutines
+[Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)   
+[Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)
 
 Dispatchers
 
