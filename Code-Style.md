@@ -1,1 +1,1 @@
-[Surf Android Standark Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)
+[Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)
