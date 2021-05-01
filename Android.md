@@ -1,3 +1,5 @@
+[Core App Quality Checklist](https://developer.android.com/quality)
+
 Базовые компоненты приложения
 Activity - представляет UI и функциональность, видимы пользователю.
 
