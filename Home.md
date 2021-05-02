@@ -1,1 +1,1 @@
-Welcome to the android-app-template wiki!
+[**Android**](https://github.com/michaelbel/android-app-template/wiki/Android)
