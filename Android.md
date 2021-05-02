@@ -18,18 +18,19 @@
 [GitHub Google Ads](https://github.com/googleads)   
 [GitHub Firebase](https://github.com/firebase)
 
-Базовые компоненты приложения
-Activity - представляет UI и функциональность, видимы пользователю.
+***
 
-Service - используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.
+## Базовые компоненты приложения
+**Activity** — представляет UI и функциональность, видимы пользователю.   
+**Service** — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.   
+**BroadcastReceiver** — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.   
+**ContentProvider** — используется для обмена данными с другими приложениями.
 
-BroadcastReceiver - принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.
+### Activity
+https://developer.android.com/reference/android/app/Activity   
+**Lifecycle**
 
-ContentProvider - используется для обмена данными с другими приложениями. 
-Activity
-https://developer.android.com/reference/android/app/Activity
-
-Lifecycle
+***
 
 onCreate() - вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().
 onStart() - Activity отрисована и видна пользователю.
