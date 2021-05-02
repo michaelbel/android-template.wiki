@@ -12,9 +12,11 @@ Support 5G
 
 ### Android 9 Pie (API 28) edit
 
-### Android 8.1 Oreo (API 27) edit
+### Android 8.1 Oreo (API 27)
+[**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.1)
 
-### Android 8.0 Oreo (API 26) edit
+### Android 8.0 Oreo (API 26)
+[**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.0)
 
 ### Android 7.1 Mougat (API 25)
 [**New features and APIs**](https://developer.android.com/about/versions/nougat/android-7.1)
