@@ -1,4 +1,5 @@
-**Non-backward compatibility Android APIs list**
+**Non-backward compatibility Android APIs list**  
+[**Android Releases**](https://developer.android.com/about/versions/)
 
 ***
 
@@ -23,11 +24,8 @@ App Shortcuts
 Режим «Картинка в картинке»   
 Аппаратная поддержка режима виртуальной реальности
 
-### Android 6.0 Marshmallow (API 23) edit
-Android Pay   
-Doze Mode   
-Chrome Custom Tabs   
-Permissions
+### Android 6.0 Marshmallow (API 23)
+[**New features and APIs**](https://developer.android.com/about/versions/marshmallow/android-6.0)
 
 ### Android 5.1 Lolipop (API 22)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.1)
