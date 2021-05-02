@@ -2,6 +2,10 @@
 [Recent Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)   
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
+# YouTube Channels
+[Google Developers](https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw)   
+[Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)
+
 # Sample Repositories
 [GitHub Android](https://github.com/android)   
 [Github YouTube](https://github.com/youtube)   
