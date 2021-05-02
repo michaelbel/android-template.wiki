@@ -5,7 +5,8 @@
 # Sample Repositories
 [GitHub Android](https://github.com/android)   
 [Github YouTube](https://github.com/youtube)   
-[Google Ads](https://github.com/googleads)
+[GitHub Google Ads](https://github.com/googleads)   
+[GitHub Firebase](https://github.com/firebase)
 
 Базовые компоненты приложения
 Activity - представляет UI и функциональность, видимы пользователю.
