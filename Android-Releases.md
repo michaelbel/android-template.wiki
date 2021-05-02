@@ -16,13 +16,21 @@ Support 5G
 
 ### Android 8.0 Oreo (API 26) edit
 
-### Android 7.1 Mougat (API 25) edit
-App Shortcuts
+### Android 7.1 Mougat (API 25)
+[**New features and APIs**](https://developer.android.com/about/versions/nougat/android-7.1)
+1. App Shortcuts
+2. Image Keyboard Support
+3. New Professional Emoji
+4. Enhanced Live Wallpaper Metadata
+5. Round Icon Resources
+6. Storage Manager Intent
+7. Improved VR Thread Scheduling
+8. Demo User Hint
+9. APIs for Carriers and Calling Apps
+10. New Screen Densities for Wear Devices
 
-### Android 7.0 Mougat (API 24) edit
-Режим многооконного разделения экрана   
-Режим «Картинка в картинке»   
-Аппаратная поддержка режима виртуальной реальности
+### Android 7.0 Mougat (API 24)
+[**New features and APIs**](https://developer.android.com/about/versions/nougat/android-7.0)
 
 ### Android 6.0 Marshmallow (API 23)
 [**New features and APIs**](https://developer.android.com/about/versions/marshmallow/android-6.0)
