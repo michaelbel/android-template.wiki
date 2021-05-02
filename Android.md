@@ -3,7 +3,8 @@
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
 # Sample Repositories
-[GitHub Android](https://github.com/android)
+[GitHub Android](https://github.com/android)   
+[Github YouTube](https://github.com/youtube)
 
 Базовые компоненты приложения
 Activity - представляет UI и функциональность, видимы пользователю.
