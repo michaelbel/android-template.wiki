@@ -1,1 +1,1 @@
-[**Android**](https://github.com/michaelbel/android-app-template/wiki/Android)
+[**Android Releases**](https://github.com/michaelbel/android-app-template/wiki/Android-Releases)
