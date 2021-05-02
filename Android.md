@@ -139,67 +139,19 @@ SensorEvent: Предоставляет необработанные данны�
 
 SensorEventListener: Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
-
-SDK
-Android 5.0 Lollipop (21)
-
-Material Design
-Уведомления на экране блокировки
-Компилятор ART (Android Runtime) вместо Dalvik
-Android 5.1 Lollipop (22)
-
-Поддержка 2 SIM-карт
-Android 6.0 Marshmallow (23)
-
-Android Pay
-Doze Mode
-Chrome Custom Tabs
-Permissions
-Android 7.0 Mougat (24)
-
-Режим многооконного разделения экрана
-Режим «Картинка в картинке»
-Аппаратная поддержка режима виртуальной реальности
-Android 7.1 Mougat (25)
-
-App Shortcuts
-Android 8.0 Oreo (26)
-
-Android 8.1 Oreo (27)
-
-Android 9 Pie (28)
-
-Android 10 (29)
-
-Android 11 (30)
-
-Поддержка 5G
-
 Jetpack
 https://developer.android.com/jetpack
 
-
-
 Navigation
-
 https://developer.android.com/guide/navigation
 
-
-
 App Startup
-
 https://developer.android.com/topic/libraries/app-startup
 
-
-
 Paging
-
 https://developer.android.com/topic/libraries/architecture/paging/v3-network-db
 
-
-
 DataStore
-
 
 SharedPreferences
 https://developer.android.com/reference/android/content/SharedPreferences
@@ -209,21 +161,14 @@ SharedPreferences - интерфейс для доступа и изменени
 commit() - синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.
 apply() - асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.
 
-
 Doze Mode
 https://developer.android.com/training/monitoring-device-state/doze-standby
-
-
 
 RecyclerView
 https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView
 
-
-
 Material Design
 https://developer.android.com/guide/topics/ui/look-and-feel
-
-
 
 LiveData
 https://developer.android.com/reference/android/arch/lifecycle/LiveData
@@ -236,7 +181,6 @@ postValue -
 active() - 
 onInactive() - 
 
-
 ViewModel
 https://developer.android.com/reference/androidx/lifecycle/ViewModel
 
@@ -248,7 +192,6 @@ https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
 
 AndroidViewModel - 
 viewModelScope - 
-
 
 View
 https://developer.android.com/guide/topics/ui/custom-components
@@ -266,37 +209,27 @@ onLayout() -
 onDraw() - 
 onMeasure() - 
 
-
 ConstraintLayout
 https://developer.android.com/reference/androidx/constraintlayout/widget/Group
 
-
-
 Bundle
 https://developer.android.com/reference/android/os/Bundle
-
-
 
 Camera
 CameraX
 Camera2
 
-
 Room
-
 
 Realm
 
-
 Moxy
-
 
 Dalvik vs ART
 
 Lru Cache
 
 Dialog vs DialogFragment
-
 
 DI
 Dagger - 
@@ -322,14 +255,10 @@ https://developer.android.com/reference/android/animation/ObjectAnimator
 ValueAnimator - 
 ObjectAnimator - 
 
-
 Zygote 
-
 
 Spannable
 https://developer.android.com/reference/android/text/Spannable
-
-
 
 Context
 https://developer.android.com/reference/android/content/Context
@@ -337,21 +266,14 @@ https://developer.android.com/reference/android/content/Context
 Application context - 
 Activity context - 
 
-
 AndroidManifest
 https://developer.android.com/guide/topics/manifest/manifest-intro
-
-
 
 AsyncTask 
 https://developer.android.com/reference/android/os/AsyncTask
 
-
-
 Data Binding
 https://developer.android.com/topic/libraries/data-binding
-
-
 
 AIDL
 https://developer.android.com/guide/components/aidl
