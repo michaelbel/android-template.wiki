@@ -29,8 +29,11 @@ Doze Mode
 Chrome Custom Tabs   
 Permissions
 
-### Android 5.1 Lolipop (API 22) edit
+### Android 5.1 Lolipop (API 22)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.1)
+1. Multiple SIM Card Support
+2. Deprecated HTTP Classes
+3. Carrier Services
 
-### Android 5.0 Lolipop (API 21) edit
+### Android 5.0 Lolipop (API 21)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.0)
