@@ -2,6 +2,9 @@
 [Recent Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)   
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
+# Sample Repositories
+[GitHub Android](https://github.com/android)
+
 Базовые компоненты приложения
 Activity - представляет UI и функциональность, видимы пользователю.
 
