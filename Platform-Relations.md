@@ -30,9 +30,7 @@ Chrome Custom Tabs
 Permissions
 
 ### Android 5.1 Lolipop (API 22) edit
-Поддержка 2 SIM-карт
+[**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.1)
 
 ### Android 5.0 Lolipop (API 21) edit
-Material Design   
-Уведомления на экране блокировки   
-Компилятор ART (Android Runtime) вместо Dalvik
+[**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.0)
