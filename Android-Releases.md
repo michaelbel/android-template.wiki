@@ -3,14 +3,17 @@
 
 ***
 
-### Android 12 S (API 31) edit
+### Android 12 S (API 31)
+[**New features and APIs**](https://developer.android.com/about/versions/12/features)
 
-### Android 11 R (API 30) edit
-Support 5G
+### Android 11 R (API 30)
+[**New features and APIs**](https://developer.android.com/about/versions/11/features)
 
-### Android 10 Q (API 29) edit
+### Android 10 Q (API 29)
+[**New features and APIs**](https://developer.android.com/about/versions/10/features)
 
-### Android 9 Pie (API 28) edit
+### Android 9 Pie (API 28)
+[**New features and APIs**](https://developer.android.com/about/versions/pie/android-9.0)
 
 ### Android 8.1 Oreo (API 27)
 [**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.1)
