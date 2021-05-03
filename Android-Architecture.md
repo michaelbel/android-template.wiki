@@ -1,6 +1,6 @@
 ## Links
 [Guide to app architecture](https://developer.android.com/jetpack/guide)  
-[Habr Многомодульность в Android с точки зрения архитектуры](https://habr.com/ru/company/kaspersky/blog/422555)
+[Habr Многомодульность в Android с точки зрения архитектуры](https://habr.com/ru/company/kaspersky/blog/422555)  
 [Семантическое версионирование](https://semver.org/lang/ru)
 
 ## ООП
