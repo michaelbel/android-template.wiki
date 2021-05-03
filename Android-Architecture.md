@@ -1,3 +1,5 @@
+## Links
+[Guide to app architecture](https://developer.android.com/jetpack/guide)  
 [Семантическое версионирование](https://semver.org/lang/ru)
 
 ## ООП
@@ -15,9 +17,6 @@
 **Liskov substitution** -   
 **Interface segregation** -   
 **Dependency inversion** -  
-
-Architecture
-https://developer.android.com/jetpack/guide
 
 Clean - 
 
