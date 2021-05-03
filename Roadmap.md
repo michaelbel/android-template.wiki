@@ -8,7 +8,8 @@
 [Coding Interview University](https://github.com/jwasham/coding-interview-university)  
 [Awesome Design](https://github.com/gztchan/awesome-design)  
 [Awesome Android UI](https://github.com/wasabeef/awesome-android-ui)  
-[Free Programming Books](https://github.com/EbookFoundation/free-programming-books)
+[Free Programming Books](https://github.com/EbookFoundation/free-programming-books)  
+[Awesome Mobile Machine Learning](https://github.com/fritzlabs/Awesome-Mobile-Machine-Learning)
 
 **Junior** — способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.  
 **Middle** — способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.  
