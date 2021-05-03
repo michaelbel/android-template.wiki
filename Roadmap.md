@@ -1,6 +1,7 @@
 ## Links
-[Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)
-[**Developer Profiles**](https://github.com/avito-tech/playbook/blob/master/developer-profile.md)
+[Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)  
+[Developer Profiles](https://github.com/avito-tech/playbook/blob/master/developer-profile.md)  
+[Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)
 
 **Junior** — способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.  
 **Middle** — способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.  
