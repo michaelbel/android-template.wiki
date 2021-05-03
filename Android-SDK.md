@@ -1,4 +1,4 @@
-## Базовые компоненты приложения
+# Базовые компоненты приложения
 **Activity** — представляет UI и функциональность, видимы пользователю.   
 **Service** — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.   
 **BroadcastReceiver** — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.   
@@ -7,6 +7,11 @@
 ### Activity
 https://developer.android.com/reference/android/app/Activity   
 **Lifecycle**
+
+***
+
+# ExoPlayer
+[Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669/)
 
 ***
 
@@ -27,6 +32,8 @@ standart -
 singleTop - 
 singleTask - 
 singleInstance - 
+
+
 
 Service vs IntentService
 https://developer.android.com/guide/components/services
