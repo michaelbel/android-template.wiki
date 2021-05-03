@@ -18,6 +18,9 @@
 [GitHub Google Ads](https://github.com/googleads)   
 [GitHub Firebase](https://github.com/firebase)
 
+# Sources
+[Medium Android Developers](https://medium.com/androiddevelopers)
+
 ***
 
 ## Базовые компоненты приложения
