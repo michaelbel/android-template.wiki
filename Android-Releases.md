@@ -16,6 +16,17 @@
 
 ### Android 8.1 Oreo (API 27)
 [**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.1)
+1. Android Oreo (Go edition)
+2. Neural Networks API
+3. Autofill framework updates
+4. Notifications
+5. EditText update
+6. Programmatic Safe Browsing actions
+7. Video thumbnail extractor
+8. Shared memory API
+9. WallpaperColors API
+10. Fingerprint updates
+11. Cryptography updates
 
 ### Android 8.0 Oreo (API 26)
 [**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.0)
