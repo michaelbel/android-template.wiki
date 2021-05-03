@@ -1,1 +1,0 @@
-[**Telegram List**](https://github.com/goq/telegram-list) — cписок интересных групп, каналов и ботов телеграма. Чаты Telegram для программистов и разработчиков.
