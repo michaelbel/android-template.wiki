@@ -52,9 +52,9 @@
 
 ### Android 5.1 Lolipop (API 22)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.1)
-1. Multiple SIM Card Support
-2. Deprecated HTTP Classes
-3. Carrier Services
+1. [Multiple SIM Card Support](https://developer.android.com/about/versions/lollipop/android-5.1#multisim)
+2. [Deprecated HTTP Classes](https://developer.android.com/about/versions/lollipop/android-5.1#http)
+3. [Carrier Services](https://developer.android.com/about/versions/lollipop/android-5.1#carrier)
 
 ### Android 5.0 Lolipop (API 21)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.0)
