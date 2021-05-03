@@ -9,6 +9,6 @@
 **Dispatcher IO** —  
 
 ## Scopes
-[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
+[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)  
 **GlobalScope** —  
 **CoroutineScope** —  
