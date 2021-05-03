@@ -1,5 +1,4 @@
-**Non-backward compatibility Android APIs list**  
-[**Android Releases**](https://developer.android.com/about/versions/)
+**Non-backward compatibility [Android APIs list](https://developer.android.com/about/versions)**
 
 ***
 
