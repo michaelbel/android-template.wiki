@@ -5,7 +5,8 @@
 [Developer Profiles](https://github.com/avito-tech/playbook/blob/master/developer-profile.md)  
 [Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)  
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
-[Coding Interview University](https://github.com/jwasham/coding-interview-university)
+[Coding Interview University](https://github.com/jwasham/coding-interview-university)  
+[Awesome Design](https://github.com/gztchan/awesome-design)
 
 **Junior** — способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.  
 **Middle** — способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.  
