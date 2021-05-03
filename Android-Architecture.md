@@ -2,7 +2,7 @@
 [Guide to app architecture](https://developer.android.com/jetpack/guide)  
 [GitHub Android Architecture Book](https://github.com/AndroidArchitecture/AndroidArchitectureBook)  
 [Habr Многомодульность в Android с точки зрения архитектуры](https://habr.com/ru/company/kaspersky/blog/422555)  
-[Java Design Patterns](https://github.com/iluwatar/java-design-patterns)
+[Java Design Patterns](https://github.com/iluwatar/java-design-patterns)  
 [Семантическое версионирование](https://semver.org/lang/ru)
 
 ## ООП
