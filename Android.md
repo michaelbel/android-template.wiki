@@ -19,7 +19,8 @@
 [GitHub Firebase](https://github.com/firebase)
 
 # Sources
-[Medium Android Developers](https://medium.com/androiddevelopers)
+[Medium Android Developers](https://medium.com/androiddevelopers)  
+[Proandroiddev by Droidcon](https://proandroiddev.com/)
 
 ***
 
