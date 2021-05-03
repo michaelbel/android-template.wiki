@@ -7,7 +7,7 @@
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
 [Coding Interview University](https://github.com/jwasham/coding-interview-university)  
 [Awesome Design](https://github.com/gztchan/awesome-design)  
-[Awesome Android UI](https://github.com/wasabeef/awesome-android-ui)
+[Awesome Android UI](https://github.com/wasabeef/awesome-android-ui)  
 [Free Programming Books](https://github.com/EbookFoundation/free-programming-books)
 
 **Junior** — способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.  
