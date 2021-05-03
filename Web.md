@@ -1,1 +1,6 @@
-1
+## HTTP
+**POST** -   
+**GET** -   
+**DELETE** -   
+
+**GraphQL** — 
