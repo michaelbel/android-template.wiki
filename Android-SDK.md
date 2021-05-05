@@ -118,62 +118,30 @@ FLAG_ACTIVITY_CLEAR_TOP -
 [SensorEvent](https://developer.android.com/reference/android/hardware/SensorEvent) — Предоставляет необработанные данные датчика, включая информацию о точности.  
 [SensorEventListener](https://developer.android.com/reference/android/hardware/SensorEventListener) — Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
+# App Startup
+[App Startup Library](https://developer.android.com/topic/libraries/app-startup)
 
+# Navigation
+[Navigation Component](https://developer.android.com/guide/navigation)
 
-Jetpack
-https://developer.android.com/jetpack
+# Paging
+[Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
 
-Navigation
-https://developer.android.com/guide/navigation
+# DataStore
+[DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
 
-App Startup
-https://developer.android.com/topic/libraries/app-startup
+# SharedPreferences
+[SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) — интерфейс для доступа и изменения данных и настроек.  
+**commit()** — синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.  
+**apply()** — асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.
 
-Paging
-https://developer.android.com/topic/libraries/architecture/paging/v3-network-db
+# Doze Mode
+[Doze Mode](https://developer.android.com/training/monitoring-device-state/doze-standby)
 
-DataStore
+# Material Design
+[Material Design](https://developer.android.com/guide/topics/ui/look-and-feel)
 
-SharedPreferences
-https://developer.android.com/reference/android/content/SharedPreferences
-
-SharedPreferences - интерфейс для доступа и изменения данных и настроек.
-
-commit() - синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.
-apply() - асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.
-
-Doze Mode
-https://developer.android.com/training/monitoring-device-state/doze-standby
-
-RecyclerView
-https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView
-
-Material Design
-https://developer.android.com/guide/topics/ui/look-and-feel
-
-LiveData
-https://developer.android.com/reference/android/arch/lifecycle/LiveData
-
-https://developer.android.com/topic/libraries/architecture/livedata
-
-MediatorLiveData - 
-value - 
-postValue - 
-active() - 
-onInactive() - 
-
-ViewModel
-https://developer.android.com/reference/androidx/lifecycle/ViewModel
-
-https://developer.android.com/topic/libraries/architecture/viewmodel
-
-https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel
-
-https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
-
-AndroidViewModel - 
-viewModelScope - 
-
+# Widgets
 View
 https://developer.android.com/guide/topics/ui/custom-components
 
@@ -192,43 +160,46 @@ onMeasure() -
 
 ConstraintLayout
 https://developer.android.com/reference/androidx/constraintlayout/widget/Group
+## RecyclerView
+[RecyclerView](https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
-Bundle
+# LiveData
+https://developer.android.com/reference/android/arch/lifecycle/LiveData
+
+https://developer.android.com/topic/libraries/architecture/livedata
+
+MediatorLiveData - 
+value - 
+postValue - 
+active() - 
+onInactive() - 
+
+# ViewModel
+https://developer.android.com/reference/androidx/lifecycle/ViewModel
+
+https://developer.android.com/topic/libraries/architecture/viewmodel
+
+https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel
+
+https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
+
+AndroidViewModel - 
+viewModelScope - 
+
+# Bundle
 https://developer.android.com/reference/android/os/Bundle
 
-Camera
+# Camera
 CameraX
 Camera2
 
-Room
-
-Realm
-
-Moxy
-
-Dalvik vs ART
+# Room
 
 Lru Cache
 
 Dialog vs DialogFragment
 
-DI
-Dagger - 
-Hilt - 
-Koin - 
-Kodein - 
-@Inject - 
-Module - 
-Component - 
-SubComponent - 
-Scope - 
-@Singleton - 
-@Provide - 
-@Binds - 
-Named - 
-
-
-Animations
+# Animations
 https://developer.android.com/reference/android/animation/ValueAnimator
 
 https://developer.android.com/reference/android/animation/ObjectAnimator
@@ -236,27 +207,19 @@ https://developer.android.com/reference/android/animation/ObjectAnimator
 ValueAnimator - 
 ObjectAnimator - 
 
-Zygote 
-
-Spannable
+# Spannable
 https://developer.android.com/reference/android/text/Spannable
 
-Context
+# Context
 https://developer.android.com/reference/android/content/Context
 
 Application context - 
 Activity context - 
 
-AndroidManifest
+# AndroidManifest
 https://developer.android.com/guide/topics/manifest/manifest-intro
 
-AsyncTask 
-https://developer.android.com/reference/android/os/AsyncTask
-
-Data Binding
-https://developer.android.com/topic/libraries/data-binding
-
-AIDL
+# AIDL
 https://developer.android.com/guide/components/aidl
 
 AIDL - Android Interface Definition Language
