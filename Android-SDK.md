@@ -10,6 +10,9 @@ https://developer.android.com/reference/android/app/Activity
 
 ***
 
+# Dependency Injection
+[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
+
 # ExoPlayer
 [Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669/)
 
@@ -107,22 +110,15 @@ FLAG_ACTIVITY_CLEAR_TOP -
 Явный - точно знаем, что хотим запустить, например activity или service
 Неявный - мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
 
-Sensor
-https://developer.android.com/reference/android/hardware/Sensor
+# Sensor
+[Sensors Overview](https://developer.android.com/guide/topics/sensors)
 
-https://developer.android.com/reference/android/hardware/SensorManager
+[Sensor](https://developer.android.com/reference/android/hardware/Sensor) — Предоставляет методы для определения возможностей, которые доступны конкретному датчику.  
+[SensorManager](https://developer.android.com/reference/android/hardware/SensorManager) — Предоставляет методы регистрации активности с датчиков и их калибровки.  
+[SensorEvent](https://developer.android.com/reference/android/hardware/SensorEvent) — Предоставляет необработанные данные датчика, включая информацию о точности.  
+[SensorEventListener](https://developer.android.com/reference/android/hardware/SensorEventListener) — Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
-https://developer.android.com/reference/android/hardware/SensorEvent
 
-https://developer.android.com/reference/android/hardware/SensorEventListener
-
-Sensor: Предоставляет методы для определения возможностей, которые доступны конкретному датчику.
-
-SensorManager: Предоставляет методы регистрации активности с датчиков и их калибровки.
-
-SensorEvent: Предоставляет необработанные данные датчика, включая информацию о точности.
-
-SensorEventListener: Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
 Jetpack
 https://developer.android.com/jetpack
