@@ -90,7 +90,8 @@ setRetainInstance -
 addOnBackStackChangeListener - 
 
 # Dependency Injection
-[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
+[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)  
+[Hilt & Dagger Annotations](https://developer.android.com/images/training/dependency-injection/hilt-annotations.pdf)
 
 # ExoPlayer
 [Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669/)
