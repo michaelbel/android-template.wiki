@@ -1,114 +1,99 @@
 # Базовые компоненты приложения
-**Activity** — представляет UI и функциональность, видимы пользователю.   
-**Service** — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.   
-**BroadcastReceiver** — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.   
-**ContentProvider** — используется для обмена данными с другими приложениями.
+[Activity](https://developer.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
+[Service](https://developer.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
+[BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver) — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.  
+[ContentProvider](https://developer.android.com/reference/android/content/ContentProvider) — используется для обмена данными с другими приложениями.
 
-### Activity
-https://developer.android.com/reference/android/app/Activity   
-**Lifecycle**
+## Activity
+
+### Lifecycle
+**onCreate()** - вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().  
+**onStart()** - activity отрисована и видна пользователю.  
+**onResume()** - вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем.  
+**onPause()** - метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity.  
+**onStop()** - метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.  
+**onDestroy()** - метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.
+
+### Samples
+1. Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume().
+2. Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume().
+3. Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
+
+### Launch modes
+**standart** —  
+**singleTop** —  
+**singleTask** —  
+**singleInstance** —
+
+## Service
+[Service](https://developer.android.com/guide/components/services) — является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.  
+[IntentService](https://developer.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.
+
+## BroadcastReceiver
+[BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver)
+
+## ContentProvider
+[ContentProvider](https://developer.android.com/reference/android/content/ContentProvider) — управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
 ***
+
+# AndroidManifest
+[App Manifest Overview](https://developer.android.com/guide/topics/manifest/manifest-intro)
+
+# AIDL
+[Android Interface Definition Language (AIDL)](https://developer.android.com/guide/components/aidl)
+
+# Intent
+[Intent](https://developer.android.com/reference/android/content/Intent)  
+[PendingIntent](https://developer.android.com/reference/android/app/PendingIntent)
+
+## Виды
+**Явный** — точно знаем, что хотим запустить, например activity или service  
+**Неявный** — мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
+
+## Flags
+**FLAG_ACTIVITY_NEW_TASK** —  
+**FLAG_ACTIVITY_SINGLE_TOP** —  
+**FLAG_ACTIVITY_CLEAR_TOP** —
+
+## Cases
+1. Запустить новый экземпляр Activity, передав Intent методу startActivity().
+2. Запустить службу для выполнения одноразовой операции (например, скачать файл), передав Intent в startService().
+3. Отправить трансляцию другим приложениям, передавав Intent в sendBroadcast(), sendOrderedBroadcast() или sendStickyBroadcast().
+
+# Fragment
+[Fragment](https://developer.android.com/reference/android/app/Fragment)  
+Получить ссылку на фрагмент: findFragmentByTag() или findFragmentById().
+
+## Lifecycle
+**onAttach()** —  
+**onCreate()** —  
+**onCreateView()** —  
+**onAcyivityCreated()** —  
+**onViewStateRestored()** —  
+**onStart()** —  
+**onResume()** —  
+**onPause()** —  
+**onStop()** —  
+**onDestroyView()** —  
+**onDestroy()** —  
+**onDetach()** —
+
+## FragmentManager —  
+
+commit() - асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.
+commitNow() - синхронный метод
+commitAllowingStateLoss - это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно
+
+setRetainInstance - 
+
+addOnBackStackChangeListener - 
 
 # Dependency Injection
 [Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
 
 # ExoPlayer
 [Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669/)
-
-***
-
-onCreate() - вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().
-onStart() - Activity отрисована и видна пользователю.
-onResume() - вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем.
-onPause() - метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity.
-onStop() - метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.
-onDestroy() - метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.
-Samples
-
-Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume().
-Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume().
-Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
-Launch modes
-
-standart - 
-singleTop - 
-singleTask - 
-singleInstance - 
-
-
-
-Service vs IntentService
-https://developer.android.com/guide/components/services
-
-https://developer.android.com/reference/android/app/IntentService
-
-Service является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.
-
-IntentService является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.
-
-
-
-BroadcastReceiver
-https://developer.android.com/reference/android/content/BroadcastReceiver
-
-
-
-ContentProvider
-https://developer.android.com/reference/android/content/ContentProvider
-
-ContentProvider управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
-
-
-
-Fragment
-https://developer.android.com/reference/android/app/Fragment
-
-Получить ссылку на фрагмент: findFragmentByTag() или findFragmentById().
-
-Lifecycle
-
-onAttach() - 
-onCreate() - 
-onCreateView() - 
-onAcyivityCreated() - 
-onViewStateRestored() - 
-onStart() - 
-onResume() - 
-onPause() - 
-onStop() - 
-onDestroyView() - 
-onDestroy() - 
-onDetach() - 
-FragmentManager
-
-commit() - асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.
-commitNow() - синхронный метод
-commitAllowingStateLoss - это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно
-setRetainInstance - 
-
-addOnBackStackChangeListener - 
-
-
-Intent & PendingIntent
-https://developer.android.com/reference/android/content/Intent
-
-https://developer.android.com/reference/android/app/PendingIntent
-
-Cases
-
-Запустить новый экземпляр Activity, передав Intent методу startActivity().
-Запустить службу для выполнения одноразовой операции (например, скачать файл), передав Intent в startService().
-Отправить трансляцию другим приложениям, передавав Intent в sendBroadcast(), sendOrderedBroadcast() или sendStickyBroadcast().
-Flags
-
-FLAG_ACTIVITY_NEW_TASK - 
-FLAG_ACTIVITY_SINGLE_TOP - 
-FLAG_ACTIVITY_CLEAR_TOP - 
-Виды:
-
-Явный - точно знаем, что хотим запустить, например activity или service
-Неявный - мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
 
 # Sensor
 [Sensors Overview](https://developer.android.com/guide/topics/sensors)
@@ -215,11 +200,3 @@ https://developer.android.com/reference/android/content/Context
 
 Application context - 
 Activity context - 
-
-# AndroidManifest
-https://developer.android.com/guide/topics/manifest/manifest-intro
-
-# AIDL
-https://developer.android.com/guide/components/aidl
-
-AIDL - Android Interface Definition Language
