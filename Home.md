@@ -2,7 +2,8 @@
 [Core App Quality Checklist](https://d.android.com/quality)   
 
 ## Dependencies
-[Recent Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)   
+[AndroidX Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)  
+[Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)  
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
 ## YouTube Channels
