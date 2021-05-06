@@ -4,6 +4,7 @@
 ## Release Notes
 [AndroidX Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)  
 [Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
+[ExoPlayer Release Notes](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
 [Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)  
 [Airbnb Lottie Release Notes](https://github.com/airbnb/lottie-android/blob/master/CHANGELOG.md)
 
