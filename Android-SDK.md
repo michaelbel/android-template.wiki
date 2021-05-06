@@ -113,6 +113,9 @@ addOnBackStackChangeListener -
 # Paging
 [Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
 
+<img src="prntscr.com/12l557l" width="192" align="left"/>
+Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
+
 # DataStore
 [DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
 
