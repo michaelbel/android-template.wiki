@@ -13,6 +13,9 @@
 [Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)
 
 ## Sample Repositories
+
+Note: репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает много веток для разных версий библиотек.
+
 [GitHub Android](https://github.com/android)   
 [GitHub Android Jetpack](https://github.com/androidx)   
 [Github YouTube](https://github.com/youtube)   
