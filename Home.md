@@ -5,6 +5,7 @@
 [AndroidX Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)  
 [Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
 [Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)  
+[Airbnb Lottie Release Notes](https://github.com/airbnb/lottie-android/blob/master/CHANGELOG.md)
 
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
