@@ -1,1 +1,31 @@
-# Links
+## Links
+[Android Jetpack](https://developer.android.com/jetpack)  
+
+# App Startup
+[App Startup Library](https://developer.android.com/topic/libraries/app-startup)
+
+# DataStore
+[DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
+
+# Navigation
+[Navigation Component](https://developer.android.com/guide/navigation)
+
+# Paging
+[Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
+
+![screenshot](https://prntscr.com/12l557l)
+Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
+
+# ViewModel
+https://developer.android.com/reference/androidx/lifecycle/ViewModel
+
+https://developer.android.com/topic/libraries/architecture/viewmodel
+
+https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel
+
+https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
+
+AndroidViewModel - 
+viewModelScope - 
+
+# Room
