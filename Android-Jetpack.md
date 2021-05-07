@@ -14,7 +14,7 @@
 [DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
 
 # Hilt
-[Hilt](https://developer.android.com/jetpack/androidx/releases/hilt)
+[Hilt](https://developer.android.com/jetpack/androidx/releases/hilt)  
 [Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)  
 [Hilt & Dagger Annotations](https://developer.android.com/images/training/dependency-injection/hilt-annotations.pdf)
 
