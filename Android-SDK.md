@@ -104,23 +104,6 @@ addOnBackStackChangeListener -
 [SensorEvent](https://developer.android.com/reference/android/hardware/SensorEvent) — Предоставляет необработанные данные датчика, включая информацию о точности.  
 [SensorEventListener](https://developer.android.com/reference/android/hardware/SensorEventListener) — Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
-# App Startup
-[App Startup Library](https://developer.android.com/topic/libraries/app-startup)
-
-# Navigation
-[Navigation Component](https://developer.android.com/guide/navigation)
-
-# Paging
-[Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
-
-![screenshot](https://prntscr.com/12l557l)
-Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
-
-
-
-# DataStore
-[DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
-
 # SharedPreferences
 [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) — интерфейс для доступа и изменения данных и настроек.  
 **commit()** — синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.  
@@ -165,26 +148,12 @@ postValue -
 active() - 
 onInactive() - 
 
-# ViewModel
-https://developer.android.com/reference/androidx/lifecycle/ViewModel
-
-https://developer.android.com/topic/libraries/architecture/viewmodel
-
-https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel
-
-https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
-
-AndroidViewModel - 
-viewModelScope - 
-
 # Bundle
 https://developer.android.com/reference/android/os/Bundle
 
 # Camera
 CameraX
 Camera2
-
-# Room
 
 Lru Cache
 
