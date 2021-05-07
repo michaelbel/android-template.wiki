@@ -18,7 +18,8 @@
 [Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
 
 ![screenshot](https://prntscr.com/12l557l)
-Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
+1. Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
+2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
 
 # ViewModel
 https://developer.android.com/reference/androidx/lifecycle/ViewModel
