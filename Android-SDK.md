@@ -127,15 +127,9 @@ addOnBackStackChangeListener -
 [RecyclerView](https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
 # LiveData
-https://developer.android.com/reference/android/arch/lifecycle/LiveData
-
-https://developer.android.com/topic/libraries/architecture/livedata
-
-MediatorLiveData - 
-value - 
-postValue - 
-active() - 
-onInactive() - 
+[LiveData](https://developer.android.com/reference/android/arch/lifecycle/LiveData)  
+[LiveData Overview](https://developer.android.com/topic/libraries/architecture/livedata)  
+[MediatorLiveData](https://developer.android.com/reference/android/arch/lifecycle/MediatorLiveData) 
 
 # Bundle
 [Bundle](https://developer.android.com/reference/android/os/Bundle)
