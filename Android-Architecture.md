@@ -31,6 +31,6 @@ MVVM -
 MVI - 
 
 # Design Patterns
-**Singleton ** — когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.
+**Singleton** — когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.
 
 # Dependency Injection
