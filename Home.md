@@ -1,4 +1,4 @@
-[Core App Quality Checklist](https://d.android.com/quality)   
+[**Core App Quality Checklist**](https://d.android.com/quality)   
 
 ## Release Notes
 [AndroidX Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)  
