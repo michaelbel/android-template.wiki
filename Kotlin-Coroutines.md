@@ -1,8 +1,7 @@
-## Links
-[Coroutines on Android](https://developer.android.com/kotlin/coroutines)  
-[Flows on Android](https://developer.android.com/kotlin/flow)  
-[Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)  
-[Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)
+[**Coroutines on Android**](https://developer.android.com/kotlin/coroutines)  
+[**Flows on Android**](https://developer.android.com/kotlin/flow)  
+[**Use Kotlin coroutines with Architecture components**](https://developer.android.com/topic/libraries/architecture/coroutines)  
+[**Best practices for coroutines in Android**](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)
 
 ## Dispatchers
 **Dispatcher Default** —  
