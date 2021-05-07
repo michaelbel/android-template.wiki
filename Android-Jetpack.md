@@ -44,7 +44,8 @@
 [App Startup Library](https://developer.android.com/topic/libraries/app-startup)
 
 # ViewPager2
-[ViewPager2](https://developer.android.com/jetpack/androidx/releases/viewpager2)
+[ViewPager2](https://developer.android.com/jetpack/androidx/releases/viewpager2)  
+[Migrate from ViewPager to ViewPager2](https://developer.android.com/training/animation/vp2-migration)
 
 # WorkManager
 [WorkManager](https://developer.android.com/jetpack/androidx/releases/work)  
