@@ -115,22 +115,20 @@ addOnBackStackChangeListener -
 # Material Design
 [Material Design](https://developer.android.com/guide/topics/ui/look-and-feel)
 
-# Widgets
-View
-https://developer.android.com/guide/topics/ui/custom-components
+# View
+[Custom View Components](https://developer.android.com/guide/topics/ui/custom-components)  
+[Creating a View Class](https://developer.android.com/training/custom-views/create-view)
+[View](https://developer.android.com/reference/android/view/View)  
+[ViewGroup](https://developer.android.com/reference/android/view/ViewGroup)
 
-https://developer.android.com/training/custom-views/create-view
+## Methods
+**invalidate(**) —  
+**onLayout()** —  
+**onDraw()** —  
+**onMeasure()** —
 
-https://developer.android.com/reference/android/view/View
 
-https://developer.android.com/reference/android/view/ViewGroup
 
-View - 
-ViewGroup - 
-invalidate() - 
-onLayout() - 
-onDraw() - 
-onMeasure() - 
 
 ConstraintLayout
 https://developer.android.com/reference/androidx/constraintlayout/widget/Group
