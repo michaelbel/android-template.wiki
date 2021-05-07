@@ -15,6 +15,8 @@
 
 # Hilt
 [Hilt](https://developer.android.com/jetpack/androidx/releases/hilt)
+[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)  
+[Hilt & Dagger Annotations](https://developer.android.com/images/training/dependency-injection/hilt-annotations.pdf)
 
 # Navigation
 [Navigation](https://developer.android.com/jetpack/androidx/releases/navigation)  
