@@ -138,29 +138,14 @@ active() -
 onInactive() - 
 
 # Bundle
-https://developer.android.com/reference/android/os/Bundle
-
-# Camera
-CameraX
-Camera2
-
-Lru Cache
-
-Dialog vs DialogFragment
-
-# Animations
-https://developer.android.com/reference/android/animation/ValueAnimator
-
-https://developer.android.com/reference/android/animation/ObjectAnimator
-
-ValueAnimator - 
-ObjectAnimator - 
-
-# Spannable
-https://developer.android.com/reference/android/text/Spannable
+[Bundle](https://developer.android.com/reference/android/os/Bundle)
 
 # Context
-https://developer.android.com/reference/android/content/Context
+[Context](https://developer.android.com/reference/android/content/Context)
 
-Application context - 
-Activity context - 
+# Animations
+[ValueAnimator](https://developer.android.com/reference/android/animation/ValueAnimator)  
+[ObjectAnimator](https://developer.android.com/reference/android/animation/ObjectAnimator)
+
+# Spannable
+[Spannable](https://developer.android.com/reference/android/text/Spannable)
