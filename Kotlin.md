@@ -13,6 +13,9 @@ Coroutines -
 Sealed classes
 List & MutableList
 
+# Parcilize
+[Parcelable implementation generator](https://developer.android.com/kotlin/parcelize)
+
 ## Keywords and operators
 https://kotlinlang.ru/docs/reference/keyword-reference.html
 
