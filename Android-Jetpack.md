@@ -20,16 +20,9 @@
 2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
 
 # ViewModel
-https://developer.android.com/reference/androidx/lifecycle/ViewModel
-
-https://developer.android.com/topic/libraries/architecture/viewmodel
-
-https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel
-
-https://developer.android.com/reference/android/arch/lifecycle/AndroidViewModel
-
-AndroidViewModel - 
-viewModelScope - 
+[ViewModel](https://developer.android.com/reference/androidx/lifecycle/ViewModel)  
+[ViewModel Overview](https://developer.android.com/topic/libraries/architecture/viewmodel)  
+[AndroidViewModel](https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
 
 # Room
 [Save data in a local database using Room](https://developer.android.com/training/data-storage/room)
