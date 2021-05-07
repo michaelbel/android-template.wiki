@@ -1,6 +1,4 @@
-**Non-backward compatibility [Android APIs list](https://developer.android.com/about/versions)**
-
-***
+[**Non-backward compatibility Android APIs list**](https://developer.android.com/about/versions)
 
 ### Android 12 S (API 31)
 [**New features and APIs**](https://developer.android.com/about/versions/12/features)
