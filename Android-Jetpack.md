@@ -1,5 +1,4 @@
-## Links
-[Android Jetpack](https://developer.android.com/jetpack)  
+[**Android Jetpack**](https://developer.android.com/jetpack)  
 
 # CameraX
 [CameraX overview](https://developer.android.com/training/camerax)
