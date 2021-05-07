@@ -4,10 +4,14 @@
 # App Startup
 [App Startup Library](https://developer.android.com/topic/libraries/app-startup)
 
+# CameraX
+[CameraX overview](https://developer.android.com/training/camerax)
+
 # DataStore
 [DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
 
 # Navigation
+[Get started with the Navigation component](https://developer.android.com/guide/navigation/navigation-getting-started)  
 [Navigation Component](https://developer.android.com/guide/navigation)
 
 # Paging
@@ -29,3 +33,7 @@ AndroidViewModel -
 viewModelScope - 
 
 # Room
+[Save data in a local database using Room](https://developer.android.com/training/data-storage/room)
+
+# WorkManager
+[Schedule tasks with WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager)
