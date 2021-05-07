@@ -1,4 +1,4 @@
-## Features
+# Features
 Lambda expressions - 
 Inline functions - 
 Extension functions - 
