@@ -12,16 +12,18 @@
 **Наследование** —   
 **Абстракция** —   
 
-**DDD** — 
+# DDD
+Domain-driven design. Предметно-ориентированное проектирование.
 
-**SOLID** — Аббревиатура включающая 5 основных принципов ООП.  
+# SOLID
+SOLID — Аббревиатура включающая 5 основных принципов ООП.  
 **Single responsibility** -   
 **Open–closed** -   
 **Liskov substitution** -   
 **Interface segregation** -   
 **Dependency inversion** -  
 
-Clean - 
+# Clean
 
 MVC - 
 MVP - 
