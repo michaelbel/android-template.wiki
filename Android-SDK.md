@@ -126,6 +126,11 @@ addOnBackStackChangeListener -
 # RecyclerView
 [RecyclerView](https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
+**setHasFixedSize(boolean)** — Если устанавливаем в true, то это обозначает, что никакой контент или дочерние вьюхи внутри RecyclerView не влияют на его высоту или ширину. Владея этой информацией, RecyclerView не выполнит лишние измерения.  
+**Adapter.setHasStableIds(boolean)** — Если передаём true, это сообщает RecyclerView, что нужно ориентироваться, помимо позиций, ещё и на stableId элементов. 
+Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.  
+**setNestedScrollingEnabled(boolean)** — Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.
+
 # LiveData
 [LiveData](https://developer.android.com/reference/android/arch/lifecycle/LiveData)  
 [LiveData Overview](https://developer.android.com/topic/libraries/architecture/livedata)  
