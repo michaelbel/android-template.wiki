@@ -7,7 +7,8 @@
 [CameraX overview](https://d.android.com/training/camerax)
 
 # Compose
-[Compose](https://d.android.com/jetpack/androidx/releases/compose)
+[Compose](https://d.android.com/jetpack/androidx/releases/compose)  
+[Jetpack Compose Concepts Every Developer Should Know](https://medium.com/captech-corner/jetpack-compose-concepts-every-developer-should-know-5bcb47914542)
 
 # Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
