@@ -112,7 +112,9 @@ addOnBackStackChangeListener -
 [Custom View Components](https://developer.android.com/guide/topics/ui/custom-components)  
 [Creating a View Class](https://developer.android.com/training/custom-views/create-view)
 [View](https://developer.android.com/reference/android/view/View)  
-[ViewGroup](https://developer.android.com/reference/android/view/ViewGroup)
+[ViewGroup](https://developer.android.com/reference/android/view/ViewGroup)  
+
+[The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 
 ## Methods
 **invalidate(**) —  
