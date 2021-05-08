@@ -1,3 +1,4 @@
+[Android for Developers](https://d.android.com)  
 [**Core App Quality Checklist**](https://d.android.com/quality)   
 
 ## Release Notes
