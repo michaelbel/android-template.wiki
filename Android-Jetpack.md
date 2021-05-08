@@ -21,6 +21,8 @@
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
 [Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)
 
+**ViewModelComponent** —  
+
 # Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
 [Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
