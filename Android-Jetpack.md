@@ -1,56 +1,59 @@
-[**Android Jetpack**](https://developer.android.com/jetpack)  
+[**Android Jetpack**](https://d.android.com/jetpack)  
+
+# AppSearch
+[AppSearch](https://d.android.com/jetpack/androidx/releases/appsearch)
 
 # CameraX
-[CameraX overview](https://developer.android.com/training/camerax)
+[CameraX overview](https://d.android.com/training/camerax)
 
 # Compose
-[Compose](https://developer.android.com/jetpack/androidx/releases/compose)
+[Compose](https://d.android.com/jetpack/androidx/releases/compose)
 
 # Constraintlayout
-[Constraintlayout](https://developer.android.com/jetpack/androidx/releases/constraintlayout)
+[Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
 
 # DataStore
-[DataStore ](https://developer.android.com/jetpack/androidx/releases/datastore)  
-[DataStore Library](https://developer.android.com/topic/libraries/architecture/datastore)
+[DataStore ](https://d.android.com/jetpack/androidx/releases/datastore)  
+[DataStore Library](https://d.android.com/topic/libraries/architecture/datastore)
 
 # Hilt
-[Hilt](https://developer.android.com/jetpack/androidx/releases/hilt)  
-[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)  
-[Hilt & Dagger Annotations](https://developer.android.com/images/training/dependency-injection/hilt-annotations.pdf)
+[Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
+[Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
+[Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)
 
 # Navigation
-[Navigation](https://developer.android.com/jetpack/androidx/releases/navigation)  
-[Get started with the Navigation component](https://developer.android.com/guide/navigation/navigation-getting-started)  
-[Navigation Component](https://developer.android.com/guide/navigation)
+[Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
+[Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
+[Navigation Component](https://d.android.com/guide/navigation)
 
 # Paging
-[Paging](https://developer.android.com/jetpack/androidx/releases/paging)  
-[Paging 3 library overview](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
+[Paging](https://d.android.com/jetpack/androidx/releases/paging)  
+[Paging 3 library overview](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
 
 1. Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest
 2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
 
 # ViewModel
-[ViewModel](https://developer.android.com/reference/androidx/lifecycle/ViewModel)  
-[ViewModel Overview](https://developer.android.com/topic/libraries/architecture/viewmodel)  
-[AndroidViewModel](https://developer.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
+[ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
+[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
+[AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
 
 # Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
-[Save data in a local database using Room](https://developer.android.com/training/data-storage/room)  
+[Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
 
 ## Migration
-[AutoMigration](https://developer.android.com/reference/androidx/room/AutoMigration)  
+[AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
 # Startup
-[Startup](https://developer.android.com/jetpack/androidx/releases/startup)  
-[App Startup Library](https://developer.android.com/topic/libraries/app-startup)
+[Startup](https://d.android.com/jetpack/androidx/releases/startup)  
+[App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
 # ViewPager2
-[ViewPager2](https://developer.android.com/jetpack/androidx/releases/viewpager2)  
-[Migrate from ViewPager to ViewPager2](https://developer.android.com/training/animation/vp2-migration)
+[ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
+[Migrate from ViewPager to ViewPager2](https://d.android.com/training/animation/vp2-migration)
 
 # WorkManager
-[WorkManager](https://developer.android.com/jetpack/androidx/releases/work)  
-[Schedule tasks with WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager)
+[WorkManager](https://d.android.com/jetpack/androidx/releases/work)  
+[Schedule tasks with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager)
