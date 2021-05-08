@@ -89,9 +89,6 @@ setRetainInstance -
 
 addOnBackStackChangeListener - 
 
-# ExoPlayer
-[Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669/)
-
 # Sensor
 [Sensors Overview](https://developer.android.com/guide/topics/sensors)
 
