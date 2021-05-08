@@ -38,7 +38,10 @@
 # Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://developer.android.com/training/data-storage/room)  
-[AutoMigration](https://developer.android.com/reference/androidx/room/AutoMigration)
+
+## Migration
+[AutoMigration](https://developer.android.com/reference/androidx/room/AutoMigration)  
+[Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
 # Startup
 [Startup](https://developer.android.com/jetpack/androidx/releases/startup)  
