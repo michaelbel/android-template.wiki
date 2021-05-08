@@ -4,7 +4,7 @@
 [**Java Design Patterns**](https://github.com/iluwatar/java-design-patterns)  
 [**Kotlin Design Patterns**](https://github.com/dbacinski/Design-Patterns-In-Kotlin)  
 [**Семантическое версионирование**](https://semver.org/lang/ru)  
-[LeakCanary](https://github.com/square/leakcanary)
+[**LeakCanary**](https://github.com/square/leakcanary)
 
 # ООП
 **Объектно-ориентированное программирование (ООП)** - методология программирования, основанная на представлении программы в виде совокупности объектов, каждый из которых является экземпляром определенного класса, а классы образуют иерархию наследования.  
