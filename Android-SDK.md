@@ -112,10 +112,11 @@ addOnBackStackChangeListener -
 [Material Design](https://developer.android.com/guide/topics/ui/look-and-feel)
 
 # View
-[Custom View Components](https://developer.android.com/guide/topics/ui/custom-components)  
-[Creating a View Class](https://developer.android.com/training/custom-views/create-view)
-[View](https://developer.android.com/reference/android/view/View)  
-[ViewGroup](https://developer.android.com/reference/android/view/ViewGroup)  
+[Custom View Components](https://d.android.com/guide/topics/ui/custom-components)  
+[Creating a View Class](https://d.android.com/training/custom-views/create-view)
+[View](https://d.android.com/reference/android/view/View)  
+[ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
+[View Binding](https://d.android.com/topic/libraries/view-binding)
 
 [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 
@@ -126,7 +127,7 @@ addOnBackStackChangeListener -
 **onMeasure()** —
 
 # RecyclerView
-[RecyclerView](https://developer.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
+[RecyclerView](d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
 **setHasFixedSize(boolean)** — Если устанавливаем в true, то это обозначает, что никакой контент или дочерние вьюхи внутри RecyclerView не влияют на его высоту или ширину. Владея этой информацией, RecyclerView не выполнит лишние измерения.  
 **Adapter.setHasStableIds(boolean)** — Если передаём true, это сообщает RecyclerView, что нужно ориентироваться, помимо позиций, ещё и на stableId элементов. 
