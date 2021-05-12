@@ -51,15 +51,15 @@ Note: репозитории могут включать дополнитель�
 [Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)  
 [animated-statelist-drawable](https://github.com/fish-4-fun/animated-statelist-drawable)  
 [AnimatedDrawableSpan](https://github.com/jm25au/AnimatedDrawableSpan)  
+[AnimationDrawableForSound](https://github.com/tttakaoka/AnimationDrawableForSound)  
+[Animated-Vector-Drawables](https://github.com/ANPez/Animated-Vector-Drawables)  
+[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)  
+[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)  
+[vector-compat](https://github.com/wnafee/vector-compat)  
+[swirl](https://github.com/mattprecious/swirl)  
 
 
 
-[](https://github.com/tttakaoka/AnimationDrawableForSound)  
-[](https://github.com/ANPez/Animated-Vector-Drawables)  
-[](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)  
-[](https://github.com/zagum/Android-SwitchIcon)  
-[](https://github.com/wnafee/vector-compat)  
-[](https://github.com/mattprecious/swirl)  
 [](https://github.com/tarek360/Animated-Icons)  
 [](https://github.com/appitventures/Delightful-Animations-Android)  
 [](https://github.com/florent37/AnimatedPencil)  
