@@ -38,10 +38,13 @@ Note: репозитории могут включать дополнитель�
 [Proandroiddev by Droidcon](https://proandroiddev.com/)
 
 ## GitHub Libraries
-[xFallView](https://github.com/docentTSR/xFallView)  
-
 [krop](https://github.com/avito-tech/krop)  
 [scissors](https://github.com/lyft/scissors)  
+[xFallView](https://github.com/docentTSR/xFallView)  
+
+
+
+
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [cascade](https://github.com/saket/cascade)  
 [NestedRecyclerSample](https://github.com/minarja1/NestedRecyclerSample)  
