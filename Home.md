@@ -38,23 +38,22 @@ Note: репозитории могут включать дополнитель�
 [Proandroiddev by Droidcon](https://proandroiddev.com/)
 
 ## GitHub Libraries
-[krop](https://github.com/avito-tech/krop)  
-[scissors](https://github.com/lyft/scissors)  
-[xFallView](https://github.com/docentTSR/xFallView)  
-
-
-
-
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
-[cascade](https://github.com/saket/cascade)  
+[Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
+[bottomsheet-imagepicker](https://github.com/kroegerama/bottomsheet-imagepicker)  
+[cascade Popup Menu](https://github.com/saket/cascade)  
+[krop](https://github.com/avito-tech/krop)  
 [NestedRecyclerSample](https://github.com/minarja1/NestedRecyclerSample)  
 [PhotoView](https://github.com/Baseflow/PhotoView)  
-[bottomsheet-imagepicker](https://github.com/kroegerama/bottomsheet-imagepicker)  
+[scissors](https://github.com/lyft/scissors)  
 [ScrollGalleryView](https://github.com/VEINHORN/ScrollGalleryView)  
-[Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
+[xFallView](https://github.com/docentTSR/xFallView)  
 [Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)  
-[](https://github.com/fish-4-fun/animated-statelist-drawable)  
-[](https://github.com/jm25au/AnimatedDrawableSpan)  
+[animated-statelist-drawable](https://github.com/fish-4-fun/animated-statelist-drawable)  
+[AnimatedDrawableSpan](https://github.com/jm25au/AnimatedDrawableSpan)  
+
+
+
 [](https://github.com/tttakaoka/AnimationDrawableForSound)  
 [](https://github.com/ANPez/Animated-Vector-Drawables)  
 [](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)  
