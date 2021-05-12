@@ -12,7 +12,8 @@
 
 ## YouTube Channels
 [Google Developers](https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw)   
-[Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)
+[Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)  
+[Android Broadcast](https://www.youtube.com/channel/UCKsqMPIIhev3qbMxCL8Emvw)
 
 ## Sample Repositories
 
@@ -29,7 +30,6 @@ Note: репозитории могут включать дополнитель�
 [GitHub Google Ads](https://github.com/googleads)   
 [GitHub Firebase](https://github.com/firebase)  
 [GitHub Material Components](https://github.com/material-components)
-
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
 
 ## Sources
