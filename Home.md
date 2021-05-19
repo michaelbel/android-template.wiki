@@ -13,6 +13,8 @@
 ## YouTube Channels
 [Google Developers](https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw)   
 [Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)  
+[Android](https://www.youtube.com/channel/UC9M7-jzdU8CVrQo1JwmIdWA)  
+[Firebase](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)  
 [Android Broadcast](https://www.youtube.com/channel/UCKsqMPIIhev3qbMxCL8Emvw)
 
 ## Sample Repositories
