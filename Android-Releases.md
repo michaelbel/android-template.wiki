@@ -85,19 +85,18 @@
 ### Android 9 Pie (API 28)
 [**New features and APIs**](https://d.android.com/about/versions/pie/android-9.0)
 
-### Android 8.1 Oreo (API 27)
-[**New features and APIs**](https://d.android.com/about/versions/oreo/android-8.1)
-1. Android Oreo (Go edition)
-2. Neural Networks API
-3. Autofill framework updates
-4. Notifications
-5. EditText update
-6. Programmatic Safe Browsing actions
-7. Video thumbnail extractor
-8. Shared memory API
-9. WallpaperColors API
-10. Fingerprint updates
-11. Cryptography updates
+### [Android 8.1 Oreo (API Level 27)](https://d.android.com/about/versions/oreo/android-8.1)
+1. [Go edition](https://d.android.com/about/versions/oreo/android-8.1#go)
+2. [Neural Networks API](https://d.android.com/about/versions/oreo/android-8.1#nnapi)
+3. [Autofill framework updates](https://d.android.com/about/versions/oreo/android-8.1#autofill)
+4. [Notifications](https://d.android.com/about/versions/oreo/android-8.1#notify)
+5. [EditText update](https://d.android.com/about/versions/oreo/android-8.1#edittext)
+6. [Programmatic Safe Browsing actions](https://d.android.com/about/versions/oreo/android-8.1#safebrowsing)
+7. [Video thumbnail extractor](https://d.android.com/about/versions/oreo/android-8.1#video-thumbnail)
+8. [Shared memory API](https://d.android.com/about/versions/oreo/android-8.1#sharedmemory)
+9. [WallpaperColors API](https://d.android.com/about/versions/oreo/android-8.1#wallpaper)
+10. [Fingerprint updates](https://d.android.com/about/versions/oreo/android-8.1#fingerprint)
+11. [Cryptography updates](https://d.android.com/about/versions/oreo/android-8.1#crypto)
 
 ### Android 8.0 Oreo (API 26)
 [**New features and APIs**](https://d.android.com/about/versions/oreo/android-8.0)
