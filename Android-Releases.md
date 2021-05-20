@@ -118,8 +118,7 @@
 ### Android 7.0 Mougat (API 24)
 [**New features and APIs**](https://d.android.com/about/versions/nougat/android-7.0)
 
-### Android 6.0 Marshmallow (API 23)
-[**New features and APIs**](https://d.android.com/about/versions/marshmallow/android-6.0)
+### [Android 6.0 Marshmallow (API Level 23)](https://d.android.com/about/versions/marshmallow/android-6.0)
 1. [Fingerprint Authentication](https://d.android.com/about/versions/marshmallow/android-6.0#fingerprint-authentication)  
 2. [Confirm Credential](https://d.android.com/about/versions/marshmallow/android-6.0#confirm-credential)  
 3. [App Linking](https://d.android.com/training/app-links)  
