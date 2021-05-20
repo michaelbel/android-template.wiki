@@ -1,9 +1,9 @@
-[**Non-backward compatibility Android APIs list**](https://developer.android.com/about/versions)
+[**Non-backward compatibility Android APIs list**](https://d.android.com/about/versions)
 
 ***
 
 ### Android 12 S (API 31)
-[**New features and APIs**](https://developer.android.com/about/versions/12/features)
+[**New features and APIs**](https://d.android.com/about/versions/12/features)
 1. [Widgets improvements](https://d.android.com/about/versions/12/features/widgets)
 2. [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
 3. [Splash screen API](https://d.android.com/about/versions/12/features/splash-screen)
@@ -41,16 +41,16 @@
 35. [Device chipset information](https://d.android.com/about/versions/12/features#soc-info)
 
 ### Android 11 R (API 30)
-[**New features and APIs**](https://developer.android.com/about/versions/11/features)
+[**New features and APIs**](https://d.android.com/about/versions/11/features)
 
 ### Android 10 Q (API 29)
-[**New features and APIs**](https://developer.android.com/about/versions/10/features)
+[**New features and APIs**](https://d.android.com/about/versions/10/features)
 
 ### Android 9 Pie (API 28)
-[**New features and APIs**](https://developer.android.com/about/versions/pie/android-9.0)
+[**New features and APIs**](https://d.android.com/about/versions/pie/android-9.0)
 
 ### Android 8.1 Oreo (API 27)
-[**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.1)
+[**New features and APIs**](https://d.android.com/about/versions/oreo/android-8.1)
 1. Android Oreo (Go edition)
 2. Neural Networks API
 3. Autofill framework updates
@@ -64,10 +64,10 @@
 11. Cryptography updates
 
 ### Android 8.0 Oreo (API 26)
-[**New features and APIs**](https://developer.android.com/about/versions/oreo/android-8.0)
+[**New features and APIs**](https://d.android.com/about/versions/oreo/android-8.0)
 
 ### Android 7.1 Mougat (API 25)
-[**New features and APIs**](https://developer.android.com/about/versions/nougat/android-7.1)
+[**New features and APIs**](https://d.android.com/about/versions/nougat/android-7.1)
 1. App Shortcuts
 2. Image Keyboard Support
 3. New Professional Emoji
@@ -80,27 +80,29 @@
 10. New Screen Densities for Wear Devices
 
 ### Android 7.0 Mougat (API 24)
-[**New features and APIs**](https://developer.android.com/about/versions/nougat/android-7.0)
+[**New features and APIs**](https://d.android.com/about/versions/nougat/android-7.0)
 
 ### Android 6.0 Marshmallow (API 23)
-[**New features and APIs**](https://developer.android.com/about/versions/marshmallow/android-6.0)
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
-1. []()  
+[**New features and APIs**](https://d.android.com/about/versions/marshmallow/android-6.0)
+1. [Fingerprint Authentication](https://d.android.com/about/versions/marshmallow/android-6.0#fingerprint-authentication)  
+2. [Confirm Credential](https://d.android.com/about/versions/marshmallow/android-6.0#confirm-credential)  
+3. [App Linking](https://d.android.com/training/app-links)  
+4. [Auto Backup for Apps](https://d.android.com/training/backup/autosyncapi)  
+5. [Direct Share](https://d.android.com/about/versions/marshmallow/android-6.0#direct-share)  
+6. [Voice Interactions](https://d.google.com/voice-actions/interaction/)  
+7. [Assist API](https://d.android.com/about/versions/marshmallow/android-6.0#assist)  
+8. [Adoptable Storage Devices](https://d.android.com/about/versions/marshmallow/android-6.0#adoptable-storage)  
+9. [Notifications](https://d.android.com/about/versions/marshmallow/android-6.0#notifications)  
+10. [Bluetooth Stylus Support](https://d.android.com/about/versions/marshmallow/android-6.0#bluetooth-stylus)  
+11. [Improved Bluetooth Low Energy Scanning](https://d.android.com/about/versions/marshmallow/android-6.0#ble-scanning)  
+12. [Hotspot 2.0 Release 1 Support](https://d.android.com/about/versions/marshmallow/android-6.0#hotspot)  
+13. [4K Display Mode](https://d.android.com/about/versions/marshmallow/android-6.0#4K-display)  
+14. [Themeable ColorStateLists](https://d.android.com/about/versions/marshmallow/android-6.0#behavior-themeable-colorstatelists)  
+15. [Audio Features](https://d.android.com/about/versions/marshmallow/android-6.0#audio)  
+16. [Video Features](https://d.android.com/about/versions/marshmallow/android-6.0#video)  
+17. [Camera Flashlight API](https://d.android.com/about/versions/marshmallow/android-6.0#flashlight)  
+18. [Camera Reprocessing API](https://d.android.com/about/versions/marshmallow/android-6.0#reprocessing)  
+19. [Android for Work Features](https://d.android.com/about/versions/marshmallow/android-6.0#afw)  
 
 ### Android 5.1 Lolipop (API 22)
 [**New features and APIs**](https://developer.android.com/about/versions/lollipop/android-5.1)
