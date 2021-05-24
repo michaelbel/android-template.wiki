@@ -164,6 +164,5 @@
 * [Printing Framework: Render PDF as bitmap](https://d.android.com/about/versions/lollipop/android-5.0#PDFRender)
 * [System: App usage statistics](https://d.android.com/about/versions/lollipop/android-5.0#AppUsageStatistics)
 * [Testing and accessibility improvements](https://d.android.com/about/versions/lollipop/android-5.0#TestingA11yImprovements)
-* [IME: Easier switching between input languages](https://d.android.com/about/versions/lollipop/android-5.0#Switching)
 * [Manifest Declarations: Declarable required features](https://d.android.com/about/versions/lollipop/android-5.0#ManifestFeatures)
 * [Manifest Declarations: User permissions](https://d.android.com/about/versions/lollipop/android-5.0#Permissions)
