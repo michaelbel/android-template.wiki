@@ -161,7 +161,6 @@
 * [Scheduling jobs](https://d.android.com/about/versions/lollipop/android-5.0#JobScheduler)
 * [Developer tools for battery usage](https://d.android.com/about/versions/lollipop/android-5.0#PowerMeasurementTools)
 * [Android in the Workplace and in Education](https://d.android.com/about/versions/lollipop/android-5.0#Enterprise)
-* [Printing Framework: Render PDF as bitmap](https://d.android.com/about/versions/lollipop/android-5.0#PDFRender)
 * [System: App usage statistics](https://d.android.com/about/versions/lollipop/android-5.0#AppUsageStatistics)
 * [Testing and accessibility improvements](https://d.android.com/about/versions/lollipop/android-5.0#TestingA11yImprovements)
 * [Manifest Declarations: Declarable required features](https://d.android.com/about/versions/lollipop/android-5.0#ManifestFeatures)
