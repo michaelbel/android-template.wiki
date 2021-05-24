@@ -138,8 +138,8 @@
 
 ### [Android 5.0 Lolipop (API Level 21)](https://d.android.com/about/versions/lollipop/android-5.0)
 * [Material design support](https://d.android.com/about/versions/lollipop/android-5.0#MaterialDesign)
+
 * [Concurrent documents and activities in the recents screen](https://d.android.com/about/versions/lollipop/android-5.0#Recents)
-* [WebView updates](https://d.android.com/about/versions/lollipop/android-5.0#WebView)
 * [Screen capturing and sharing](https://d.android.com/about/versions/lollipop/android-5.0#ScreenCapture)
 * [Lock screen notifications](https://d.android.com/about/versions/lollipop/android-5.0#LockscreenNotifications)
 * [Notifications metadata](https://d.android.com/about/versions/lollipop/android-5.0#NotificationsMetadata)
