@@ -6,7 +6,7 @@
 * [Widgets improvements](https://d.android.com/about/versions/12/features/widgets)
 * [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
 * [Splash screen API](https://d.android.com/about/versions/12/features/splash-screen)
-4. [New phone call notifications allowing for ranking importance of incoming calls](https://d.android.com/about/versions/12/features#new-calls)
+* [New phone call notifications allowing for ranking importance of incoming calls](https://d.android.com/about/versions/12/features#new-calls)
 5. [Enriched image support for notifications](https://d.android.com/about/versions/12/features#enriched_image_support_for_notifications)
 6. [Rounded corner APIs](https://d.android.com/about/versions/12/features#rounded_corner_apis)
 7. [Picture in Picture (PiP) improvements](https://d.android.com/about/versions/12/features#pip-improvements)
