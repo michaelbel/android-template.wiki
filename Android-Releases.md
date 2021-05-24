@@ -125,7 +125,7 @@
 * [App Linking](https://d.android.com/training/app-links)
 * [Auto Backup for Apps](https://d.android.com/training/backup/autosyncapi)
 * [Direct Share](https://d.android.com/about/versions/marshmallow/android-6.0#direct-share)
-6. [Voice Interactions](https://developer.google.com/voice-actions/interaction/)
+* [Voice Interactions](https://developer.google.com/voice-actions/interaction/)
 7. [Assist API](https://d.android.com/about/versions/marshmallow/android-6.0#assist)
 8. [Adoptable Storage Devices](https://d.android.com/about/versions/marshmallow/android-6.0#adoptable-storage)
 9. [Notifications](https://d.android.com/about/versions/marshmallow/android-6.0#notifications)
