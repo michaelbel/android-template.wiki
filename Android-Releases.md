@@ -4,7 +4,7 @@
 
 ### [Android 12 S (API Level 31)](https://d.android.com/about/versions/12/features)
 * [Widgets improvements](https://d.android.com/about/versions/12/features/widgets)
-2. [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
+* [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
 3. [Splash screen API](https://d.android.com/about/versions/12/features/splash-screen)
 4. [New phone call notifications allowing for ranking importance of incoming calls](https://d.android.com/about/versions/12/features#new-calls)
 5. [Enriched image support for notifications](https://d.android.com/about/versions/12/features#enriched_image_support_for_notifications)
