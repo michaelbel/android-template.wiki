@@ -149,7 +149,6 @@
 * [Storage: Directory selection](https://d.android.com/about/versions/lollipop/android-5.0#DirectorySelection)
 * [Multiple network connections](https://d.android.com/about/versions/lollipop/android-5.0#Multinetwork)
 * [Bluetooth Low Energy](https://d.android.com/about/versions/lollipop/android-5.0#BluetoothBroadcasting)
-* [NFC enhancements](https://d.android.com/about/versions/lollipop/android-5.0#NFCEnhancements)
 * [Scheduling jobs](https://d.android.com/about/versions/lollipop/android-5.0#JobScheduler)
 * [Developer tools for battery usage](https://d.android.com/about/versions/lollipop/android-5.0#PowerMeasurementTools)
 * [Android in the Workplace and in Education](https://d.android.com/about/versions/lollipop/android-5.0#Enterprise)
