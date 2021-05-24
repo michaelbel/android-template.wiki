@@ -132,9 +132,9 @@
 19. [Android for Work Features](https://d.android.com/about/versions/marshmallow/android-6.0#afw)
 
 ### [Android 5.1 Lolipop (API Level 22)](https://d.android.com/about/versions/lollipop/android-5.1)
-1. [Multiple SIM Card Support](https://d.android.com/about/versions/lollipop/android-5.1#multisim)
-2. [Deprecated HTTP Classes](https://d.android.com/about/versions/lollipop/android-5.1#http)
-3. [Carrier Services](https://d.android.com/about/versions/lollipop/android-5.1#carrier)
+* [Multiple SIM Card Support](https://d.android.com/about/versions/lollipop/android-5.1#multisim)
+* [Deprecated HTTP Classes](https://d.android.com/about/versions/lollipop/android-5.1#http)
+* [Carrier Services](https://d.android.com/about/versions/lollipop/android-5.1#carrier)
 
 ### [Android 5.0 Lolipop (API Level 21)](https://d.android.com/about/versions/lollipop/android-5.0)
 * [Material design support](https://d.android.com/about/versions/lollipop/android-5.0#MaterialDesign)
