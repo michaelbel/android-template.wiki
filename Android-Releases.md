@@ -78,11 +78,17 @@
 36. [Data sharing with content capture service](https://d.android.com/about/versions/11/features#share-data-with-content-capture-service)
 
 ### [Android 10 Q (API 29)](https://d.android.com/about/versions/10/features)
+* [Security enhancements](https://d.android.com/about/versions/10/features#security)
+* todo add more
 
 ### [Android 9 Pie (API Level 28)](https://d.android.com/about/versions/pie/android-9.0)
+* [Indoor positioning with Wi-Fi RTT](https://d.android.com/about/versions/pie/android-9.0#rtt)
+* [Display cutout support](https://d.android.com/about/versions/pie/android-9.0#cutout)
+* [Notifications](https://developer.android.com/about/versions/pie/android-9.0#notifications)
+* todo add more
 
 ### [Android 8.1 Oreo (API Level 27)](https://d.android.com/about/versions/oreo/android-8.1)
-1. [Go edition](https://d.android.com/about/versions/oreo/android-8.1#go)
+* [Go edition](https://d.android.com/about/versions/oreo/android-8.1#go)
 2. [Neural Networks API](https://d.android.com/about/versions/oreo/android-8.1#nnapi)
 3. [Autofill framework updates](https://d.android.com/about/versions/oreo/android-8.1#autofill)
 4. [Notifications](https://d.android.com/about/versions/oreo/android-8.1#notify)
@@ -95,9 +101,11 @@
 11. [Cryptography updates](https://d.android.com/about/versions/oreo/android-8.1#crypto)
 
 ### [Android 8.0 Oreo (API Level 26)](https://d.android.com/about/versions/oreo/android-8.0)
+* [Picture-in-Picture mode](https://d.android.com/guide/topics/ui/picture-in-picture)
+* todo add more
 
 ### [Android 7.1 Nougat (API Level 25)](https://d.android.com/about/versions/nougat/android-7.1)
-1. [App Shortcuts](https://d.android.com/guide/topics/ui/shortcuts)
+* [App Shortcuts](https://d.android.com/guide/topics/ui/shortcuts)
 2. [Image Keyboard Support](https://d.android.com/about/versions/nougat/android-7.1#img-kbd)
 3. [New Professional Emoji](https://d.android.com/about/versions/nougat/android-7.1#new-emoji)
 4. [Enhanced Live Wallpaper Metadata](https://d.android.com/about/versions/nougat/android-7.1#live-wp-metadata)
@@ -109,6 +117,8 @@
 10. [New Screen Densities for Wear Devices](https://d.android.com/about/versions/nougat/android-7.1#wear-screen)
 
 ### [Android 7.0 Nougat (API Level 24)](https://d.android.com/about/versions/nougat/android-7.0)
+* [Multi-window Support](https://d.android.com/about/versions/nougat/android-7.0#multi-window_support)
+* todo add more
 
 ### [Android 6.0 Marshmallow (API Level 23)](https://d.android.com/about/versions/marshmallow/android-6.0)
 * [Fingerprint Authentication](https://d.android.com/about/versions/marshmallow/android-6.0#fingerprint-authentication)
