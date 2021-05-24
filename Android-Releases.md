@@ -162,6 +162,5 @@
 * [Developer tools for battery usage](https://d.android.com/about/versions/lollipop/android-5.0#PowerMeasurementTools)
 * [Android in the Workplace and in Education](https://d.android.com/about/versions/lollipop/android-5.0#Enterprise)
 * [System: App usage statistics](https://d.android.com/about/versions/lollipop/android-5.0#AppUsageStatistics)
-* [Testing and accessibility improvements](https://d.android.com/about/versions/lollipop/android-5.0#TestingA11yImprovements)
 * [Manifest Declarations: Declarable required features](https://d.android.com/about/versions/lollipop/android-5.0#ManifestFeatures)
 * [Manifest Declarations: User permissions](https://d.android.com/about/versions/lollipop/android-5.0#Permissions)
