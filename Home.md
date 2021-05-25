@@ -11,18 +11,18 @@
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
 
 ## YouTube Channels
+[Android](https://www.youtube.com/c/android)  
+[Android Developers](https://www.youtube.com/c/AndroidDevelopers)  
+[Android Broadcast](https://www.youtube.com/c/AndroidBroadcast)  
+[Material Design](https://www.youtube.com/c/MaterialDesign)  
 [Google Developers](https://www.youtube.com/googlecode)   
 [Google Chrome Developers](https://www.youtube.com/c/GoogleChromeDevelopers)  
 [Google Maps Platform](https://www.youtube.com/c/GoogleMapsPlatform)  
-[Google Play](https://www.youtube.com/user/googleplay)
-[Android Developers](https://www.youtube.com/c/AndroidDevelopers)  
-[Android](https://www.youtube.com/c/android)  
+[Google Play](https://www.youtube.com/user/googleplay)  
 [Google Design](https://www.youtube.com/c/googledesign)  
-[Material Design](https://www.youtube.com/c/MaterialDesign)  
 [Firebase](https://www.youtube.com/c/firebase)  
 [Flutter](https://www.youtube.com/c/flutterdev)  
-[TensorFlow](https://www.youtube.com/c/TensorFlow)  
-[Android Broadcast](https://www.youtube.com/c/AndroidBroadcast)
+[TensorFlow](https://www.youtube.com/c/TensorFlow)
 
 ## Sample Repositories
 
