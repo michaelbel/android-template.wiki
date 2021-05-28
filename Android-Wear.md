@@ -1,1 +1,1 @@
-1
+[**Get started with Wear OS**](https://d.android.com/training/wearables)
