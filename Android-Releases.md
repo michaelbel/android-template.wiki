@@ -129,7 +129,6 @@
 * [Assist API](https://d.android.com/about/versions/marshmallow/android-6.0#assist)
 * [Adoptable Storage Devices](https://d.android.com/about/versions/marshmallow/android-6.0#adoptable-storage)
 * [Notifications](https://d.android.com/about/versions/marshmallow/android-6.0#notifications)
-10. [Bluetooth Stylus Support](https://d.android.com/about/versions/marshmallow/android-6.0#bluetooth-stylus)
 11. [Improved Bluetooth Low Energy Scanning](https://d.android.com/about/versions/marshmallow/android-6.0#ble-scanning)
 12. [Hotspot 2.0 Release 1 Support](https://d.android.com/about/versions/marshmallow/android-6.0#hotspot)
 13. [4K Display Mode](https://d.android.com/about/versions/marshmallow/android-6.0#4K-display)
