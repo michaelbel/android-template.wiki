@@ -35,11 +35,10 @@ SOLID — Аббревиатура включающая 5 основных пр�
 **Dependency inversion** -  
 
 # Clean
-
-MVC - 
-MVP - 
-MVVM - 
-MVI - 
+**MVC** — Model-View-Controller  
+**MVP** — Model-View-Presenter  
+**MVVM** — Model-View-ViewModel  
+**MVI** — Model-View-Intent
 
 # Design Patterns
 **Singleton** — когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.
