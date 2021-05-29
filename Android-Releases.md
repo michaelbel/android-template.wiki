@@ -78,8 +78,9 @@
 36. [Data sharing with content capture service](https://d.android.com/about/versions/11/features#share-data-with-content-capture-service)
 
 ### [Android 10 Q (API 29)](https://d.android.com/about/versions/10/features)
-* [Security enhancements](https://d.android.com/about/versions/10/features#security)
-* todo add more
+* [Wi-Fi suggestion API for internet connectivity](https://d.android.com/guide/topics/connectivity/wifi-suggest)
+* [Settings panels](https://d.android.com/about/versions/10/features#settings-panels)
+* [Dark theme](https://d.android.com/guide/topics/ui/look-and-feel/darktheme)
 
 ### [Android 9 Pie (API Level 28)](https://d.android.com/about/versions/pie/android-9.0)
 * [Display cutout support](https://d.android.com/about/versions/pie/android-9.0#cutout)
