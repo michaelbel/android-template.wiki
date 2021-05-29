@@ -1,5 +1,7 @@
 [**Android for Developers**](https://d.android.com)  
-[**Core App Quality Checklist**](https://d.android.com/quality)   
+[**Core App Quality Checklist**](https://d.android.com/quality)  
+[**AndroidX Release Notes**](https://developer.android.com/jetpack/androidx/versions/all-channel)  
+[**AndroidX Maven Repository Artifacts**](https://mvnrepository.com/artifact/androidx)
 
 ## Roadmap
 [**Android Developer Roadmap 2021**](https://infinite.education/expertise/Android_Developer_2021)  
@@ -21,14 +23,6 @@
 **Middle** — способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.  
 **Senior** — принимает правильные технологические решения в проекте, которые приносят максимальную пользу бизнесу и минимизируют затраты. Решает проблемы до того, как они появились.  
 **Lead** — руководит командой разработки.
-
-## Release Notes
-[**AndroidX Release Notes**](https://developer.android.com/jetpack/androidx/versions/all-channel)  
-[**Dagger Hilt Release Notes**](https://github.com/google/dagger/releases)  
-[**ExoPlayer Release Notes**](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
-[**Gradle Plugin Release Notes**](https://developer.android.com/studio/releases/gradle-plugin)  
-[**Airbnb Lottie Release Notes**](https://github.com/airbnb/lottie-android/blob/master/CHANGELOG.md)
-[**AndroidX Maven Repository Artifacts**](https://mvnrepository.com/artifact/androidx)
 
 ## YouTube Channels
 [Android](https://www.youtube.com/c/android)  
