@@ -117,8 +117,14 @@
 10. [New Screen Densities for Wear Devices](https://d.android.com/about/versions/nougat/android-7.1#wear-screen)
 
 ### [Android 7.0 Nougat (API Level 24)](https://d.android.com/about/versions/nougat/android-7.0)
-* [Multi-window Support](https://d.android.com/about/versions/nougat/android-7.0#multi-window_support)
-* todo add more
+* [Multi-window Support](https://d.android.com/guide/topics/ui/multi-window)
+* [Notification Enhancements](https://d.android.com/about/versions/nougat/android-7.0#notification_enhancements)
+* [Optimize network data usage](https://d.android.com/training/basics/network-ops/data-saver)
+* [Vulkan graphics API](https://d.android.com/ndk/guides/graphics)
+* [Quick Settings Tile API](https://d.android.com/about/versions/nougat/android-7.0#tile_api)
+* [Multi-locale Support, More Languages](https://d.android.com/guide/topics/resources/multilingual-support)
+* [Scoped Directory Access](https://d.android.com/training/data-storage)
+* [VR Support](https://d.android.com/about/versions/nougat/android-7.0#vr)
 
 ### [Android 6.0 Marshmallow (API Level 23)](https://d.android.com/about/versions/marshmallow/android-6.0)
 * [Fingerprint Authentication](https://d.android.com/about/versions/marshmallow/android-6.0#fingerprint-authentication)
