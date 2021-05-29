@@ -129,7 +129,6 @@
 * [Assist API](https://d.android.com/about/versions/marshmallow/android-6.0#assist)
 * [Adoptable Storage Devices](https://d.android.com/about/versions/marshmallow/android-6.0#adoptable-storage)
 * [Notifications](https://d.android.com/about/versions/marshmallow/android-6.0#notifications)
-12. [Hotspot 2.0 Release 1 Support](https://d.android.com/about/versions/marshmallow/android-6.0#hotspot)
 13. [4K Display Mode](https://d.android.com/about/versions/marshmallow/android-6.0#4K-display)
 14. [Themeable ColorStateLists](https://d.android.com/about/versions/marshmallow/android-6.0#behavior-themeable-colorstatelists)
 15. [Audio Features](https://d.android.com/about/versions/marshmallow/android-6.0#audio)
