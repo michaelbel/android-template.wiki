@@ -20,7 +20,8 @@
 # Hilt
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
-[Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)
+[Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
+[Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
 
 **ViewModelComponent** —  
 
