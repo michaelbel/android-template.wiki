@@ -106,15 +106,9 @@
 
 ### [Android 7.1 Nougat (API Level 25)](https://d.android.com/about/versions/nougat/android-7.1)
 * [App Shortcuts](https://d.android.com/guide/topics/ui/shortcuts)
-2. [Image Keyboard Support](https://d.android.com/about/versions/nougat/android-7.1#img-kbd)
-3. [New Professional Emoji](https://d.android.com/about/versions/nougat/android-7.1#new-emoji)
-4. [Enhanced Live Wallpaper Metadata](https://d.android.com/about/versions/nougat/android-7.1#live-wp-metadata)
-5. [Round Icon Resources](https://d.android.com/about/versions/nougat/android-7.1#circular-icons)
-6. [Storage Manager Intent](https://d.android.com/about/versions/nougat/android-7.1#storage-mgr-intent)
-7. [Improved VR Thread Scheduling](https://d.android.com/about/versions/nougat/android-7.1#vr-scheduling)
-8. [Demo User Hint](https://d.android.com/about/versions/nougat/android-7.1#demo-hint)
-9. [APIs for Carriers and Calling Apps](https://d.android.com/about/versions/nougat/android-7.1#carrier-apis)
-10. [New Screen Densities for Wear Devices](https://d.android.com/about/versions/nougat/android-7.1#wear-screen)
+* [Image Keyboard Support](https://d.android.com/guide/topics/text/image-keyboard)
+* [Round Icon Resources](https://d.android.com/about/versions/nougat/android-7.1#circular-icons)
+* [Storage Manager Intent](https://d.android.com/about/versions/nougat/android-7.1#storage-mgr-intent)
 
 ### [Android 7.0 Nougat (API Level 24)](https://d.android.com/about/versions/nougat/android-7.0)
 * [Multi-window Support](https://d.android.com/guide/topics/ui/multi-window)
