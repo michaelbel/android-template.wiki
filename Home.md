@@ -23,13 +23,12 @@
 **Lead** — руководит командой разработки.
 
 ## Release Notes
-[AndroidX Release Notes](https://developer.android.com/jetpack/androidx/versions/all-channel)  
-[Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
-[ExoPlayer Release Notes](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
-[Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)  
-[Airbnb Lottie Release Notes](https://github.com/airbnb/lottie-android/blob/master/CHANGELOG.md)
-
-[AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)
+[**AndroidX Release Notes**](https://developer.android.com/jetpack/androidx/versions/all-channel)  
+[**Dagger Hilt Release Notes**](https://github.com/google/dagger/releases)  
+[**ExoPlayer Release Notes**](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
+[**Gradle Plugin Release Notes**](https://developer.android.com/studio/releases/gradle-plugin)  
+[**Airbnb Lottie Release Notes**](https://github.com/airbnb/lottie-android/blob/master/CHANGELOG.md)
+[**AndroidX Maven Repository Artifacts**](https://mvnrepository.com/artifact/androidx)
 
 ## YouTube Channels
 [Android](https://www.youtube.com/c/android)  
@@ -46,9 +45,6 @@
 [TensorFlow](https://www.youtube.com/c/TensorFlow)
 
 ## Sample Repositories
-
-Note: репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает много веток для разных версий библиотек.
-
 [GitHub Android](https://github.com/android)   
 [GitHub Android Jetpack](https://github.com/androidx)   
 [Github YouTube](https://github.com/youtube)   
@@ -61,6 +57,8 @@ Note: репозитории могут включать дополнитель�
 [GitHub Firebase](https://github.com/firebase)  
 [GitHub Material Components](https://github.com/material-components)
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
+
+Note: репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает много веток для разных версий библиотек.
 
 ## Sources
 [Medium Android Developers](https://medium.com/androiddevelopers)  
