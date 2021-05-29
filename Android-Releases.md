@@ -102,7 +102,17 @@
 
 ### [Android 8.0 Oreo (API Level 26)](https://d.android.com/about/versions/oreo/android-8.0)
 * [Picture-in-Picture mode](https://d.android.com/guide/topics/ui/picture-in-picture)
-* todo add more
+* [Notifications](https://d.android.com/about/versions/oreo/android-8.0#notifications)
+* [Autofill framework](https://d.android.com/guide/topics/text/autofill)
+* [Downloadable Fonts](https://d.android.com/guide/topics/ui/look-and-feel/downloadable-fonts)
+* [Fonts in XML](https://d.android.com/guide/topics/ui/look-and-feel/fonts-in-xml)
+* [Autosizing TextViews](https://d.android.com/guide/topics/ui/look-and-feel/autosizing-textview)
+* [Adaptive icons](https://d.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
+* [Color management](https://d.android.com/about/versions/oreo/android-8.0#cm)
+* [Multi-display support](https://d.android.com/about/versions/oreo/android-8.0#mds)
+* [Unified layout margins and padding](https://d.android.com/about/versions/oreo/android-8.0#ulmp)
+* [App categories](https://d.android.com/about/versions/oreo/android-8.0#category)
+* [Audio focus enhancements](https://d.android.com/about/versions/oreo/android-8.0#media-af)
 
 ### [Android 7.1 Nougat (API Level 25)](https://d.android.com/about/versions/nougat/android-7.1)
 * [App Shortcuts](https://d.android.com/guide/topics/ui/shortcuts)
