@@ -82,10 +82,12 @@
 * todo add more
 
 ### [Android 9 Pie (API Level 28)](https://d.android.com/about/versions/pie/android-9.0)
-* [Indoor positioning with Wi-Fi RTT](https://d.android.com/about/versions/pie/android-9.0#rtt)
 * [Display cutout support](https://d.android.com/about/versions/pie/android-9.0#cutout)
 * [Notifications](https://developer.android.com/about/versions/pie/android-9.0#notifications)
-* todo add more
+* [Multi-camera support and camera updates](https://d.android.com/about/versions/pie/android-9.0#camera)
+* [ImageDecoder for drawables and bitmaps](https://d.android.com/about/versions/pie/android-9.0#decoding-images)
+* [Animation](https://d.android.com/about/versions/pie/android-9.0#animation)
+* [Interaction with tooltips](https://d.android.com/guide/topics/ui/tooltips)
 
 ### [Android 8.1 Oreo (API Level 27)](https://d.android.com/about/versions/oreo/android-8.1)
 * [Go edition](https://d.android.com/about/versions/oreo/android-8.1#go)
