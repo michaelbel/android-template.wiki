@@ -151,9 +151,3 @@ addOnBackStackChangeListener -
 
 # Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
-
-# Build
-
-## Gradle
-
-## ProGuard
