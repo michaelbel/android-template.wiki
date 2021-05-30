@@ -112,6 +112,7 @@ addOnBackStackChangeListener -
 [Material Design](https://d.android.com/guide/topics/ui/look-and-feel)
 
 # View
+[Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
 [Custom View Components](https://d.android.com/guide/topics/ui/custom-components)  
 [Creating a View Class](https://d.android.com/training/custom-views/create-view)
 [View](https://d.android.com/reference/android/view/View)  
