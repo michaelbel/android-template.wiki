@@ -24,6 +24,10 @@
 * [Device chipset information](https://d.android.com/about/versions/12/features#soc-info)
 
 ### [Android 11 R (API Level 30)](https://d.android.com/about/versions/11/features)
+* [One-time permissions](https://d.android.com/training/permissions/requesting#one-time)
+* [Auto-reset permissions of unused apps](https://d.android.com/training/permissions/requesting#auto-reset-permissions-unused-apps)
+* [Background location access](https://d.android.com/about/versions/11/privacy/location#background-location)
+* [Scoped storage enforcement](https://d.android.com/about/versions/11/privacy/storage)
 * [People and conversations](https://d.android.com/guide/topics/ui/conversations)
 * [Chat Bubbles](https://d.android.com/guide/topics/ui/bubbles)
 * [Wireless debugging](https://d.android.com/studio/run/device#wireless)
