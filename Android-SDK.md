@@ -143,6 +143,14 @@ addOnBackStackChangeListener -
 Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.  
 **setNestedScrollingEnabled(boolean)** — Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.
 
+# ScrollView
+[ScrollView](https://d.android.com/reference/android/widget/ScrollView)  
+[NestedScrollView](https://d.android.com/reference/androidx/core/widget/NestedScrollView)
+
+| Method | Description |
+| :--- | :--- |
+| fillViewport | Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра. |
+
 # LiveData
 [LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
 [LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
