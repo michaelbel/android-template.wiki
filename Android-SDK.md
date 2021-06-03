@@ -20,10 +20,12 @@
 3. Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
 
 ### Launch modes
-**standart** —  
-**singleTop** —  
-**singleTask** —  
-**singleInstance** —
+| Launch mode | Description |
+| :--- | :--- |
+| standart ||
+| singleTop ||
+| singleTask ||
+| singleInstance ||
 
 **OnBackPressedDispatcher** —  
 **SavedStateRegistry** —  
@@ -55,9 +57,11 @@
 **Неявный** — мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
 
 ## Flags
-**FLAG_ACTIVITY_NEW_TASK** —  
-**FLAG_ACTIVITY_SINGLE_TOP** —  
-**FLAG_ACTIVITY_CLEAR_TOP** —
+| Flag | Description |
+| :--- | :--- |
+| FLAG_ACTIVITY_NEW_TASK ||
+| FLAG_ACTIVITY_SINGLE_TOP ||
+| FLAG_ACTIVITY_CLEAR_TOP ||
 
 ## Cases
 1. Запустить новый экземпляр Activity, передав Intent методу startActivity().
@@ -69,18 +73,20 @@
 Получить ссылку на фрагмент: findFragmentByTag() или findFragmentById().
 
 ## Lifecycle
-**onAttach()** —  
-**onCreate()** —  
-**onCreateView()** —  
-**onAcyivityCreated()** —  
-**onViewStateRestored()** —  
-**onStart()** —  
-**onResume()** —  
-**onPause()** —  
-**onStop()** —  
-**onDestroyView()** —  
-**onDestroy()** —  
-**onDetach()** —
+| Method | Description |
+| :--- | :--- |
+| onAttach ||
+| onCreate ||
+| onCreateView ||
+| onAcyivityCreated ||
+| onViewStateRestored ||
+| onStart ||
+| onResume ||
+| onPause ||
+| onStop ||
+| onDestroyView ||
+| onDestroy ||
+| onDetach ||
 
 ## FragmentManager —  
 
@@ -122,10 +128,12 @@ addOnBackStackChangeListener -
 [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 
 ## Methods
-**invalidate(**) —  
-**onLayout()** —  
-**onDraw()** —  
-**onMeasure()** —
+| Method | Description |
+| :--- | :--- |
+| invalidate ||
+| onLayout||
+| onDraw||
+| onMeasure||
 
 # RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
