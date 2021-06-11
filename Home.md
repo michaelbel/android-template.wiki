@@ -1,7 +1,8 @@
 [**Android for Developers**](https://d.android.com)  
 [**Core App Quality Checklist**](https://d.android.com/quality)  
-[**AndroidX Release Notes**](https://developer.android.com/jetpack/androidx/versions/all-channel)  
-[**AndroidX Maven Repository Artifacts**](https://mvnrepository.com/artifact/androidx)
+[**AndroidX Release Notes**](https://d.android.com/jetpack/androidx/versions/all-channel)  
+[**AndroidX Maven Repository Artifacts**](https://mvnrepository.com/artifact/androidx)  
+[Open Source Insights](https://deps.dev)
 
 ## Roadmap
 [**Android Developer Roadmap 2021**](https://infinite.education/expertise/Android_Developer_2021)  
