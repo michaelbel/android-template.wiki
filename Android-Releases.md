@@ -70,6 +70,7 @@
 * [Unified layout margins and padding](https://d.android.com/about/versions/oreo/android-8.0#ulmp)
 * [App categories](https://d.android.com/about/versions/oreo/android-8.0#category)
 * [Audio focus enhancements](https://d.android.com/about/versions/oreo/android-8.0#media-af)
+* [Tooltips](https://d.android.com/guide/topics/ui/tooltips)
 
 ### [Android 7.1 Nougat (API Level 25)](https://d.android.com/about/versions/nougat/android-7.1)
 * [App Shortcuts](https://d.android.com/guide/topics/ui/shortcuts)
