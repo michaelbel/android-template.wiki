@@ -43,6 +43,9 @@ SOLID — Аббревиатура включающая 5 основных пр�
 # Design Patterns
 **Singleton** — когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.
 
-# Dependency Injection
+# Dependency Injection (DI)
 [**Dependency injection in Android**](https://d.android.com/training/dependency-injection)  
 DI увеличивает декомпозицию кода. Или простым языком — уменьшает связность разных участков кода, что даёт нам улучшенную тестируемость, масштабируемость и простоту.
+
+Видеоуроки:  
+[Знакомство с Dagger](https://youtu.be/1dOsef2ZzQ8)
