@@ -1,7 +1,6 @@
 # Features
 Lambda expressions - 
 Inline functions - 
-Extension functions - 
 Null-safety - 
 Smart casts - 
 String templates - 
@@ -30,7 +29,8 @@ List & MutableList
 **CoroutineScope** —  
 
 ## Extension Functions
-[Kotlin Extensions﻿ Site](https://kotlinlang.org/docs/extensions.html)
+[Kotlin Extensions﻿ Site](https://kotlinlang.ru/docs/reference/extensions.html)  
+Kotlin позволяет расширять класс путём добавления нового функционала, не наследуясь от этого класса. Kotlin поддерживает функции-расширения и свойства-расширения. Для того, чтобы объявить функцию-расширение, нам нужно указать в качестве префикса расширяемый тип. Расширения вычисляются статически. Расширения на самом деле не проводят никаких модификаций с классами, которые они расширяют. Объявляя расширение, вы создаёте новую функцию, а не новый член класса.
 
 # Null Safety
 
