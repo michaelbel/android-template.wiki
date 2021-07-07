@@ -1,4 +1,4 @@
-# ExoPlayer
+## ExoPlayer
 [ExoPlayer Site](https://exoplayer.dev)  
 [ExoPlayer Guide](https://developer.android.com/guide/topics/media/exoplayer)  
 [ExoPlayer Release Notes](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
@@ -6,12 +6,12 @@
 [Medium Blog](https://medium.com/google-exoplayer)  
 [Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669)
 
-# In-App Purchase
+## In-App Purchase
 [Google Play's billing system overview](https://developer.android.com/google/play/billing)  
 [Google Play Developer API Purchases subscriptions overview](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions)
 
-# In-App Review
+## In-App Review
 [Google Play In-App Review API](https://developer.android.com/guide/playcore/in-app-review)
 
-# In-App Updates
+## In-App Updates
 [In-app updates](https://developer.android.com/guide/playcore/in-app-updates)
