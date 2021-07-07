@@ -29,7 +29,8 @@ List & MutableList
 **GlobalScope** —  
 **CoroutineScope** —  
 
-# Extension Functions
+## Extension Functions
+[Kotlin Extensions﻿ Site](https://kotlinlang.org/docs/extensions.html)
 
 # Null Safety
 
