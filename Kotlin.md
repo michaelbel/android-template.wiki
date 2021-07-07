@@ -29,6 +29,20 @@ List & MutableList
 **GlobalScope** —  
 **CoroutineScope** —  
 
+# Extension Functions
+
+# Null Safety
+
+# Inline Function
+
+# Delegates
+
+# Sequences
+
+# Sealed classes
+
+# Unit, Any, Nothing
+
 # Parcelize
 [Parcelable implementation generator](https://developer.android.com/kotlin/parcelize)
 
