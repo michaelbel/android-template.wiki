@@ -6,7 +6,7 @@
 [**Семантическое версионирование**](https://semver.org/lang/ru)  
 [**LeakCanary**](https://github.com/square/leakcanary)
 
-# Code Style
+## Code Style
 [**Kotlin style guide**](https://developer.android.com/kotlin/style-guide)   
 [**Surf Android Standart Code Style**](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
 [**Surf Studio Java Code Style**](https://github.com/surfstudio/java-code-style)   
@@ -16,34 +16,42 @@
 [**Mustani Android Convention Cheatsheet**](https://github.com/mastani/android-convention-cheatsheet)  
 [**RedMadRobot Kotlin Style Guide**](https://github.com/RedMadRobot/kotlin-style-guide)
 
-# ООП
+## ООП
 **Объектно-ориентированное программирование (ООП)** - методология программирования, основанная на представлении программы в виде совокупности объектов, каждый из которых является экземпляром определенного класса, а классы образуют иерархию наследования.  
-**Инкапсуляция** —   
-**Полиморфизм** —   
-**Наследование** —   
-**Абстракция** —   
+|Name|Summary|
+|:--|:--|
+|Инкапсуляция||
+|Полиморфизм||
+|Наследование||
+|Абстракция||
 
-# DDD
+## Domain Driven Design (DDD)
 Domain-driven design. Предметно-ориентированное проектирование.
 
-# SOLID
+## SOLID
 SOLID — Аббревиатура включающая 5 основных принципов ООП.  
-**Single responsibility** -   
-**Open–closed** -   
-**Liskov substitution** -   
-**Interface segregation** -   
-**Dependency inversion** -  
+|Name|Summary|
+|:--|:--|
+|Single Responsibility||
+|Open-Closed||
+|Liskov Substitution||
+|Interface Segregation||
+|Dependency Inversion||
 
-# Clean
-**MVC** — Model-View-Controller  
-**MVP** — Model-View-Presenter  
-**MVVM** — Model-View-ViewModel  
-**MVI** — Model-View-Intent
+## Clean
+|Name|Summary|
+|:--|:--|
+|MVC|Model-View-Controller|
+|MVP|Model-View-Presenter|
+|MVI|Model-View-Intent|
+|MVVM|Model-View-ViewModel|
 
-# Design Patterns
-**Singleton** — когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.
+## Design Patterns
+|Name|Summary|
+|:--|:--|
+|Singleton|Когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.|
 
-# Dependency Injection (DI)
+## Dependency Injection (DI)
 [**Dependency injection in Android**](https://d.android.com/training/dependency-injection)  
 DI увеличивает декомпозицию кода. Или простым языком — уменьшает связность разных участков кода, что даёт нам улучшенную тестируемость, масштабируемость и простоту.
 
