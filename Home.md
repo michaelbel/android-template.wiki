@@ -61,6 +61,9 @@
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
 [Proandroiddev by Droidcon](https://proandroiddev.com/)
 
+## Jira
+[Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
+
 ## GitHub Libraries
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
