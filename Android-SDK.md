@@ -171,3 +171,6 @@ addOnBackStackChangeListener -
 
 # Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
+
+## Media
+[Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
