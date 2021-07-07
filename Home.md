@@ -38,7 +38,6 @@
 [Google Maps Platform](https://www.youtube.com/c/GoogleMapsPlatform)  
 [Google Play](https://www.youtube.com/user/googleplay)  
 [Google Design](https://www.youtube.com/c/googledesign)  
-[Firebase](https://www.youtube.com/c/firebase)  
 [Flutter](https://www.youtube.com/c/flutterdev)  
 [TensorFlow](https://www.youtube.com/c/TensorFlow)
 
@@ -52,7 +51,6 @@
 [GitHub Google Codelabs](https://github.com/googlecodelabs)   
 [GitHub Google Developer Training](https://github.com/google-developer-training)   
 [GitHub Google Ads](https://github.com/googleads)   
-[GitHub Firebase](https://github.com/firebase)  
 [GitHub Material Components](https://github.com/material-components)
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
 
