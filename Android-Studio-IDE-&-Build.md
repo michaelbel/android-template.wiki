@@ -8,9 +8,9 @@
 **File** -> **Project Structure** -> **Suggestions**
 
 ## Gradle Plugin
-[**Gradle Plugin Release Notes**](https://developer.android.com/studio/releases/gradle-plugin)
+[Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)
 
 ## ProGuard
 
 ## Lint
-[**Lint Issue Index**](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
+[Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
