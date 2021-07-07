@@ -29,7 +29,7 @@ List & MutableList
 **GlobalScope** —  
 **CoroutineScope** —  
 
-# Parcilize
+# Parcelize
 [Parcelable implementation generator](https://developer.android.com/kotlin/parcelize)
 
 ## Keywords and operators
