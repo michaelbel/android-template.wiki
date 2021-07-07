@@ -9,6 +9,7 @@ Looper
 
 MessageQueue 
 
+## Object class
 
 ## Serialization
 |Name|Summary|
@@ -39,6 +40,12 @@ MessageQueue
 |ArraySet||
 |ArrayList|Чем отличается от LinkedList?|
 |LinkedList||
+
+## Многопоточность
+
+## Рефлексия
+
+## Дженерики
 
 ## Exceptions
 Типы ссылок в Java и где используются?
