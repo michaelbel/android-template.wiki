@@ -6,17 +6,19 @@
 [**Семантическое версионирование**](https://semver.org/lang/ru)  
 [**LeakCanary**](https://github.com/square/leakcanary)
 
-## Code Style
-[**Kotlin style guide**](https://developer.android.com/kotlin/style-guide)   
-[**Surf Android Standart Code Style**](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
-[**Surf Studio Java Code Style**](https://github.com/surfstudio/java-code-style)   
-[**Habr Манифест чистого программирования**](https://habr.com/ru/post/424051/)   
-[**Ajdevy Android Project Guidelines**](https://gist.github.com/ajdevy/9e70df7b82e521668c15aaff24cd4e76)   
-[**Ribot Android Project Guidelines**](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)  
-[**Mustani Android Convention Cheatsheet**](https://github.com/mastani/android-convention-cheatsheet)  
-[**RedMadRobot Kotlin Style Guide**](https://github.com/RedMadRobot/kotlin-style-guide)
+***
 
-## ООП
+## Code Style
+[Kotlin style guide](https://developer.android.com/kotlin/style-guide)   
+[Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
+[Surf Studio Java Code Style](https://github.com/surfstudio/java-code-style)   
+[Habr Манифест чистого программирования](https://habr.com/ru/post/424051/)   
+[Ajdevy Android Project Guidelines](https://gist.github.com/ajdevy/9e70df7b82e521668c15aaff24cd4e76)   
+[Ribot Android Project Guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)  
+[Mustani Android Convention Cheatsheet](https://github.com/mastani/android-convention-cheatsheet)  
+[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
+
+## Object-Oriented Programming (OOP)
 **Объектно-ориентированное программирование (ООП)** - методология программирования, основанная на представлении программы в виде совокупности объектов, каждый из которых является экземпляром определенного класса, а классы образуют иерархию наследования.  
 |Name|Summary|
 |:--|:--|
@@ -25,7 +27,7 @@
 |Наследование||
 |Абстракция||
 
-## Domain Driven Design (DDD)
+## Domain-Driven Design (DDD)
 Domain-driven design. Предметно-ориентированное проектирование.
 
 ## SOLID
@@ -50,6 +52,7 @@ SOLID — Аббревиатура включающая 5 основных пр�
 |Name|Summary|
 |:--|:--|
 |Singleton|Когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android.|
+|Декаратор||
 
 ## Dependency Injection (DI)
 [**Dependency injection in Android**](https://d.android.com/training/dependency-injection)  
