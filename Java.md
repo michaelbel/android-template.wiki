@@ -33,9 +33,6 @@
 |protected||
 |static||
 
-## Методы equals() и hashcode()
-Что будет, если не переопределить метод hashcode()?
-
 ## Collections
 |Name|Summary|
 | :--- | :--- |
@@ -86,7 +83,6 @@ String vs StringBuilder
 
 ## Garbage Collector
 Garbage Collector (GC) — 
-
 
 Handler
 Handler используется для связи между потоками, чаще всего для передачи действия из фонового потока в основной поток Android. UI можно обновлять только из главного потока.
