@@ -23,6 +23,8 @@
 |Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
 ## Activity
+[Activity](https://d.android.com/reference/android/app/Activity)  
+[OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)
 
 |Lifecycle Method|Summary|
 |:---|:---|
@@ -44,9 +46,6 @@
 |singleTop|Он ведет себя почти так же, как и standard, что означает, что экземпляров singleTop Activity можно создать столько, сколько мы захотим. Единственное отличие состоит в том, что если уже есть экземпляр Activity с таким же типом наверху стека в вызывающей задаче, не будет создано никакого нового Activity, вместо этого Intent будет отправлен существующему экземпляру Activity через метод onNewIntent()|
 |singleTask|Activity с singleTask launchMode разрешено иметь только один экземпляр в системе (аля синглтон). Если в системе уже существует экземпляр Activity, вся задача, удерживающая экземпляр, будет перемещен наверх, а Intent будет предоставлен через метод onNewIntent(). В противном случае будет создано новое Activity и помещено в соответствующую задачу. Если в системе еще не было экземпляра singleTask Activity, будет создан новый, и он будет просто помещен вверх стека в той же задаче.|
 |singleInstance|Этот режим очень похож на singleTask, где в системе мог существовать только один экземпляр Activity. Разница в том, что задача, которая располагает этим Activity, может иметь только одно Activity — то, у которого атрибут singleInstance. Если из этого вида Activity вызывается другое Activity, автоматически создается новое задание для размещения этого нового Activity. Аналогичным образом, если вызывается singleInstance Activity, будет создана новая задача для размещения этого Activity.|
-
-**OnBackPressedDispatcher** —  
-**SavedStateRegistry** —  
 
 ***
 
