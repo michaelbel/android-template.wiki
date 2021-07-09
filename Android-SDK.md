@@ -3,6 +3,20 @@
 
 **Android Manifest** — важный факл в корне проекта, который описывает информацию о приложении для инструментов сборки, операционной системы и Google Play.
 
+## Intent
+[Intent](https://developer.android.com/reference/android/content/Intent)  
+[PendingIntent](https://d.android.com/reference/android/app/PendingIntent)
+
+* **Явный интент** — точно знаем, что хотим запустить, например activity или service  
+* **Неявный интент** — мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
+
+**Flags**
+|Flag|Summary|
+|:---|:---|
+|FLAG_ACTIVITY_NEW_TASK||
+|FLAG_ACTIVITY_SINGLE_TOP||
+|FLAG_ACTIVITY_CLEAR_TOP||
+
 ***
 
 # Базовые компоненты приложения
@@ -54,21 +68,6 @@
 
 # AIDL
 [Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)
-
-# Intent
-[Intent](https://developer.android.com/reference/android/content/Intent)  
-[PendingIntent](https://d.android.com/reference/android/app/PendingIntent)
-
-## Виды
-**Явный** — точно знаем, что хотим запустить, например activity или service  
-**Неявный** — мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
-
-## Flags
-| Flag | Description |
-| :--- | :--- |
-| FLAG_ACTIVITY_NEW_TASK ||
-| FLAG_ACTIVITY_SINGLE_TOP ||
-| FLAG_ACTIVITY_CLEAR_TOP ||
 
 ## Cases
 1. Запустить новый экземпляр Activity, передав Intent методу startActivity().
