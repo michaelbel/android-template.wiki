@@ -5,10 +5,16 @@
 
 ## Intent
 [Intent](https://developer.android.com/reference/android/content/Intent)  
+[Intents and Intent Filters](https://d.android.com/guide/components/intents-filters)  
 [PendingIntent](https://d.android.com/reference/android/app/PendingIntent)
 
-* **Явный интент** — точно знаем, что хотим запустить, например activity или service  
-* **Неявный интент** — мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.
+**Intent** — абстрактное описание выполняемой операции.  
+**PendingIntent** — описание намерения и целевого действия, которое нужно выполнить с ним. Предоставляя PendingIntent другому приложению, вы предоставляете ему право выполнять указанную вами операцию, как если бы это другое приложение было вами.
+
+|Intent Type|Summary|
+|:---|:---|
+|Explicit intents|Явный интент. Точно знаем, что хотим запустить, например activity или service.|
+|Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
 **Flags**
 |Flag|Summary|
