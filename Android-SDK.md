@@ -1,3 +1,9 @@
+## Базовые компоненты приложения
+[Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
+[Service](https://d.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
+[BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver) — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.  
+[ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — используется для обмена данными с другими приложениями.
+
 ## Manifest
 [App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)  
 
@@ -16,39 +22,33 @@
 |Explicit intents|Явный интент. Точно знаем, что хотим запустить, например activity или service.|
 |Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
-***
-
-# Базовые компоненты приложения
-[Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
-[Service](https://d.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
-[BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver) — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.  
-[ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — используется для обмена данными с другими приложениями.
-
 ## Activity
 
-### Lifecycle
-**onCreate()** - вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().  
-**onStart()** - activity отрисована и видна пользователю.  
-**onResume()** - вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем.  
-**onPause()** - метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity.  
-**onStop()** - метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.  
-**onDestroy()** - метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.
+|Lifecycle Method|Summary|
+|:---|:---|
+|`onCreate()`|Вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().|
+|`onStart()`|Activity отрисована и видна пользователю.|
+|`onResume()`|Вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем.|
+|`onPause()`|Метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity.|
+|`onStop()`|Метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.|
+|`onDestroy()`|Метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.|
 
-### Samples
+**Samples**
 1. Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume().
 2. Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume().
 3. Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
 
-### Launch modes
-| Launch mode | Description |
-| :--- | :--- |
-| standart ||
-| singleTop ||
-| singleTask ||
-| singleInstance ||
+|Launch Mode|Summary|
+|:---|:---|
+|standart|Режим по умолчанию. Поведение Activity, установленного в этот режим, будет всегда создавать новую Activity, чтобы работать отдельно с каждым отправленным Intent. По сути, если для составления электронного письма отправлено 10 Intent-ов, должно быть запущено 10 Activity, чтобы обслуживать каждый Intent отдельно. В результате на устройстве может быть запущено неограниченное количество таких Activity.|
+|singleTop|Он ведет себя почти так же, как и standard, что означает, что экземпляров singleTop Activity можно создать столько, сколько мы захотим. Единственное отличие состоит в том, что если уже есть экземпляр Activity с таким же типом наверху стека в вызывающей задаче, не будет создано никакого нового Activity, вместо этого Intent будет отправлен существующему экземпляру Activity через метод onNewIntent()|
+|singleTask|Activity с singleTask launchMode разрешено иметь только один экземпляр в системе (аля синглтон). Если в системе уже существует экземпляр Activity, вся задача, удерживающая экземпляр, будет перемещен наверх, а Intent будет предоставлен через метод onNewIntent(). В противном случае будет создано новое Activity и помещено в соответствующую задачу. Если в системе еще не было экземпляра singleTask Activity, будет создан новый, и он будет просто помещен вверх стека в той же задаче.|
+|singleInstance|Этот режим очень похож на singleTask, где в системе мог существовать только один экземпляр Activity. Разница в том, что задача, которая располагает этим Activity, может иметь только одно Activity — то, у которого атрибут singleInstance. Если из этого вида Activity вызывается другое Activity, автоматически создается новое задание для размещения этого нового Activity. Аналогичным образом, если вызывается singleInstance Activity, будет создана новая задача для размещения этого Activity.|
 
 **OnBackPressedDispatcher** —  
 **SavedStateRegistry** —  
+
+***
 
 ## Service
 [Service](https://d.android.com/guide/components/services) — является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.  
