@@ -14,7 +14,7 @@
 [Google Play In-App Review API](https://developer.android.com/guide/playcore/in-app-review)
 
 ## In-App Updates
-[In-app updates](https://developer.android.com/guide/playcore/in-app-updates)
+[In-App Updates](https://developer.android.com/guide/playcore/in-app-updates)
 
 ## MLKit
 [Machine learning for mobile developers](https://developers.google.com/ml-kit)  
