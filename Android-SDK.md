@@ -79,9 +79,11 @@
 
 **FragmentManager** —  
 
-commit() - асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.
-commitNow() - синхронный метод
-commitAllowingStateLoss - это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно
+|Method|Summary|
+|:---|:---|
+|`commit()`|Асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.|
+|`commitNow()`|Синхронный метод.|
+|`commitAllowingStateLoss()`|Это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно.|
 
 setRetainInstance - 
 addOnBackStackChangeListener - 
@@ -96,8 +98,11 @@ addOnBackStackChangeListener -
 
 ## SharedPreferences
 [SharedPreferences](https://d.android.com/reference/android/content/SharedPreferences) — интерфейс для доступа и изменения данных и настроек.  
-**commit()** — синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.  
-**apply()** — асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.
+
+|Method|Summary|
+|:---|:---|
+|`commit()`|Синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.|
+|`apply()`|Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.|
 
 ## View
 [Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
@@ -119,10 +124,11 @@ addOnBackStackChangeListener -
 ## RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
-**setHasFixedSize(boolean)** — Если устанавливаем в true, то это обозначает, что никакой контент или дочерние вьюхи внутри RecyclerView не влияют на его высоту или ширину. Владея этой информацией, RecyclerView не выполнит лишние измерения.  
-**Adapter.setHasStableIds(boolean)** — Если передаём true, это сообщает RecyclerView, что нужно ориентироваться, помимо позиций, ещё и на stableId элементов. 
-Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.  
-**setNestedScrollingEnabled(boolean)** — Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.
+|Method|Description|
+|:---|:---|
+|`setHasFixedSize(boolean)`|Если устанавливаем в true, то это обозначает, что никакой контент или дочерние вьюхи внутри RecyclerView не влияют на его высоту или ширину. Владея этой информацией, RecyclerView не выполнит лишние измерения.|
+|`Adapter.setHasStableIds(boolean)`|Если передаём true, это сообщает RecyclerView, что нужно ориентироваться, помимо позиций, ещё и на stableId элементов. Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.|
+|`setNestedScrollingEnabled(boolean)`|Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.|
 
 ## ScrollView
 [ScrollView](https://d.android.com/reference/android/widget/ScrollView)  
