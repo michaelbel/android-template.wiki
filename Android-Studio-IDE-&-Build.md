@@ -21,4 +21,5 @@ Proguard — это open-source утилита для оптимизации и 
 * Obfuscation — Напоследок, Proguard может превратить весь ваш код в нечитабельное месиво переименовав все классы, методы и поля в наборы случайных (на самом деле не совсем случайных) букв. Это очень полезная опция, так как декомпилировать ваш apk-файл может любой желающий, а разбираться в обфусцированном коде хватит терпения не у каждого.
 
 ## Lint
+[Improve your code with lint checks](https://d.android.com/studio/write/lint)  
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
