@@ -47,13 +47,9 @@
 |singleTask|Activity с singleTask launchMode разрешено иметь только один экземпляр в системе (аля синглтон). Если в системе уже существует экземпляр Activity, вся задача, удерживающая экземпляр, будет перемещен наверх, а Intent будет предоставлен через метод onNewIntent(). В противном случае будет создано новое Activity и помещено в соответствующую задачу. Если в системе еще не было экземпляра singleTask Activity, будет создан новый, и он будет просто помещен вверх стека в той же задаче.|
 |singleInstance|Этот режим очень похож на singleTask, где в системе мог существовать только один экземпляр Activity. Разница в том, что задача, которая располагает этим Activity, может иметь только одно Activity — то, у которого атрибут singleInstance. Если из этого вида Activity вызывается другое Activity, автоматически создается новое задание для размещения этого нового Activity. Аналогичным образом, если вызывается singleInstance Activity, будет создана новая задача для размещения этого Activity.|
 
-***
-
 ## Service
 [Service](https://d.android.com/guide/components/services) — является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.  
-[IntentService](https://d.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.
-
-### Music Service
+[IntentService](https://d.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.  
 [MediaBrowserServiceCompat](https://d.android.com/reference/androidx/media/MediaBrowserServiceCompat)
 
 ## BroadcastReceiver
@@ -62,47 +58,35 @@
 ## ContentProvider
 [ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
-***
-
-# AIDL
-[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)
-
-## Cases
-1. Запустить новый экземпляр Activity, передав Intent методу startActivity().
-2. Запустить службу для выполнения одноразовой операции (например, скачать файл), передав Intent в startService().
-3. Отправить трансляцию другим приложениям, передавав Intent в sendBroadcast(), sendOrderedBroadcast() или sendStickyBroadcast().
-
-# Fragment
+## Fragment
 [Fragment](https://d.android.com/reference/android/app/Fragment)  
 Получить ссылку на фрагмент: findFragmentByTag() или findFragmentById().
 
-## Lifecycle
-| Method | Description |
-| :--- | :--- |
-| onAttach ||
-| onCreate ||
-| onCreateView ||
-| onAcyivityCreated ||
-| onViewStateRestored ||
-| onStart ||
-| onResume ||
-| onPause ||
-| onStop ||
-| onDestroyView ||
-| onDestroy ||
-| onDetach ||
+|Lifecycle Method|Summary|
+|:---|:---|
+|`onAttach()`||
+|`onCreate()`||
+|`onCreateView()`||
+|`onAcyivityCreated()`||
+|`onViewStateRestored()`||
+|`onStart()`||
+|`onResume()`||
+|`onPause()`||
+|`onStop()`||
+|`onDestroyView()`||
+|`onDestroy()`||
+|`onDetach()`||
 
-## FragmentManager —  
+**FragmentManager** —  
 
 commit() - асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.
 commitNow() - синхронный метод
 commitAllowingStateLoss - это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно
 
 setRetainInstance - 
-
 addOnBackStackChangeListener - 
 
-# Sensor
+## Sensor
 [Sensors Overview](https://d.android.com/guide/topics/sensors)
 
 [Sensor](https://d.android.com/reference/android/hardware/Sensor) — Предоставляет методы для определения возможностей, которые доступны конкретному датчику.  
@@ -110,18 +94,12 @@ addOnBackStackChangeListener -
 [SensorEvent](https://d.android.com/reference/android/hardware/SensorEvent) — Предоставляет необработанные данные датчика, включая информацию о точности.  
 [SensorEventListener](https://d.android.com/reference/android/hardware/SensorEventListener) — Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
-# SharedPreferences
+## SharedPreferences
 [SharedPreferences](https://d.android.com/reference/android/content/SharedPreferences) — интерфейс для доступа и изменения данных и настроек.  
 **commit()** — синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.  
 **apply()** — асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.
 
-# Doze Mode
-[Doze Mode](https://d.android.com/training/monitoring-device-state/doze-standby)
-
-# Material Design
-[Material Design](https://d.android.com/guide/topics/ui/look-and-feel)
-
-# View
+## View
 [Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
 [Custom View Components](https://d.android.com/guide/topics/ui/custom-components)  
 [Creating a View Class](https://d.android.com/training/custom-views/create-view)
@@ -131,15 +109,14 @@ addOnBackStackChangeListener -
 
 [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 
-## Methods
-| Method | Description |
-| :--- | :--- |
-| invalidate ||
-| onLayout||
-| onDraw||
-| onMeasure||
+|Method|Description|
+|:---|:---|
+|`invalidate()`||
+|`onLayout()`||
+|`onDraw()`||
+|`onMeasure()`||
 
-# RecyclerView
+## RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)
 
 **setHasFixedSize(boolean)** — Если устанавливаем в true, то это обозначает, что никакой контент или дочерние вьюхи внутри RecyclerView не влияют на его высоту или ширину. Владея этой информацией, RecyclerView не выполнит лишние измерения.  
@@ -147,31 +124,35 @@ addOnBackStackChangeListener -
 Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.  
 **setNestedScrollingEnabled(boolean)** — Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.
 
-# ScrollView
+## ScrollView
 [ScrollView](https://d.android.com/reference/android/widget/ScrollView)  
 [NestedScrollView](https://d.android.com/reference/androidx/core/widget/NestedScrollView)
 
-| Method | Description |
-| :--- | :--- |
-| fillViewport | Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра. |
+|Method|Description|
+|:---|:---|
+|`fillViewport`|Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра.|
 
-# LiveData
-[LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
-[LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
-[MediatorLiveData](https://d.android.com/reference/android/arch/lifecycle/MediatorLiveData) 
+## Material Design
+[Material Design](https://d.android.com/guide/topics/ui/look-and-feel)
 
-# Bundle
+## Bundle
 [Bundle](https://d.android.com/reference/android/os/Bundle)
 
-# Context
+## Context
 [Context](https://d.android.com/reference/android/content/Context)
 
-# Animations
+## Animations
 [ValueAnimator](https://d.android.com/reference/android/animation/ValueAnimator)  
 [ObjectAnimator](https://d.android.com/reference/android/animation/ObjectAnimator)
 
-# Spannable
+## Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
 
 ## Media
 [Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
+
+## AIDL
+[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)
+
+## Doze Mode
+[Doze Mode](https://d.android.com/training/monitoring-device-state/doze-standby)
