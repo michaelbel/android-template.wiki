@@ -16,13 +16,6 @@
 |Explicit intents|Явный интент. Точно знаем, что хотим запустить, например activity или service.|
 |Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
-**Flags**
-|Flag|Summary|
-|:---|:---|
-|FLAG_ACTIVITY_NEW_TASK||
-|FLAG_ACTIVITY_SINGLE_TOP||
-|FLAG_ACTIVITY_CLEAR_TOP||
-
 ***
 
 # Базовые компоненты приложения
