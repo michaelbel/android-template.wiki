@@ -1,3 +1,8 @@
+## Manifest
+[App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)
+
+***
+
 # Базовые компоненты приложения
 [Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
 [Service](https://d.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
@@ -44,9 +49,6 @@
 [ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
 ***
-
-# AndroidManifest
-[App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)
 
 # AIDL
 [Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)
