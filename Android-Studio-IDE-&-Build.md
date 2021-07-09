@@ -10,6 +10,9 @@
 ## Gradle Plugin
 [Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)
 
+## Configure build variants
+[Configure build variants](https://d.android.com/studio/build/build-variants)
+
 ## ProGuard
 
 ## Lint
