@@ -54,16 +54,16 @@ MutableList
 [Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)  
 [Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)  
 
-Dispatchers
-|Name|Summary|
+**Dispatchers**
+|Dispatcher|Summary|
 |:--|:--|
 |Default||
 |Main||
 |IO||
 
-## Scope functions
+**Scope functions**
 [Kotlin Scope Functions Site](https://kotlinlang.ru/docs/reference/scope-functions.html)  
-|Name|Summary|
+|Function Name|Summary|
 |:--|:--|
 |let||
 |run||
@@ -72,15 +72,15 @@ Dispatchers
 |also|Метод для обмена значениями между двумя переменными без участия третьей переменной.|
 
 ## Special Identifiers
-|Name|Summary|
+|Identifier|Summary|
 |:--|:--|
 |field|Используется внутри метода доступа свойства для ссылки на backing field свойства|
 |it|Используется внутри лямбды, чтобы косвенно ссылаться на ее параметр|
 
-***
+## Parcelable
+[Parcelable implementation generator](https://d.android.com/kotlin/parcelize)
 
-# Parcelize
-[Parcelable implementation generator](https://developer.android.com/kotlin/parcelize)
+***
 
 ## Keywords and operators
 https://kotlinlang.ru/docs/reference/keyword-reference.html
