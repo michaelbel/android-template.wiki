@@ -8,12 +8,13 @@
 **File** -> **Project Structure** -> **Suggestions**
 
 ## Gradle Plugin
-[Gradle Plugin Release Notes](https://developer.android.com/studio/releases/gradle-plugin)
+[Gradle Plugin Release Notes](https://d.android.com/studio/releases/gradle-plugin)
 
 ## Configure build variants
 [Configure build variants](https://d.android.com/studio/build/build-variants)
 
 ## ProGuard
+[Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)
 
 ## Lint
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
