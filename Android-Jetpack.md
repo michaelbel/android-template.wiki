@@ -28,6 +28,11 @@
 
 **ViewModelComponent** —  
 
+## LiveData
+[LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
+[LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
+[MediatorLiveData](https://d.android.com/reference/android/arch/lifecycle/MediatorLiveData) 
+
 ## Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
 [Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
