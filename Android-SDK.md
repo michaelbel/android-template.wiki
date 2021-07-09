@@ -1,5 +1,7 @@
 ## Manifest
-[App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)
+[App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)  
+
+**Android Manifest** — важный факл в корне проекта, который описывает информацию о приложении для инструментов сборки, операционной системы и Google Play.
 
 ***
 
