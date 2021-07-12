@@ -36,7 +36,8 @@
 ## Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
 [Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
-[Navigation Component](https://d.android.com/guide/navigation)
+[Navigation Component](https://d.android.com/guide/navigation)  
+[Navigation best practices for multi-module projects](https://d.android.com/guide/navigation/navigation-multi-module)
 
 ## Paging
 [Paging](https://d.android.com/jetpack/androidx/releases/paging)  
