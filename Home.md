@@ -52,16 +52,16 @@
 [TensorFlow](https://www.youtube.com/c/TensorFlow)
 
 ## Sample Repositories
-[GitHub Android](https://github.com/android)   
-[GitHub Android Jetpack](https://github.com/androidx)   
-[Github YouTube](https://github.com/youtube)   
-[GitHub Google](https://github.com/google)   
-[GitHub Google Archive](https://github.com/googlearchive)   
-[GitHub Google Samples](https://github.com/googlesamples)   
-[GitHub Google Codelabs](https://github.com/googlecodelabs)   
-[GitHub Google Developer Training](https://github.com/google-developer-training)   
-[GitHub Google Ads](https://github.com/googleads)   
-[GitHub Material Components](https://github.com/material-components)
+[GitHub Android](https://github.com/android)  
+[GitHub Android Jetpack](https://github.com/androidx)  
+[Github YouTube](https://github.com/youtube)  
+[GitHub Google](https://github.com/google)  
+[GitHub Google Archive](https://github.com/googlearchive)  
+[GitHub Google Samples](https://github.com/googlesamples)  
+[GitHub Google Codelabs](https://github.com/googlecodelabs)  
+[GitHub Google Developer Training](https://github.com/google-developer-training)  
+[GitHub Google Ads](https://github.com/googleads)  
+[GitHub Material Components](https://github.com/material-components)  
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
 
 Репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает множество веток для разных версий библиотек.
