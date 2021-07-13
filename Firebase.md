@@ -3,7 +3,7 @@
 
 ***
 
-# App Destribution
+## App Destribution
 [Introduction](https://firebase.google.com/docs/app-distribution)  
 
 ### Gradle commands 
