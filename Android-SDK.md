@@ -122,8 +122,8 @@ addOnBackStackChangeListener -
 
 |Method|Description|
 |:---|:---|
-|`invalidate()`||
-|`requestLayout()`||
+|`invalidate()`|Вызывает перерисовку view. Результат вызова этого метода – асинхронный вызов `onDraw()`. Используется, когда нужно перерисовать view без изменения размеров, например, когда изменяется цвет бэкграунда.|
+|`requestLayout()`|Асинхронно вызывает методы `onMesure()` и `onLayout()` на текущей view и на всех родителях.|
 |`onLayout()`||
 |`onDraw()`||
 |`onMeasure()`||
