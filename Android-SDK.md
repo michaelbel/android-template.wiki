@@ -22,6 +22,11 @@
 |Explicit intents|Явный интент. Точно знаем, что хотим запустить, например activity или service.|
 |Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
+## Context
+[Context](https://d.android.com/reference/android/content/Context)
+
+**Чем отличается Activity Context от Application Context.** Оба они являются экземплярами Context, но экземпляр приложения привязан к жизненному циклу приложения, а экземпляр Activity привязан к жизненному циклу Activity. Таким образом, они имеют доступ к разной информации о среде приложения.
+
 ## Activity
 [Activity](https://d.android.com/reference/android/app/Activity)  
 [OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)
@@ -118,6 +123,7 @@ addOnBackStackChangeListener -
 |Method|Description|
 |:---|:---|
 |`invalidate()`||
+|`requestLayout()`||
 |`onLayout()`||
 |`onDraw()`||
 |`onMeasure()`||
@@ -144,9 +150,6 @@ addOnBackStackChangeListener -
 
 ## Bundle
 [Bundle](https://d.android.com/reference/android/os/Bundle)
-
-## Context
-[Context](https://d.android.com/reference/android/content/Context)
 
 ## Animations
 [ValueAnimator](https://d.android.com/reference/android/animation/ValueAnimator)  
