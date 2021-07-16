@@ -162,7 +162,9 @@ addOnBackStackChangeListener -
 [Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
 
 ## AIDL
-[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)
+[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)  
+
+**AIDL** — язык, который используется для межпроцессного взаимодействия в Андроиде. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов, реализующих `Parcelable` и `Serializable`.
 
 ## Doze Mode
 [Doze Mode](https://d.android.com/training/monitoring-device-state/doze-standby)
