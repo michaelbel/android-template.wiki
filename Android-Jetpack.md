@@ -55,6 +55,15 @@
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
 
+**Room Migration**  
+[Check Room Diff](https://hrankit.github.io/RoomSQLiteDifferenceFinder)  
+Чтобы узнать что за ошибки в миграции необходимо взять из Android Logcat Expected и Found версии миграции и сравнить их через сайт. В Found необходимо заранее убрать ''null'', заменив на 'null'. Как правильно создана таблица можно увидеть в файле миграции, который генерирует студия.
+|Type|Summary|
+|:---|:---|
+|TEXT|val it: String|
+|INTEGER|val it: Int, val it: Long, val it: Boolean|
+|REAL|val it: Double, val it: Float|
+
 ### Migration
 [AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
