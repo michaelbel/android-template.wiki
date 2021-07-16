@@ -33,7 +33,10 @@
 ## LiveData
 [LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
 [LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
-[MediatorLiveData](https://d.android.com/reference/android/arch/lifecycle/MediatorLiveData) 
+[MediatorLiveData](https://d.android.com/reference/android/arch/lifecycle/MediatorLiveData)  
+
+Что такое LiveData?  
+Класс, который хранит данные и реализует паттерн `Observable`. LiveData входит в Android Jetpack. Преимущество LiveData перед другими реализациями шаблона Observable в том, что LiveData заточена на работу с жизненными циклами Android компонентов, таких как `Activity`, `Fragment` и `Service`. Для подписки на обновления LiveData используется метод `observe()`, который принимает объект типа `LifecycleOwner` и функциональный интерфейс `Observer`. Интерфейс `LifecycleOwner` реализуется классами Android компонентов, например `AppCompatActivity`, `LifecycleService`, `Fragment`. LiveData доставляет данные только наблюдателям, которые находятся в активном состоянии. Observer входит в активное состояние, когда соответствующий ему lifecycle переходит в состояние `STARTED` или `RESUMED`. LiveData автоматически отписывает наблюдателей, когда их lifecycle переходит в состояние `DESTROYED`.
 
 ## Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
