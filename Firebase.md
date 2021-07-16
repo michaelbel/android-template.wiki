@@ -6,7 +6,7 @@
 ## App Destribution
 [Introduction](https://firebase.google.com/docs/app-distribution)  
 
-### Gradle commands 
+**Gradle commands**  
 **Для создания сборок APK**:  
 `assembleTjDebug` `assembleVcDebug` `assembleDtfDebug`  
 `assembleTjBeta` `assembleVcBeta` `assembleDtfBeta`  
@@ -19,3 +19,5 @@
 
 **Сборка релиза и создание черновиков в Google Play**:  
 `publishDtfReleaseBundle` `publishTjReleaseBundle` `publishVcReleaseBundle`  
+
+## Crashlytics
