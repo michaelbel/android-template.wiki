@@ -74,6 +74,8 @@
 ## Jira
 [Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
 
+## Huawei Mobile Services
+
 ## GitHub Libraries
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
