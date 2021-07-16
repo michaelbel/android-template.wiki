@@ -21,6 +21,8 @@ Proguard обфусцирует код, что усложняет задачу �
 * Optimisation — Помимо удаления ненужного кода, Proguard может оптимизировать код оставшийся. В его арсенале имеется control flow analysis, data-flow analysis, partial evaluation, static single assignment, global value numbering, liveness analysis. Proguard умеет выполнять peephole-оптимизации, уменьшать количество аллокаций переменных, упрощать хвостовые рекурсии и многое другое (wiki). Помимо таких общих операций, у Proguard есть оптимизации, полезные именно для Android-платформы, например, замена enum классов int-ами, удаление логгирующих инструкций.
 * Obfuscation — Напоследок, Proguard может превратить весь ваш код в нечитабельное месиво переименовав все классы, методы и поля в наборы случайных (на самом деле не совсем случайных) букв. Это очень полезная опция, так как декомпилировать ваш apk-файл может любой желающий, а разбираться в обфусцированном коде хватит терпения не у каждого.
 
+**Проблема 64k методов** — 
+
 ## Lint
 [Improve your code with lint checks](https://d.android.com/studio/write/lint)  
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
