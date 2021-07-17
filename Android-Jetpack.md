@@ -85,6 +85,8 @@
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
 
+**Room** – библиотека из набора Android Jetpack. Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
+
 **Room Migration**  
 [Check Room Diff](https://hrankit.github.io/RoomSQLiteDifferenceFinder)  
 Чтобы узнать что за ошибки в миграции необходимо взять из Android Logcat Expected и Found версии миграции и сравнить их через сайт. В Found необходимо заранее убрать ''null'', заменив на 'null'. Как правильно создана таблица можно увидеть в файле миграции, который генерирует студия.
