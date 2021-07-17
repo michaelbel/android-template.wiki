@@ -73,7 +73,11 @@
 
 ## Fragment
 [Fragment](https://d.android.com/reference/android/app/Fragment)  
-Получить ссылку на фрагмент: findFragmentByTag() или findFragmentById().
+
+**Как получить ссылку на фрагмент из активити?**  
+Системное API предоставляет два метода для поиска и получения фрагмента внутри активити: `findFragmentByTag()` и `findFragmentById()`.
+* findFragmentByTag() принимает параметром тег, который передается в методе add() или replace() или в XML в элементе <fragment>. Возвращает null, если фрагмент не найден.
+* findFragmentById() принимает параметром id фрагмента. Если фрагмент добавляется методом add() или replace(), то id фрагмента – это id контейнера, который передается первым параметром. В случае добавления фрагмента через XML, id задается в элементе <fragment>. findFragmentById() возвращает null, если фрагмент не найден.
 
 |Lifecycle Method|Summary|
 |:---|:---|
