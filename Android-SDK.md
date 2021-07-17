@@ -134,8 +134,10 @@ addOnBackStackChangeListener -
 [View](https://d.android.com/reference/android/view/View)  
 [ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
 [View Binding](https://d.android.com/topic/libraries/view-binding)
+[The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)  
 
-[The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
+**Что такое RemoteViews?**  
+Класс RemoteViews описывает иерархию View, которая может отрисовываться в другом процессе. Например RemoteViews используются при создании виджета или кастомного лэйаута для нотификации. При создании объекта RemoteViews в конструктор передается id лэйаута и имя пакета, в котором этот лэйаут хранится. RemoteViews позволяет обрабатывать клик ивенты. Реализуется это не с помощью листенера, а через PendingIntent. Метод RemoteViews.setOnClickPendingIntent(viewId: Int, pendingIntent: PendingIntent) выставляет PendingIntent, который будет вызван при клике на view с соответствующим id.
 
 |Method|Description|
 |:---|:---|
