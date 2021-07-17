@@ -188,6 +188,13 @@ RecyclerView был создан как улучшенная замена ListVi
 ## Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
 
+## Drawable
+[Drawable](https://d.android.com/reference/android/graphics/drawable/Drawable)  
+[Drawable resources](https://d.android.com/guide/topics/resources/drawable-resource)  
+
+**Что такое Compound Drawable?**  
+Compound Drawable – это картинка drawable, который можно добавить в TextView. Часто совместные картинка и текст верстаются с помощью LinearLayout, но использование Compound Drawable более эффективно. Для добавления Compound Drawable используется метод TextView.setCompoundDrawable(left: Drawable?, top: Drawable?, right: Drawable?, bottom: Drawable?). Drawable-объект передается в соответствующий параметр, который задает положение относительно текста. В остальные параметры передается null.
+
 ## Media
 [Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
 
