@@ -172,6 +172,12 @@ RecyclerView был создан как улучшенная замена ListVi
 ## Material Design
 [Material Design](https://d.android.com/guide/topics/ui/look-and-feel)
 
+## Notifications
+[Create and Manage Notification Channels](https://d.android.com/training/notify-user/channels)  
+
+**Что такое Notification Channel?**  
+Начиная с Android 8.0 (API v26) каждому уведомлению должен быть присвоен Notification Channel. Уведомления, которые создаются без Notification Channel, не отображаются пользователю. При создании объекта NotificationChannel необходимо указать id канала, имя и приоритет. Также можно задать настройки канала, такие как звук и вибрацию. Эти настройки применяются для всех уведомлений канала, но могут быть переопределены в самом уведомлении. Созданные каналы отображаются в системных сеттингах приложения. Пользователь может отключать нотификации для определенного канала, а также изменять настройки канала.
+
 ## Bundle
 [Bundle](https://d.android.com/reference/android/os/Bundle)
 
