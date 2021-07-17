@@ -37,6 +37,9 @@
 
 **LiveData** — класс, который хранит данные и реализует паттерн `Observable`. LiveData входит в Android Jetpack. Преимущество LiveData перед другими реализациями шаблона Observable в том, что LiveData заточена на работу с жизненными циклами Android компонентов, таких как `Activity`, `Fragment` и `Service`. Для подписки на обновления LiveData используется метод `observe()`, который принимает объект типа `LifecycleOwner` и функциональный интерфейс `Observer`. Интерфейс `LifecycleOwner` реализуется классами Android компонентов, например `AppCompatActivity`, `LifecycleService`, `Fragment`. LiveData доставляет данные только наблюдателям, которые находятся в активном состоянии. Observer входит в активное состояние, когда соответствующий ему lifecycle переходит в состояние `STARTED` или `RESUMED`. LiveData автоматически отписывает наблюдателей, когда их lifecycle переходит в состояние `DESTROYED`.
 
+**В чем разница между `LiveData.observe()` и `LiveData.observeForever()`?**  
+Метод `LiveData.observe()` принимает два параметра: `lifecycleOwner` и `observer`. LiveData следит за жизненным циклом lifecycleOwner, доставляет ивенты только активным подписчикам и удаляет подписчиков, которые перешли в состояние DESTROYED. Метод `LiveData.observeForever()` принимает один параметр: observer. Этот метод реализует классическую схему шаблона Observer-Observable. Ивенты доставляются подписчику всегда, незавимо от его состояния. Также существует симметричный метод LiveData.removeObserver(), созданный для ручного удаления подписчиков. Обычно метод observeForever() используется в тестах, а не в коде приложения. 
+
 ## Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
 [Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
