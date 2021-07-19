@@ -21,3 +21,4 @@
 `publishDtfReleaseBundle` `publishTjReleaseBundle` `publishVcReleaseBundle`  
 
 ## Crashlytics
+[Firebase Crashlytics Overview](https://firebase.google.com/docs/crashlytics)
