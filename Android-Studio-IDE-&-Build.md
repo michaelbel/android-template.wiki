@@ -16,6 +16,8 @@
 ## Configure build variants
 [Configure build variants](https://d.android.com/studio/build/build-variants)
 
+## CI/CD
+
 ## ProGuard
 [Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)  
 Proguard — инструмент оптимизации и обфускации (запутывание) Java кода. Proguard удаляет неиспользуемые классы и методы из уже скомпилированного приложения. Это позволяло решать проблему 64К методов до появления MultiDex. Java- и Dalvik-байткод легко декомпилировать. Для серверного Java-приложения это не проблема, а вот к байткоду приложения под Android доступ имеет любой пользователь.
