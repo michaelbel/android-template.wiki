@@ -18,6 +18,11 @@
 ## Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
 
+## DataBinding
+[Data Binding Library](https://d.android.com/topic/libraries/data-binding)  
+
+
+
 ## DataStore
 [DataStore ](https://d.android.com/jetpack/androidx/releases/datastore)  
 [DataStore Library](https://d.android.com/topic/libraries/architecture/datastore)
