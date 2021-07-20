@@ -1,5 +1,6 @@
 [**Firebase Sample Repositories**](https://github.com/firebase)  
 [**Firebase YouTube Channel**](https://www.youtube.com/c/firebase)  
+[**Firebase Android Release Notes**](https://firebase.google.com/support/release-notes/android)
 
 ***
 
