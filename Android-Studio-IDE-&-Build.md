@@ -50,3 +50,7 @@ DEX файл – это результат компиляции кода Android
 ## Lint
 [Improve your code with lint checks](https://d.android.com/studio/write/lint)  
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
+
+## Terminal
+**Java Version**  
+javac -version
