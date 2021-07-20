@@ -55,7 +55,13 @@ DEX файл – это результат компиляции кода Android
 **Java Version**  
 javac -version
 
+# Build
+
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
+Отключить offline mode и выполнить команду rebuild
 
 **error: package javax.annotation.processing does not exist import javax.annotation.processing.Generated;**  
 Обновить версию Gradle-плагина, обновить версию Kotlin.
+
+**Gradle: Download annotations-null.pom**  
+Удалить из кода 
