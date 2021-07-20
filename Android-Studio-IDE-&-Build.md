@@ -64,4 +64,4 @@ javac -version
 Обновить версию Gradle-плагина, обновить версию Kotlin.
 
 **Gradle: Download annotations-null.pom**  
-Удалить из кода 
+Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
