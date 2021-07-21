@@ -81,11 +81,6 @@
 1. Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest
 2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
 
-## ViewModel
-[ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
-[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
-[AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
-
 ## Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
@@ -105,9 +100,17 @@
 [AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
-## Startup
+**Startup**  
 [Startup](https://d.android.com/jetpack/androidx/releases/startup)  
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
+
+## View Binding
+[View Binding](https://d.android.com/topic/libraries/view-binding)  
+
+## ViewModel
+[ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
+[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
+[AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
 
 ## ViewPager2
 [ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
