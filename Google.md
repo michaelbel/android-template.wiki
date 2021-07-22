@@ -16,6 +16,8 @@
 ## In-App Updates
 [In-App Updates](https://developer.android.com/guide/playcore/in-app-updates)
 
+## Gson
+
 ## MLKit
 [Machine learning for mobile developers](https://developers.google.com/ml-kit)  
 [ML Kit Overview](https://developers.google.com/ml-kit/guides)
