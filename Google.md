@@ -19,6 +19,9 @@
 ## Gson
 [Gson GitHub](https://github.com/google/gson)
 
+## Material
+[Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)
+
 ## MLKit
 [Machine learning for mobile developers](https://developers.google.com/ml-kit)  
 [ML Kit Overview](https://developers.google.com/ml-kit/guides)
