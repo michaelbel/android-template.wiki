@@ -28,7 +28,7 @@
 [DataStore Library](https://d.android.com/topic/libraries/architecture/datastore)
 
 ## Hilt
-[Dagger GitHub](https://github.com/google/dagger)
+[Dagger GitHub](https://github.com/google/dagger)  
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
 [Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
