@@ -33,6 +33,9 @@
 ## Dynamic Links
 [Firebase Dynamic Links](https://firebase.google.com/docs/dynamic-links)
 
+## Performance Monitoring
+[Firebase Performance Monitoring](https://firebase.google.com/docs/perf-mon)
+
 ## Realtime Database
 
 ## Remote Config
