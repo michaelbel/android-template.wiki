@@ -194,9 +194,6 @@ RecyclerView был создан как улучшенная замена ListVi
 |:---|:---|
 |`fillViewport`|Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра.|
 
-## Material Design
-[Material Design](https://d.android.com/guide/topics/ui/look-and-feel)
-
 ## Notifications
 [Create and Manage Notification Channels](https://d.android.com/training/notify-user/channels)  
 
