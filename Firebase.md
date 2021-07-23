@@ -6,8 +6,8 @@
 
 ## Authentication
 
-## App Destribution
-[Introduction](https://firebase.google.com/docs/app-distribution)  
+## AppDestribution
+[Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
 
 **Gradle commands**  
 **Для создания сборок APK**:  
@@ -35,3 +35,4 @@
 ## Realtime Database
 
 ## Remote Config
+[Firebase Remote Config](https://firebase.google.com/docs/remote-config)
