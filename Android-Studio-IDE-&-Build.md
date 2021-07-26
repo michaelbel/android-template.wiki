@@ -65,3 +65,7 @@ javac -version
 
 **Gradle: Download annotations-null.pom**  
 Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
+
+## Gradle
+**Получить текущий Build Type**  
+`def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"`
