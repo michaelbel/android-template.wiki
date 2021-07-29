@@ -23,7 +23,8 @@
 
 ## Material
 [Material Design for Android](https://d.android.com/guide/topics/ui/look-and-feel)  
-[Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)
+[Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)  
+[Responsive layouts for large screen development](https://d.android.com/large-screens)
 
 ## MLKit
 [Machine learning for mobile developers](https://developers.google.com/ml-kit)  
