@@ -4,6 +4,9 @@
 
 ***
 
+## AdMob
+[GitHub AdMob Firebase Codelabs](https://github.com/googlecodelabs/admob-firebase-codelabs-android)
+
 ## Authentication
 [Firebase Authentication](https://firebase.google.com/docs/auth)
 
