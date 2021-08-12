@@ -5,8 +5,8 @@
 ***
 
 ## AdMob
-[GitHub AdMob Firebase Codelabs](https://github.com/googlecodelabs/admob-firebase-codelabs-android)  
-[Banner Ads](https://developers.google.com/admob/android/banner)
+[Banner Ads](https://developers.google.com/admob/android/banner)  
+[GitHub GoogleAds Mobile Android Examples](https://github.com/googleads/googleads-mobile-android-examples)
 
 ## Authentication
 [Firebase Authentication](https://firebase.google.com/docs/auth)  
