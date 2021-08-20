@@ -13,14 +13,10 @@
 
 ## AppDestribution
 [Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
-
-**Gradle commands**  
-gradlew assembleRelease
-gradlew appDistributionLogin
-gradlew appDistributionUploadRelease 
-
-**Сборка релиза и создание черновиков в Google Play**:  
-`publishDtfReleaseBundle` `publishTjReleaseBundle` `publishVcReleaseBundle`  
+`gradlew assembleRelease` — создать сборку  
+`gradlew appDistributionLogin` — зарегистрировать приложение  
+`gradlew appDistributionUploadRelease` — загрузить сборку в AppTester  
+Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console.
 
 ## Cloud Messaging
 [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
