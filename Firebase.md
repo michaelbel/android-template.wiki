@@ -15,15 +15,9 @@
 [Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
 
 **Gradle commands**  
-**Для создания сборок APK**:  
-`assembleTjDebug` `assembleVcDebug` `assembleDtfDebug`  
-`assembleTjBeta` `assembleVcBeta` `assembleDtfBeta`  
-`assembleTjRelease` `assembleVcRelease` `assembleDtfRelease`  
-
-**Для загрузки сборок в AppTester**:  
-`appDistributionUploadVcDebug` `appDistributionUploadDtfDebug` `appDistributionUploadTjDebug`  
-`appDistributionUploadVcBeta` `appDistributionUploadDtfBeta` `appDistributionUploadTjBeta`  
-`appDistributionUploadVcRelease` `appDistributionUploadDtfRelease` `appDistributionUploadTjRelease`  
+gradlew assembleRelease
+gradlew appDistributionLogin
+gradlew appDistributionUploadRelease 
 
 **Сборка релиза и создание черновиков в Google Play**:  
 `publishDtfReleaseBundle` `publishTjReleaseBundle` `publishVcReleaseBundle`  
