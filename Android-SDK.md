@@ -172,7 +172,8 @@ addOnBackStackChangeListener -
 
 ## RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)  
-[GitHub RecyclerView PrefetchViewPool](https://github.com/vivid-money/prefetchviewpool)
+[GitHub RecyclerView PrefetchViewPool](https://github.com/vivid-money/prefetchviewpool)  
+[Windows 11: Добавляем поддержку клавиатуры в Android-приложение](https://habr.com/ru/company/funcorp/blog/571952)
 
 **В чем разница между ListView и RecyclerView?**  
 RecyclerView был создан как улучшенная замена ListView. В целом RecyclerView имеет более гибкий API, чем ListView, благодаря хорошему дизайну и соответствию принципу единственной ответсвенности. Основные отличия следующие:
