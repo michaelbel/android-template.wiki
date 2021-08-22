@@ -15,7 +15,8 @@
 ## Intent
 [Intent](https://developer.android.com/reference/android/content/Intent)  
 [Intents and Intent Filters](https://d.android.com/guide/components/intents-filters)  
-[PendingIntent](https://d.android.com/reference/android/app/PendingIntent)
+[PendingIntent](https://d.android.com/reference/android/app/PendingIntent)  
+[Habr: Все о PendingIntents](https://habr.com/ru/company/otus/blog/560492)
 
 **Intent** — абстрактное описание выполняемой операции.  
 **PendingIntent** — описание намерения и целевого действия, которое нужно выполнить с ним. Предоставляя PendingIntent другому приложению, вы предоставляете ему право выполнять указанную вами операцию, как если бы это другое приложение было вами.
