@@ -15,15 +15,14 @@
 [Compose Academy](https://compose.academy)  
 [Jetpack Compose Concepts Every Developer Should Know](https://medium.com/captech-corner/jetpack-compose-concepts-every-developer-should-know-5bcb47914542)  
 [Compose Samples GitHub](https://github.com/android/compose-samples)  
-[Accompanist: Utils for Jetpack Compose](https://google.github.io/accompanist/)
+[Accompanist: Utils for Jetpack Compose](https://google.github.io/accompanist)  
+[Jetpack Compose Roadmap](https://d.android.com/jetpack/androidx/compose-roadmap)
 
 ## Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
 
 ## DataBinding
 [Data Binding Library](https://d.android.com/topic/libraries/data-binding)  
-
-
 
 ## DataStore
 [DataStore ](https://d.android.com/jetpack/androidx/releases/datastore)  
