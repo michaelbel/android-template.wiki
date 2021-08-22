@@ -242,6 +242,7 @@ Application Not Responding – это системный диалог, кото�
 Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в бэкграунд потоке.
 
 ## Testing
+[Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240)
 
 Kotest  
 JUnit  
