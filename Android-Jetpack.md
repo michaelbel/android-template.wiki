@@ -18,7 +18,8 @@
 [Accompanist: Utils for Jetpack Compose](https://google.github.io/accompanist)  
 [Jetpack Compose Roadmap](https://d.android.com/jetpack/androidx/compose-roadmap)  
 [Accompanist — первый аккорд. Обзор библиотеки для Jetpack Compose](https://habr.com/ru/company/surfstudio/blog/570994)  
-[A Vocabulary of Jetpack Compose Terms](https://www.pamelaahill.com/post/a-vocabulary-of-jetpack-compose-terms)
+[A Vocabulary of Jetpack Compose Terms](https://www.pamelaahill.com/post/a-vocabulary-of-jetpack-compose-terms)  
+[Jetpack Compose: styling Text](https://alexzh.com/jetpack-compose-styling-text)
 
 ## Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
