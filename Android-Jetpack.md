@@ -87,6 +87,7 @@
 ## Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
+[Habr: Используем join в SQLite-запросах Room для android](https://habr.com/ru/post/570400)
 
 **Room** – библиотека из набора Android Jetpack. Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
 
