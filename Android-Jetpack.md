@@ -109,7 +109,10 @@
 [AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
-**Startup**  
+## SplashScreen
+[Migrate your existing splash screen implementation to Android 12](https://d.android.com/about/versions/12/splash-screen-migration)
+
+## Startup  
 [Startup](https://d.android.com/jetpack/androidx/releases/startup)  
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
