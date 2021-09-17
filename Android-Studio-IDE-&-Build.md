@@ -56,6 +56,9 @@ DEX файл – это результат компиляции кода Android
 javac -version
 
 # Build
+|Command|Summary|
+|:---|:---|
+|`gradlew signinReport`|Получить SHA-1|
 
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
 Отключить offline mode и выполнить команду rebuild
