@@ -79,7 +79,8 @@
 ## GitHub Libraries
 |Name|Repo|
 |:---|:---|
-|[Compose Live Text](https://github.com/pengj/compose-live-text)||
+|[Compose LiveText](https://github.com/pengj/compose-live-text)||
+|[Compose RichText](https://github.com/halilozercan/compose-richtext/)|A collection of Compose libraries for advanced text formatting and alternative display types|
 
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
