@@ -32,7 +32,7 @@
 [RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
 
 |Name|Summary|
-| :--- | :--- |
+|:---|:---|
 |Junior|Способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.|
 |Middle|Способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.|
 |Senior|Принимает правильные технологические решения в проекте, которые приносят максимальную пользу бизнесу и минимизируют затраты. Решает проблемы до того, как они появились.|
@@ -77,6 +77,10 @@
 ## Huawei Mobile Services
 
 ## GitHub Libraries
+|Name|Repo|
+|:---|:---|
+|[Compose Live Text](https://github.com/pengj/compose-live-text)||
+
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
 [bottomsheet-imagepicker](https://github.com/kroegerama/bottomsheet-imagepicker)  
