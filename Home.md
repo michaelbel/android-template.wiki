@@ -81,6 +81,7 @@
 |:---|:---|
 |[Compose LiveText](https://github.com/pengj/compose-live-text)||
 |[Compose RichText](https://github.com/halilozercan/compose-richtext/)|A collection of Compose libraries for advanced text formatting and alternative display types|
+|[SegmentedArcView](https://github.com/edgar-zigis/SegmentedArcView)|Unique & beautiful segmented arc view with rich customisation options! RTL supported|
 
 [AndroidDraw](https://github.com/divyanshub024/AndroidDraw)  
 [Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
