@@ -11,7 +11,7 @@
 ## In-App Purchase
 [Google Play's billing system overview](https://developer.android.com/google/play/billing)  
 [Google Play Developer API Purchases subscriptions overview](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions)  
-[Habr: Android purchases](https://habr.com/ru/company/adapty/blog/575866)
+[Habr: Android purchases](https://habr.com/ru/company/adapty/blog/576164)
 
 ## In-App Review
 [Google Play In-App Review API](https://developer.android.com/guide/playcore/in-app-review)
