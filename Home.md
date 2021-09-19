@@ -79,18 +79,18 @@
 ## GitHub Libraries
 |Name|Repo|
 |:---|:---|
-|[Compose LiveText](https://github.com/pengj/compose-live-text)||
-|[Compose RichText](https://github.com/halilozercan/compose-richtext/)|A collection of Compose libraries for advanced text formatting and alternative display types|
+|[compose-live-text](https://github.com/pengj/compose-live-text)||
+|[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
 |[SegmentedArcView](https://github.com/edgar-zigis/SegmentedArcView)|Unique & beautiful segmented arc view with rich customisation options! RTL supported|
 |[AndroidDraw](https://github.com/divyanshub024/AndroidDraw)|A drawing view for your android application|
+|[Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)|A simple library for parsing and playing links from YouTube, YouTube Music, Vimeo and Rutube is WebView without the need to connect api data services. Request caching is available now|
+|[bottomsheet-imagepicker](https://github.com/kroegerama/bottomsheet-imagepicker)|Bottomsheet Image Picker|
+|[cascade](https://github.com/saket/cascade)|Nested popup menus with smooth height animations|
+|[krop](https://github.com/avito-tech/krop)|Small widget for image cropping in Instagram-like style|
+|[NestedRecyclerSample](https://github.com/minarja1/NestedRecyclerSample)|A sample app for building nested RecyclerViews|
+|[PhotoView](https://github.com/Baseflow/PhotoView)|Implementation of ImageView for Android that supports zooming, by various touch gestures|
+|[scissors](https://github.com/lyft/scissors)|Android image cropping library|
 
-[Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)  
-[bottomsheet-imagepicker](https://github.com/kroegerama/bottomsheet-imagepicker)  
-[cascade Popup Menu](https://github.com/saket/cascade)  
-[krop](https://github.com/avito-tech/krop)  
-[NestedRecyclerSample](https://github.com/minarja1/NestedRecyclerSample)  
-[PhotoView](https://github.com/Baseflow/PhotoView)  
-[scissors](https://github.com/lyft/scissors)  
 [ScrollGalleryView](https://github.com/VEINHORN/ScrollGalleryView)  
 [xFallView](https://github.com/docentTSR/xFallView)  
 [Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)  
