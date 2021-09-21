@@ -55,10 +55,11 @@ DEX файл – это результат компиляции кода Android
 **Java Version**  
 javac -version
 
-# Build
+# Gradle
 |Command|Summary|
 |:---|:---|
 |`gradlew signinReport`|Получить SHA-1|
+|`gradlew detekt`|Запустить анализ Detekt|
 
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
 Отключить offline mode и выполнить команду rebuild
