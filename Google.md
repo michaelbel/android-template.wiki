@@ -18,7 +18,8 @@
 
 ## In-App Updates
 [In-App Updates](https://d.android.com/guide/playcore/in-app-updates)  
-[Test in-app updates](https://d.android.com/guide/playcore/in-app-updates/test)
+[Test in-app updates](https://d.android.com/guide/playcore/in-app-updates/test)  
+[Share app bundles and APKs internally](https://support.google.com/googleplay/android-developer/answer/9844679)
 
 ## Gson
 [Gson GitHub](https://github.com/google/gson)
