@@ -14,10 +14,11 @@
 [Habr: Android purchases](https://habr.com/ru/company/adapty/blog/576164)
 
 ## In-App Review
-[Google Play In-App Review API](https://developer.android.com/guide/playcore/in-app-review)
+[Google Play In-App Review API](https://d.android.com/guide/playcore/in-app-review)
 
 ## In-App Updates
-[In-App Updates](https://developer.android.com/guide/playcore/in-app-updates)
+[In-App Updates](https://d.android.com/guide/playcore/in-app-updates)  
+[Test in-app updates](https://d.android.com/guide/playcore/in-app-updates/test)
 
 ## Gson
 [Gson GitHub](https://github.com/google/gson)
