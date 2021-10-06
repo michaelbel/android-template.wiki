@@ -69,7 +69,9 @@ _Репозитории могут включать дополнительные
 ## Sources
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
-[Proandroiddev by Droidcon](https://proandroiddev.com/)
+[Proandroiddev by Droidcon](https://proandroiddev.com)
+
+[Collective list of public APIs](https://github.com/public-apis/public-apis)
 
 ## Jira
 [Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
