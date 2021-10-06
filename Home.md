@@ -97,6 +97,7 @@ _Репозитории могут включать дополнительные
 |[Animated-Vector-Drawables](https://github.com/ANPez/Animated-Vector-Drawables)|Animated Vector Drawable samples|
 |[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)|An Android app using the AnimatedVectorDrawable support library|
 |[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)|Google launcher-style implementation of switch (enable/disable) icon|
+|[MaterialTimelineView](https://github.com/hypeapps/MaterialTimelineView)|With MaterialTimelineView you can easily create a material looking timeline|
 
 [vector-compat](https://github.com/wnafee/vector-compat)  
 [swirl](https://github.com/mattprecious/swirl)  
