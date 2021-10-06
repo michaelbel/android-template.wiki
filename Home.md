@@ -90,16 +90,12 @@ _Репозитории могут включать дополнительные
 |[NestedRecyclerSample](https://github.com/minarja1/NestedRecyclerSample)|A sample app for building nested RecyclerViews|
 |[PhotoView](https://github.com/Baseflow/PhotoView)|Implementation of ImageView for Android that supports zooming, by various touch gestures|
 |[scissors](https://github.com/lyft/scissors)|Android image cropping library|
+|[ScrollGalleryView](https://github.com/VEINHORN/ScrollGalleryView)|Android image gallery with bottom scroll view|
+|[xFallView](https://github.com/docentTSR/xFallView)|Android library for drawing views like snowfall|
+|[Animated-Vector-Drawables](https://github.com/ANPez/Animated-Vector-Drawables)|Animated Vector Drawable samples|
+|[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)|An Android app using the AnimatedVectorDrawable support library|
+|[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)|Google launcher-style implementation of switch (enable/disable) icon|
 
-[ScrollGalleryView](https://github.com/VEINHORN/ScrollGalleryView)  
-[xFallView](https://github.com/docentTSR/xFallView)  
-[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)  
-[animated-statelist-drawable](https://github.com/fish-4-fun/animated-statelist-drawable)  
-[AnimatedDrawableSpan](https://github.com/jm25au/AnimatedDrawableSpan)  
-[AnimationDrawableForSound](https://github.com/tttakaoka/AnimationDrawableForSound)  
-[Animated-Vector-Drawables](https://github.com/ANPez/Animated-Vector-Drawables)  
-[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)  
-[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)  
 [vector-compat](https://github.com/wnafee/vector-compat)  
 [swirl](https://github.com/mattprecious/swirl)  
 [Animated-Icons](https://github.com/tarek360/Animated-Icons)  
@@ -165,4 +161,5 @@ _Репозитории могут включать дополнительные
 [MultiShapeBlurView](https://github.com/Adnan865/MultiShapeBlurView)  
 [MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker)  
 [VectorMaster](https://github.com/harjot-oberai/VectorMaster)  
-[RichPath](https://github.com/tarek360/RichPath)
+[RichPath](https://github.com/tarek360/RichPath)  
+[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)  
