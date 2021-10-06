@@ -64,7 +64,7 @@
 [GitHub Material Components](https://github.com/material-components)  
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
 
-Репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает множество веток для разных версий библиотек.
+_Репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает множество веток для разных версий библиотек._
 
 ## Sources
 [Medium Android Developers](https://medium.com/androiddevelopers)  
