@@ -39,6 +39,8 @@ Domain-driven design. Предметно-ориентированное прое
 
 ## SOLID
 SOLID — Аббревиатура включающая 5 основных принципов ООП.  
+[S.O.L.I.D Principles: The Kotlin Way](https://medium.com/the-android-caf%C3%A9/solid-principles-the-kotlin-way-ff717c0d60da)
+
 |Name|Summary|
 |:--|:--|
 |Single Responsibility|Принцип единственной ответственности. Каждый класс должен решать только одну задачу. Одна функция должна выполнять только одно законченное действие.|
