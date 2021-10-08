@@ -96,7 +96,8 @@
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
 [Habr: Используем join в SQLite-запросах Room для android](https://habr.com/ru/post/570400)
 
-**Room** – библиотека из набора Android Jetpack. Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
+**Room**  
+Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
 
 **Room Migration**  
 [Check Room Diff](https://hrankit.github.io/RoomSQLiteDifferenceFinder)  
@@ -114,7 +115,7 @@
 # SplashScreen
 [Migrate your existing splash screen implementation to Android 12](https://d.android.com/about/versions/12/splash-screen-migration)
 
-##Startup  
+# Startup  
 [Startup](https://d.android.com/jetpack/androidx/releases/startup)  
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
