@@ -6,6 +6,14 @@ var — изменяемая переменная, val — постоянная 
 
 **What is the difference between val and const val?**  
 
+**When to use lateinit and lazy keywords in kotlin?**  
+
+**What is difference between companion object and object?**  
+
+**Why kotlin classes are final by default?**  
+
+**Difference between == operator and === operator?**  
+
 # Extension Functions
 [Kotlin Extensions﻿ Site](https://kotlinlang.ru/docs/reference/extensions.html)  
 Kotlin позволяет расширять класс путём добавления нового функционала, не наследуясь от этого класса. Kotlin поддерживает функции-расширения и свойства-расширения. Для того, чтобы объявить функцию-расширение, нам нужно указать в качестве префикса расширяемый тип. Расширения вычисляются статически. Расширения на самом деле не проводят никаких модификаций с классами, которые они расширяют. Объявляя расширение, вы создаёте новую функцию, а не новый член класса.
@@ -71,6 +79,9 @@ MutableList
 
 **Scope functions**
 [Kotlin Scope Functions Site](https://kotlinlang.ru/docs/reference/scope-functions.html)  
+
+Scoped functions are functions that execute a block of code within the context of an object. There are five scoped functions in kotlin: let, run, with, also and apply.
+
 |Function Name|Summary|
 |:--|:--|
 |let||
@@ -98,7 +109,7 @@ https://kotlinlang.ru/docs/reference/keyword-reference.html
 **throw** - вызывает исключение
 **typealias** - объявляет псевдоним типа
 
-Модификаторы
+# Modifiers
 
 **crossline** - запрещает нелокальные возвраты в лямбде, передаваемом встроенной функции
 **infix** - позволяет вызывать функцию в инфиксной записи
