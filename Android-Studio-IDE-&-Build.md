@@ -1,9 +1,9 @@
-[**Configure your build**](https://d.android.com/studio/build)  
-[**Connect to a device over Wi-Fi (Android 11+)**](https://d.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi-android-11+)
+[Configure your build](https://d.android.com/studio/build)  
+[Connect to a device over Wi-Fi (Android 11+)](https://d.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi-android-11+)
 
 ***
 
-## Android NDK
+# Android NDK
 **Android NDK** (Native Development Kit) – набор инструментов, которые помогают работать с кодом, написанным на языках C и C++. NDK предоставляет API для доступа к физическим компонентам девайса, таким как сенсоры. Кроме того NDK позволяет скомпилировать и включить в APK C/C++ код, используя Gradle. NDK часто используется в геймдеве для увеличения производительности и для ручного управления памятью. Для взаимодействия нативного и Java-кода используется JNI или JNA.
 
 **Как вызвать нативный код?**  
@@ -12,29 +12,29 @@ JNI (Java Native Interface) – стандартный фреймворк вза
 JNA (Java Native Access) – сторонняя open-source библиотека, ставшая стандартом де-факто. Медленнее чем JNI, но гораздо проще в использовании. В отличие от JNI не требует кодогенерации и написания вспомогательной обвязки. Несколько примеров вызова из Java кода функций бинарных библиотек можно найти на википедии.  
 Когда нативный код исполняемый (.exe в Windows, файл с правом x в Unix), можно запустить его отдельным процессом, как было описано ранее. Но если вы разрабатываете этот бинарный код самостоятельно, то лучше сэкономить на создании отдельного процесса, и выбрать вариант сборки в библиотеку.
 
-## AppBundle
+# AppBundle
 **App Bundle** – это формат архива, который используется для загрузки скомпилированного кода и ресурсов приложения в Google Play. Файл App Bundle имеет расширение .aab, но по сути является zip-архивом, также как .apk и .aar. По своей структуре .aab-пакет похож на .apk-файл. App Bundle содержит dex-файлы, ресурсы и ассеты приложения. App Bundle используется для сборки .apk-файлов, оптимизированных под конкретные конфигурации устройств. Если в Play Store загрузить приложение в виде .apk-файла, то этот файл будет доставляться всем пользователям, кто скачивает приложение. Каждый пользователь получит приложение с картинками для всех плотностей экрана, строками для всех языков, и т.д. Если же опубликовать приложение в виде .aab-файла, то Play Store использует загруженный App Bundle для создания нескольких .apk-файлов. Каждый .apk-файл будет отвечать конкретной конфигурации устройства. При установке приложения пользователь получит только те ресурсы, которые необходимы для корректной работы на его устройстве.
 
-## APK
+# APK
 **Как уменьшить APK?**  
 Подключить к своему приложению `Proguard`. Избавиться от неиспользуемых ресурсов с помощью атрибута `shrinkResources`. Избавиться от ресурсов сторонних библиотек, которые не подходят под вашу локаль, с помощью атрибута `resConfigs`. Сконвертировать все картинки в формат webp или VectorDrawable.
 
-## Studio
+# Studio
 **Проверить новые версии зависимостей**  
 `File` - `Project Structure` — `Suggestions`
 
 **Включить offline-mode**  
 `View` — `Tool Windows` — `Gradle` — `Toggle Offline Mode`
 
-## Gradle Plugin
+# Gradle Plugin
 [Gradle Plugin Release Notes](https://d.android.com/studio/releases/gradle-plugin)
 
-## Configure build variants
+# Configure build variants
 [Configure build variants](https://d.android.com/studio/build/build-variants)
 
-## CI/CD
+# CI/CD
 
-## ProGuard
+# ProGuard
 [Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)  
 Proguard — инструмент оптимизации и обфускации (запутывание) Java кода. Proguard удаляет неиспользуемые классы и методы из уже скомпилированного приложения. Это позволяло решать проблему 64К методов до появления MultiDex. Java- и Dalvik-байткод легко декомпилировать. Для серверного Java-приложения это не проблема, а вот к байткоду приложения под Android доступ имеет любой пользователь.
 Proguard обфусцирует код, что усложняет задачу декомпиляции. Этот инструмент обрабатывает уже скомпилированный Java код, так что он должен работать с любым JVM языком. Точнее сказать, сам язык для Proguard безразличен, важен только байткод. Все манипуляции Proguard-а с байткодом можно разделить на 3 основных категории: Code shrinking, Optimisation и Obfuscation.
@@ -51,14 +51,14 @@ DEX файл – это результат компиляции кода Android
 **Проблема 64k методов**  
 Это ограничение на количество методов в одном .dex-файле. Максимальное количество методов в .dex-файле равно 65536. На ранних версиях Андроида приложение могло иметь только один .dex-файл. Проблема 64К ограничивала количество методов в приложении. Один класс в Java может иметь максимум 64К методов. В Андроиде .dex-файл сделан по образу .class и поэтому наследует это ограничение. Причина ограничения в том, что под индексы ссылок на методы в java- и dalvik-байткоде выделено 16 бит. Т.е. максимальное число 2^16 = 65536. На ранних версиях Андроида единственным решением было уменьшение количества методов. Для этого использовался Proguard. Сейчас проблема решается включением Multidex. В этом случае приложение может иметь более одного .dex-файла.
 
-## Lint
+# Lint
 [Improve your code with lint checks](https://d.android.com/studio/write/lint)  
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
 
-## Detekt
-Падать при WildcardImport
+# Detekt
+**WildcardImport**
 
-## Terminal
+# Terminal
 **Java Version**  
 javac -version
 
@@ -77,6 +77,6 @@ javac -version
 **Gradle: Download annotations-null.pom**  
 Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
 
-## Gradle
+# Gradle
 **Получить текущий Build Type**  
 `def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"`
