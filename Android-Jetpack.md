@@ -4,13 +4,13 @@
 
 ***
 
-## AppSearch
+# AppSearch
 [AppSearch](https://d.android.com/jetpack/androidx/releases/appsearch)
 
-## CameraX
+# CameraX
 [CameraX overview](https://d.android.com/training/camerax)
 
-## Compose
+# Compose
 [Compose](https://d.android.com/jetpack/androidx/releases/compose)  
 [Compose Academy](https://compose.academy)  
 [Jetpack Compose Concepts Every Developer Should Know](https://medium.com/captech-corner/jetpack-compose-concepts-every-developer-should-know-5bcb47914542)  
@@ -23,17 +23,17 @@
 [Jetpack Compose Catalog](https://jetpackcompose.app)  
 [Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)
 
-## Constraintlayout
+# Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
 
-## DataBinding
+# DataBinding
 [Data Binding Library](https://d.android.com/topic/libraries/data-binding)  
 
-## DataStore
+# DataStore
 [DataStore ](https://d.android.com/jetpack/androidx/releases/datastore)  
 [DataStore Library](https://d.android.com/topic/libraries/architecture/datastore)
 
-## Hilt
+# Hilt
 [Dagger GitHub](https://github.com/google/dagger)  
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
@@ -42,7 +42,7 @@
 
 **ViewModelComponent** —  
 
-## LiveData
+# LiveData
 [LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
 [LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
 [MediatorLiveData](https://d.android.com/reference/android/arch/lifecycle/MediatorLiveData)  
@@ -75,21 +75,23 @@
 3. На MediatorLiveData вызывается метод addSource(). В этот метод первым аргументом передается LiveData, на который вызывается transform-оператор (т.е. this).
 4. Вторым аргументом реализуется логика transform-оператора, с использованием функции, переданной в качестве параметра.
 
-## Navigation
+**What is Difference between setValue() and PostValue() in MutableLiveData?**  
+
+# Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
 [Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
 [Navigation Component](https://d.android.com/guide/navigation)  
 [Navigation best practices for multi-module projects](https://d.android.com/guide/navigation/navigation-multi-module)  
 [Animations in Navigation Compose](https://medium.com/androiddevelopers/animations-in-navigation-compose-36d48870776b)
 
-## Paging
+# Paging
 [Paging](https://d.android.com/jetpack/androidx/releases/paging)  
 [Paging 3 library overview](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
 
 1. Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest
 2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
 
-## Room
+# Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
 [Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
 [Habr: Используем join в SQLite-запросах Room для android](https://habr.com/ru/post/570400)
@@ -109,25 +111,25 @@
 [AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
-## SplashScreen
+# SplashScreen
 [Migrate your existing splash screen implementation to Android 12](https://d.android.com/about/versions/12/splash-screen-migration)
 
-## Startup  
+##Startup  
 [Startup](https://d.android.com/jetpack/androidx/releases/startup)  
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
-## View Binding
+# View Binding
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
 
-## ViewModel
+# ViewModel
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
 [ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
 [AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
 
-## ViewPager2
+# ViewPager2
 [ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
 [Migrate from ViewPager to ViewPager2](https://d.android.com/training/animation/vp2-migration)
 
-## WorkManager
+# WorkManager
 [WorkManager](https://d.android.com/jetpack/androidx/releases/work)  
 [Schedule tasks with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager)
