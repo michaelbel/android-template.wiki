@@ -1,4 +1,5 @@
-[Data and file storage overview](https://d.android.com/training/data-storage)
+[Data and file storage overview](https://d.android.com/training/data-storage)  
+[Optimize for Doze and App Standby](https://d.android.com/training/monitoring-device-state/doze-standby)
 
 # Components
 [Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
@@ -238,9 +239,6 @@ Compound Drawable – это картинка drawable, который можн�
 [Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)  
 
 **AIDL** — язык, который используется для межпроцессного взаимодействия в Андроиде. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов, реализующих `Parcelable` и `Serializable`.
-
-# Doze Mode
-[Doze Mode](https://d.android.com/training/monitoring-device-state/doze-standby)
 
 # ANRs
 [ANRs](https://d.android.com/topic/performance/vitals/anr)  
