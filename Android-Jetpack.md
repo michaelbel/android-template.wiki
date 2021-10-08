@@ -41,8 +41,6 @@
 [Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
 [Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
 
-**ViewModelComponent** —  
-
 # LiveData
 [LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
 [LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)  
