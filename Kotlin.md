@@ -1,4 +1,5 @@
-[Kotlin style guide](https://developer.android.com/kotlin/style-guide)
+[Kotlin style guide](https://developer.android.com/kotlin/style-guide)  
+[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
 
 # Extension Functions
 [Kotlin Extensions﻿ Site](https://kotlinlang.ru/docs/reference/extensions.html)  
