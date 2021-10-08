@@ -1,6 +1,11 @@
 [Kotlin style guide](https://developer.android.com/kotlin/style-guide)  
 [RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
 
+**What is the difference between val and var?**  
+var — изменяемая переменная, val — постоянная переменная, которая может быть инициарована только 1 раз.
+
+**What is the difference between val and const val?**  
+
 # Extension Functions
 [Kotlin Extensions﻿ Site](https://kotlinlang.ru/docs/reference/extensions.html)  
 Kotlin позволяет расширять класс путём добавления нового функционала, не наследуясь от этого класса. Kotlin поддерживает функции-расширения и свойства-расширения. Для того, чтобы объявить функцию-расширение, нам нужно указать в качестве префикса расширяемый тип. Расширения вычисляются статически. Расширения на самом деле не проводят никаких модификаций с классами, которые они расширяют. Объявляя расширение, вы создаёте новую функцию, а не новый член класса.
