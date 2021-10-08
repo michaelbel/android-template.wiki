@@ -1,3 +1,5 @@
+[Data and file storage overview](https://d.android.com/training/data-storage)
+
 # Components
 [Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
 [Service](https://d.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
