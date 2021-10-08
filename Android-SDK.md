@@ -1,10 +1,10 @@
-## Components
+# Components
 [Activity](https://d.android.com/reference/android/app/Activity) — представляет UI и функциональность, видимыe пользователю.  
 [Service](https://d.android.com/guide/components/services) — используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем.  
 [BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver) — принимает и обрабатывает события, отправляемые внутри приложения или из других приложений.  
 [ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — используется для обмена данными с другими приложениями.
 
-## Manifest
+# Manifest
 [App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)  
 
 **Android Manifest** — важный факл в корне проекта, который описывает информацию о приложении для инструментов сборки, операционной системы и Google Play.
@@ -12,7 +12,7 @@
 **Может ли AndroidManifest содержать несколько main activity?**  
 Под main activity понимается активити, у которой intent-filter содержит ACTION_MAIN и CATEGORY_LAUNCHER. В AndroidManifest можно добавить несколько main activity. Для каждой активити появится иконка в меню приложений. По-умолчанию будет использоваться иконка и имя приложения, заданные в атрибутах icon и label элемента application в манифесте. Эти атрибуты можно переопределить в элементе activity. Этот механизм может быть полезен для библиотек, которые используются в debug/testing билдах. Так библиотека leakcanary добавляет иконку для запуска своей активити из меню приложений.
 
-## Intent
+# Intent
 [Intent](https://developer.android.com/reference/android/content/Intent)  
 [Intents and Intent Filters](https://d.android.com/guide/components/intents-filters)  
 [PendingIntent](https://d.android.com/reference/android/app/PendingIntent)  
@@ -34,12 +34,12 @@
 |Explicit intents|Явный интент. Точно знаем, что хотим запустить, например activity или service.|
 |Implicit intents|Неявный интент. Мы объявляем действие, например, поделиться ссылкой и система Android определит какие компоненты зарегистрированы для обработки этого действия.|
 
-## Context
+# Context
 [Context](https://d.android.com/reference/android/content/Context)
 
 **Чем отличается Activity Context от Application Context.** Оба они являются экземплярами Context, но экземпляр приложения привязан к жизненному циклу приложения, а экземпляр Activity привязан к жизненному циклу Activity. Таким образом, они имеют доступ к разной информации о среде приложения.
 
-## Application
+# Application
 **Может ли приложение быть запущено в нескольких процессах?**  
 Короткий ответ – Да. Но для начала давайте разберемся чем процесс отличается от потока. Процесс – это сущность на уровне ОС. Каждая программа может быть запущена в одном или нескольких процессах. Поток – это сущность на уровне Runtime Environment. Программа может выполняться в нескольких процессах. В каждом из процессов может быть создано несколько потоков (Java Threads). Вернемся к андроиду. В предыдущем посте мы рассмотрели базовые компоненты и узнали, что каждый из компонентов может быть точкой входа в приложение. По умолчанию компоненты приложения работают в дефолтном процессе, но каждый из компонентов <activity>, <service>, <receiver>, <provider> может иметь поле android:process=”<name>” в андроид манифесте. Кастомное значение этого поля явно говорит системе в каком процессе будет работать компонент. Важно: При старте нового процесса создается инстанс приложения и снова вызывается Application.onCreate(). Если в этом методе вы инициализируете модули или библиотеки, которые используются только в главном процессе, то не забывайте проверять, в каком процессе вы находитесь в момент инициализации.
 
@@ -56,7 +56,7 @@
 4. Закэшированный процесс. К ним относятся пустые процессы, используемые при старте приложений, и процессы, в которых все активити в onStop() состоянии.  
 Система убивает процессы в порядке возрастания их приоритета для восстановления ресурсов.
 
-## Activity
+# Activity
 [Activity](https://d.android.com/reference/android/app/Activity)  
 [OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)
 
@@ -81,18 +81,18 @@
 |singleTask|Activity с singleTask launchMode разрешено иметь только один экземпляр в системе (аля синглтон). Если в системе уже существует экземпляр Activity, вся задача, удерживающая экземпляр, будет перемещен наверх, а Intent будет предоставлен через метод onNewIntent(). В противном случае будет создано новое Activity и помещено в соответствующую задачу. Если в системе еще не было экземпляра singleTask Activity, будет создан новый, и он будет просто помещен вверх стека в той же задаче.|
 |singleInstance|Этот режим очень похож на singleTask, где в системе мог существовать только один экземпляр Activity. Разница в том, что задача, которая располагает этим Activity, может иметь только одно Activity — то, у которого атрибут singleInstance. Если из этого вида Activity вызывается другое Activity, автоматически создается новое задание для размещения этого нового Activity. Аналогичным образом, если вызывается singleInstance Activity, будет создана новая задача для размещения этого Activity.|
 
-## Service
+# Service
 [Service](https://d.android.com/guide/components/services) — является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.  
 [IntentService](https://d.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.  
 [MediaBrowserServiceCompat](https://d.android.com/reference/androidx/media/MediaBrowserServiceCompat)
 
-## BroadcastReceiver
+# BroadcastReceiver
 [BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver)
 
-## ContentProvider
+# ContentProvider
 [ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
-## Permissions
+# Permissions
 **Как изменился location permission в Android 10?**  
 В Android 10 добавлена возможность запретить получение данных локации, когда приложение работает в бэкграунде. Для реализации этой функциональности в Android API v29 добавлен новый permission `ACCESS_BACKGROUND_LOCATION`, который влияет только на запросы локации в бэкграунде. Запрос локации считается сделанным не из бэкраунда, в двух случаях:
 1. Активити приложения видна пользователю, т.е. находится в состоянии `started`;
@@ -100,7 +100,7 @@
 
 `ACCESS_BACKGROUND_LOCATION` – это runtime permission. При запросе этого разрешения пользователь видит диалог с пунктами «Allow all the time» и «Allow only while using the app». Если запрашивать только стандартные разрешения ACCESS_FINE_LOCATION или ACCESS_COARSE_LOCATION, то диалог не будет иметь опцию «Allow all the time».
 
-## Fragment
+# Fragment
 [Fragment](https://d.android.com/reference/android/app/Fragment)  
 
 **Как получить ссылку на фрагмент из активити?**  
@@ -135,7 +135,7 @@
 setRetainInstance - 
 addOnBackStackChangeListener - 
 
-## Sensor
+# Sensor
 [Sensors Overview](https://d.android.com/guide/topics/sensors)
 
 [Sensor](https://d.android.com/reference/android/hardware/Sensor) — Предоставляет методы для определения возможностей, которые доступны конкретному датчику.  
@@ -143,7 +143,7 @@ addOnBackStackChangeListener -
 [SensorEvent](https://d.android.com/reference/android/hardware/SensorEvent) — Предоставляет необработанные данные датчика, включая информацию о точности.  
 [SensorEventListener](https://d.android.com/reference/android/hardware/SensorEventListener) — Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
-## SharedPreferences
+# SharedPreferences
 [SharedPreferences](https://d.android.com/reference/android/content/SharedPreferences) — интерфейс для доступа и изменения данных и настроек.  
 
 |Method|Summary|
@@ -151,7 +151,7 @@ addOnBackStackChangeListener -
 |`commit()`|Синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.|
 |`apply()`|Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.|
 
-## View
+# View
 [Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
 [Custom View Components](https://d.android.com/guide/topics/ui/custom-components)  
 [Creating a View Class](https://d.android.com/training/custom-views/create-view)
@@ -174,7 +174,7 @@ addOnBackStackChangeListener -
 **Для чего нужен метод View.forceLayout()?**  
 При вызове метода requestLayout() на ViewGroup, новое измерение дочерних view не гарантируется. Вместо этого используются закэшированные значения. Метод View.forceLayout() инвалидирует закэшированные размеры view, чем провоцирует измерение, при вызове requestLayout() на родительском ViewGroup. forceLayout() не вызывает requestLayout() на view, или ее родителях. Этот метод используется только в связке с requestLayout().
 
-## RecyclerView
+# RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)  
 [GitHub RecyclerView PrefetchViewPool](https://github.com/vivid-money/prefetchviewpool)  
 [Windows 11: Добавляем поддержку клавиатуры в Android-приложение](https://habr.com/ru/company/funcorp/blog/571952)
@@ -192,7 +192,7 @@ RecyclerView был создан как улучшенная замена ListVi
 |`Adapter.setHasStableIds(boolean)`|Если передаём true, это сообщает RecyclerView, что нужно ориентироваться, помимо позиций, ещё и на stableId элементов. Рекомендуется использовать stableId для каждого ViewHolder — это помогает RecyclerView переиспользовать вьюхи, если меняется список.|
 |`setNestedScrollingEnabled(boolean)`|Если вам не нужно, чтобы этот контейнер прокручивался внутри другого скролла, тогда передавайте false. Отключение позволяет не выполнять дополнительные вычисления для жестов.|
 
-## ScrollView
+# ScrollView
 [ScrollView](https://d.android.com/reference/android/widget/ScrollView)  
 [NestedScrollView](https://d.android.com/reference/androidx/core/widget/NestedScrollView)
 
@@ -200,41 +200,41 @@ RecyclerView был создан как улучшенная замена ListVi
 |:---|:---|
 |`fillViewport`|Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра.|
 
-## Notifications
+# Notifications
 [Create and Manage Notification Channels](https://d.android.com/training/notify-user/channels)  
 
 **Что такое Notification Channel?**  
 Начиная с Android 8.0 (API v26) каждому уведомлению должен быть присвоен Notification Channel. Уведомления, которые создаются без Notification Channel, не отображаются пользователю. При создании объекта NotificationChannel необходимо указать id канала, имя и приоритет. Также можно задать настройки канала, такие как звук и вибрацию. Эти настройки применяются для всех уведомлений канала, но могут быть переопределены в самом уведомлении. Созданные каналы отображаются в системных сеттингах приложения. Пользователь может отключать нотификации для определенного канала, а также изменять настройки канала.
 
-## Bundle
+# Bundle
 [Bundle](https://d.android.com/reference/android/os/Bundle)
 
-## Animations
+# Animations
 [ValueAnimator](https://d.android.com/reference/android/animation/ValueAnimator)  
 [ObjectAnimator](https://d.android.com/reference/android/animation/ObjectAnimator)
 
-## Spannable
+# Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
 
-## Drawable
+# Drawable
 [Drawable](https://d.android.com/reference/android/graphics/drawable/Drawable)  
 [Drawable resources](https://d.android.com/guide/topics/resources/drawable-resource)  
 
 **Что такое Compound Drawable?**  
 Compound Drawable – это картинка drawable, который можно добавить в TextView. Часто совместные картинка и текст верстаются с помощью LinearLayout, но использование Compound Drawable более эффективно. Для добавления Compound Drawable используется метод TextView.setCompoundDrawable(left: Drawable?, top: Drawable?, right: Drawable?, bottom: Drawable?). Drawable-объект передается в соответствующий параметр, который задает положение относительно текста. В остальные параметры передается null.
 
-## Media
+# Media
 [Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
 
-## AIDL
+# AIDL
 [Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)  
 
 **AIDL** — язык, который используется для межпроцессного взаимодействия в Андроиде. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов, реализующих `Parcelable` и `Serializable`.
 
-## Doze Mode
+# Doze Mode
 [Doze Mode](https://d.android.com/training/monitoring-device-state/doze-standby)
 
-## ANRs
+# ANRs
 [ANRs](https://d.android.com/topic/performance/vitals/anr)  
 
 Application Not Responding – это системный диалог, который показывается пользователю, когда андроид-приложение зависает. Система показывает ANR-диалог если:
@@ -244,7 +244,7 @@ Application Not Responding – это системный диалог, кото�
 Частая причина возникновения ANR – это выполнение I/O операций, таких как чтение и запись в базу данных, в UI потоке.
 Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в бэкграунд потоке.
 
-## Testing
+# Testing
 [Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240)
 
 Kotest  
@@ -252,8 +252,8 @@ JUnit
 Robolectric  
 Espresso
 
-## Window
+# Window
 **Window** – это абстрактный класс, который не является наследником Activity, Fragment или View. Класс Window контролирует что и как рисуется на экране. Активити имеет один инстанс Window, который можно получить методом getWindow(). Window, в свою очередь, имеет объект Surface и единственную иерархию View. Android-приложение использует WindowManager для создания объектов типа Window и Surface, на котором рисуется контент Window. Когда UI должен обновиться, на объекте Surface вызывается метод lockCanvas(), который возвращает объект типа Canvas. Canvas передается вниз по иерархии View, ассоциированной с Window, и каждая view рисует себя на канвасе.
 
-## AppWidget
+# AppWidget
 [Updating your widget for Android 12](https://medium.com/androiddevelopers/updating-your-widget-for-android-12-92e7de87424c)
