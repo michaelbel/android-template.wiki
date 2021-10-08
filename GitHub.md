@@ -1,4 +1,4 @@
-[**How To Securely Build and Sign Your Android App With GitHub Actions**](https://proandroiddev.com/how-to-securely-build-and-sign-your-android-app-with-github-actions-ad5323452ce)
+[How To Securely Build and Sign Your Android App With GitHub Actions](https://proandroiddev.com/how-to-securely-build-and-sign-your-android-app-with-github-actions-ad5323452ce)
 
 # GitFlow
 .github/CODEOWNERS  
