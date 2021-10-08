@@ -1,40 +1,40 @@
-[**Firebase Sample Repositories**](https://github.com/firebase)  
-[**Firebase YouTube Channel**](https://www.youtube.com/c/firebase)  
-[**Firebase Android Release Notes**](https://firebase.google.com/support/release-notes/android)
+[Firebase Sample Repositories](https://github.com/firebase)  
+[Firebase YouTube Channel](https://www.youtube.com/c/firebase)  
+[Firebase Android Release Notes](https://firebase.google.com/support/release-notes/android)
 
 ***
 
-## AdMob
+# AdMob
 [Banner Ads](https://developers.google.com/admob/android/banner)  
 [GitHub GoogleAds Mobile Android Examples](https://github.com/googleads/googleads-mobile-android-examples)
 
-## Authentication
+# Authentication
 [Firebase Authentication](https://firebase.google.com/docs/auth)  
 
-## AppDestribution
+# AppDestribution
 [Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
 `gradlew assembleRelease` — создать сборку  
 `gradlew appDistributionLogin` — зарегистрировать приложение  
 `gradlew appDistributionUploadRelease` — загрузить сборку в AppTester  
 Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console.
 
-## Cloud Messaging
+# Cloud Messaging
 [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
 
-## Cloud Storage
+# Cloud Storage
 [Cloud Storage for Firebase](https://firebase.google.com/docs/storage)
 
-## Crashlytics
+# Crashlytics
 [Firebase Crashlytics Overview](https://firebase.google.com/docs/crashlytics)
 
-## Dynamic Links
+# Dynamic Links
 [Firebase Dynamic Links](https://firebase.google.com/docs/dynamic-links)
 
-## Performance Monitoring
+# Performance Monitoring
 [Firebase Performance Monitoring](https://firebase.google.com/docs/perf-mon)
 
-## Realtime Database
+# Realtime Database
 [Firebase Realtime Database](https://firebase.google.com/docs/database)
 
-## Remote Config
+# Remote Config
 [Firebase Remote Config](https://firebase.google.com/docs/remote-config)
