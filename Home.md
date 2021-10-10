@@ -76,11 +76,9 @@ _Репозитории могут включать дополнительные
 
 ## Huawei Mobile Services
 
-## GitHub Libraries
-|Name|Repo|
+## GitHub Libraries 
+|View Repo Name|Overview|
 |:---|:---|
-|[compose-live-text](https://github.com/pengj/compose-live-text)||
-|[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
 |[SegmentedArcView](https://github.com/edgar-zigis/SegmentedArcView)|Unique & beautiful segmented arc view with rich customisation options! RTL supported|
 |[AndroidDraw](https://github.com/divyanshub024/AndroidDraw)|A drawing view for your android application|
 |[Android-Oembed-Video](https://github.com/TalbotGooday/Android-Oembed-Video)|A simple library for parsing and playing links from YouTube, YouTube Music, Vimeo and Rutube is WebView without the need to connect api data services. Request caching is available now|
@@ -96,6 +94,11 @@ _Репозитории могут включать дополнительные
 |[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)|An Android app using the AnimatedVectorDrawable support library|
 |[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)|Google launcher-style implementation of switch (enable/disable) icon|
 |[MaterialTimelineView](https://github.com/hypeapps/MaterialTimelineView)|With MaterialTimelineView you can easily create a material looking timeline|
+
+|Compose Repo Name|Overview|
+|:---|:---|
+|[compose-live-text](https://github.com/pengj/compose-live-text)||
+|[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
 
 [vector-compat](https://github.com/wnafee/vector-compat)  
 [swirl](https://github.com/mattprecious/swirl)  
