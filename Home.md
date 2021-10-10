@@ -5,7 +5,7 @@
 [Open Source Insights](https://deps.dev)  
 [Google Developer Library](https://devlibrary.withgoogle.com)
 
-## Roadmap
+# Roadmap
 [Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)  
 [Android Developer Roadmap 2020](https://github.com/mobile-roadmap/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
@@ -21,7 +21,7 @@
 [Telegram Chats List](https://github.com/goq/telegram-list)  
 [Public APIs](https://github.com/public-apis/public-apis)
 
-## Code Style 
+# Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
 [Surf Studio Java Code Style](https://github.com/surfstudio/java-code-style)   
 [Habr Манифест чистого программирования](https://habr.com/ru/post/424051/)   
@@ -36,7 +36,7 @@
 |Senior|Принимает правильные технологические решения в проекте, которые приносят максимальную пользу бизнесу и минимизируют затраты. Решает проблемы до того, как они появились.|
 |Lead|Руководит командой разработки.|
 
-## YouTube Channels
+# YouTube Channels
 [Android](https://www.youtube.com/c/android)  
 [Android Developers](https://www.youtube.com/c/AndroidDevelopers)  
 [Android Broadcast](https://www.youtube.com/c/AndroidBroadcast)  
@@ -49,7 +49,7 @@
 [Flutter](https://www.youtube.com/c/flutterdev)  
 [TensorFlow](https://www.youtube.com/c/TensorFlow)
 
-## Sample Repositories
+# Sample Repositories
 [GitHub Android](https://github.com/android)  
 [GitHub Android Jetpack](https://github.com/androidx)  
 [Github YouTube](https://github.com/youtube)  
@@ -64,19 +64,19 @@
 
 _Репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает множество веток для разных версий библиотек._
 
-## Sources
+# Sources
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
 [Proandroiddev by Droidcon](https://proandroiddev.com)
 
 [Collective list of public APIs](https://github.com/public-apis/public-apis)
 
-## Jira
+# Jira
 [Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
 
-## Huawei Mobile Services
+# Huawei Mobile Services
 
-## GitHub Libraries 
+# GitHub Libraries 
 |View Repo Name|Overview|
 |:---|:---|
 |[SegmentedArcView](https://github.com/edgar-zigis/SegmentedArcView)|Unique & beautiful segmented arc view with rich customisation options! RTL supported|
@@ -94,17 +94,17 @@ _Репозитории могут включать дополнительные
 |[AnimatedVectorDrawableCompat-play-to-reset-button](https://github.com/lewismcgeary/AnimatedVectorDrawableCompat-play-to-reset-button)|An Android app using the AnimatedVectorDrawable support library|
 |[Android-SwitchIcon](https://github.com/zagum/Android-SwitchIcon)|Google launcher-style implementation of switch (enable/disable) icon|
 |[MaterialTimelineView](https://github.com/hypeapps/MaterialTimelineView)|With MaterialTimelineView you can easily create a material looking timeline|
+|[vector-compat](https://github.com/wnafee/vector-compat)|A support library for VectorDrawable and AnimatedVectorDrawable classes introduced in Lollipop|
+|[swirl](https://github.com/mattprecious/swirl)|Android's animated fingerprint icon provided in a simple, standalone library|
+|[Animated-Icons](https://github.com/tarek360/Animated-Icons)|Android Animated Icons Library|
+|[Delightful-Animations-Android](https://github.com/appitventures/Delightful-Animations-Android)|Helps you to use animated vector drawables in bottom navigation view|
+|[AnimatedPencil](https://github.com/florent37/AnimatedPencil)|Animated Pencil Action view for Android|
 
 |Compose Repo Name|Overview|
 |:---|:---|
 |[compose-live-text](https://github.com/pengj/compose-live-text)||
 |[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
 
-[vector-compat](https://github.com/wnafee/vector-compat)  
-[swirl](https://github.com/mattprecious/swirl)  
-[Animated-Icons](https://github.com/tarek360/Animated-Icons)  
-[Delightful-Animations-Android](https://github.com/appitventures/Delightful-Animations-Android)  
-[AnimatedPencil](https://github.com/florent37/AnimatedPencil)  
 [bluetooth-state-view](https://github.com/eo/bluetooth-state-view)  
 [donut](https://github.com/futuredapp/donut)  
 [TelegramGallery](https://github.com/qq8585083/TelegramGallery)  
