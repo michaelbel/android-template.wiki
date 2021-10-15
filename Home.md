@@ -113,11 +113,6 @@ _Репозитории могут включать дополнительные
 |[Covert](https://github.com/TradeMe/Covert)|Covert is an Android library for Material Swipe Actions within a RecyclerView|
 |[ImageCropRotateFilter](https://github.com/wangwang4git/ImageCropRotateFilter)|Android Bitmap Crop, Rotate, Filter|
 
-|Compose Repo|Overview|
-|:---|:---|
-|[compose-live-text](https://github.com/pengj/compose-live-text)||
-|[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
-
 |[bubble-layout](https://github.com/tylersuehr7/bubble-layout)||
 |[SocialMentionAutoComplete](https://github.com/ameenmaheen/SocialMentionAutoComplete)||
 |[TileProgressView](https://github.com/iammert/TileProgressView)||
