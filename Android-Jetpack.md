@@ -24,6 +24,10 @@
 [Jetpack Compose Catalog](https://jetpackcompose.app)  
 [Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)
 
+**Compose Sample Repos**  
+[Compose Live Text](https://github.com/pengj/compose-live-text)  
+[Compose Rich Text](https://github.com/halilozercan/compose-richtext)
+
 # Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
 
