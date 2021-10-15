@@ -1,4 +1,4 @@
-[**Android Jetpack**](https://d.android.com/jetpack)  
+[Android Jetpack](https://d.android.com/jetpack)  
 
 **Android Jetpack**  
 Набор библиотек и инструментов, созданный командой Google для упрощения разработки под Android. Jetpack-библиотеки используют пакет androidx.*. Support-библиотеки также стали частью Jetpack.
