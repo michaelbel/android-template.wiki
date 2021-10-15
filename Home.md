@@ -112,22 +112,19 @@ _Репозитории могут включать дополнительные
 |[CalendarView](https://github.com/kizitonwose/CalendarView)|A highly customizable calendar library for Android, powered by RecyclerView|
 |[Covert](https://github.com/TradeMe/Covert)|Covert is an Android library for Material Swipe Actions within a RecyclerView|
 |[ImageCropRotateFilter](https://github.com/wangwang4git/ImageCropRotateFilter)|Android Bitmap Crop, Rotate, Filter|
+|[bubble-layout](https://github.com/tylersuehr7/bubble-layout)|An Android ViewGroup that displays avatar bubbles... similar to the chat bubbles on Facebook Messenger|
+|[SocialMentionAutoComplete](https://github.com/ameenmaheen/SocialMentionAutoComplete)|Android EditText for searching and mentioning user from a source|
+|[Android-LongTouch](https://github.com/jakubkinst/Android-LongTouch)|A small library for adding 3D Touch-like popup to your Android App Views|
+|[ticker](https://github.com/robinhood/ticker)|An Android text view with scrolling text change animation|
+|[OrderSpan](https://github.com/wangli135/OrderSpan)|Android orderd list style|
+|[adp-delightful-details](https://github.com/alexjlockwood/adp-delightful-details)|This sample app accompanies a blog post I wrote on icon animations|
+|[Android-ExpandableTextView](https://github.com/Blogcat/Android-ExpandableTextView)|An expandable TextView for Android applications|
+|[QRCodeScanner](https://github.com/blikoon/QRCodeScanner)|QR Scanning library based on zxing for android devices API 15 and up|
+|[ViewPagerBottomSheet](https://github.com/laenger/ViewPagerBottomSheet)|Use ViewPagers in Bottom Sheets|
+|[Stepper-Touch](https://github.com/DanielMartinus/Stepper-Touch)|Stepper Touch for Android based on MaterialUp submission|
+|[AirBar](https://github.com/5hahryar/AirBar)|A good looking customizable seekBar for android|
+|[ShineButton](https://github.com/ChadCSong/ShineButton)|This is a UI lib for Android. Effects like shining|
 
-|[bubble-layout](https://github.com/tylersuehr7/bubble-layout)||
-|[SocialMentionAutoComplete](https://github.com/ameenmaheen/SocialMentionAutoComplete)||
-|[TileProgressView](https://github.com/iammert/TileProgressView)||
-|[Android-LongTouch](https://github.com/jakubkinst/Android-LongTouch)||
-|[gradients](https://github.com/bakhtiyork/gradients)||
-|[ticker](https://github.com/robinhood/ticker)||
-|[OrderSpan](https://github.com/wangli135/OrderSpan)||
-|[adp-delightful-details](https://github.com/alexjlockwood/adp-delightful-details)||
-|[Android-ExpandableTextView](https://github.com/Blogcat/Android-ExpandableTextView)||
-|[QRCodeScanner](https://github.com/blikoon/QRCodeScanner)||
-|[ViewPagerBottomSheet](https://github.com/laenger/ViewPagerBottomSheet)||
-|[AnimatedBottomBar](https://github.com/Droppers/AnimatedBottomBar)||
-|[Stepper-Touch](https://github.com/DanielMartinus/Stepper-Touch)||
-|[AirBar](https://github.com/5hahryar/AirBar)||
-|[ShineButton](https://github.com/ChadCSong/ShineButton)||
 |[SmoothBottomBar](https://github.com/ibrahimsn98/SmoothBottomBar)||
 |[GaussianBlur](https://github.com/jrvansuita/GaussianBlur)||
 |[ExpansionPanel](https://github.com/florent37/ExpansionPanel)||
