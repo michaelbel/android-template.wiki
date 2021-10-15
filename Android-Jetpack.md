@@ -25,6 +25,7 @@
 [Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)
 
 **Compose Sample Repos:**  
+[Official Jetpack Compose samples](https://github.com/android/compose-samples)  
 [Compose Live Text](https://github.com/pengj/compose-live-text)  
 [Compose Rich Text](https://github.com/halilozercan/compose-richtext)
 
