@@ -68,7 +68,7 @@ SOLID — Аббревиатура включающая 5 основных пр�
 |Observable||
 
 # Dependency Injection (DI)
-[**Dependency injection in Android**](https://d.android.com/training/dependency-injection)  
+[Dependency injection in Android](https://d.android.com/training/dependency-injection)  
 DI увеличивает декомпозицию кода. Или простым языком — уменьшает связность разных участков кода, что даёт нам улучшенную тестируемость, масштабируемость и простоту.
 
 Видеоуроки:  
