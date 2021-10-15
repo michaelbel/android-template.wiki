@@ -97,30 +97,26 @@ _Репозитории могут включать дополнительные
 |[Animated-Icons](https://github.com/tarek360/Animated-Icons)|Android Animated Icons Library|
 |[Delightful-Animations-Android](https://github.com/appitventures/Delightful-Animations-Android)|Helps you to use animated vector drawables in bottom navigation view|
 |[AnimatedPencil](https://github.com/florent37/AnimatedPencil)|Animated Pencil Action view for Android|
+|[bluetooth-state-view](https://github.com/eo/bluetooth-state-view)|Material design animated Bluetooth state view for Android|
+|[donut](https://github.com/futuredapp/donut)|Doughnut-like graph view capable of displaying multiple datasets with assignable colors|
+|[ParallaxViewPager](https://github.com/ybq/ParallaxViewPager)|Android Parallax-ViewPager|
+|[Croppy](https://github.com/lyrebirdstudio/Croppy)|Image Cropping Library for Android|
+|[SimpleCropView](https://github.com/igreenwood/SimpleCropView)|A simple image cropping library for Android|
+|[ItemZoomRecyclerView](https://github.com/x378320002/ItemZoomRecyclerView)|Zoom view from RecyclerView item|
+|[android-snowfall](https://github.com/JetradarMobile/android-snowfall)|Fully customizable implementation of "Snowfall View" on Android|
+|[Konfetti](https://github.com/DanielMartinus/Konfetti)|Celebrate more with this lightweight confetti particle system|
+|[DegreeSeekBar](https://github.com/wuapnjie/DegreeSeekBar)|A Degree Seek Bar like Google Photos|
+|[RoundedBackgroundSpan](https://github.com/Semper-Viventem/RoundedBackgroundSpan)|Draw rounded background for text|
+|[ChipsLayoutManager](https://github.com/BelooS/ChipsLayoutManager)|ChipsLayoutManager (SpanLayoutManager, FlowLayoutManager). A custom layout manager for RecyclerView which mimicric TextView span behaviour, flow layouts behaviour with support of amazing recyclerView features|
+|[DownloadProgress](https://github.com/aloj22/DownloadProgress)|Telegram and whatsapp like download progress indicator|
+|[CalendarView](https://github.com/kizitonwose/CalendarView)|A highly customizable calendar library for Android, powered by RecyclerView|
+|[Covert](https://github.com/TradeMe/Covert)|Covert is an Android library for Material Swipe Actions within a RecyclerView|
 
 |Compose Repo|Overview|
 |:---|:---|
 |[compose-live-text](https://github.com/pengj/compose-live-text)||
 |[compose-richtext](https://github.com/halilozercan/compose-richtext)|A collection of Compose libraries for advanced text formatting and alternative display types|
 
-|[bluetooth-state-view](https://github.com/eo/bluetooth-state-view)||
-|[donut](https://github.com/futuredapp/donut)||
-|[TelegramGallery](https://github.com/qq8585083/TelegramGallery)||
-|[Syntax-View-Android](https://github.com/Badranh/Syntax-View-Android)||
-|[ParallaxViewPager](https://github.com/ybq/ParallaxViewPager)||
-|[Croppy](https://github.com/lyrebirdstudio/Croppy)||
-|[SimpleCropView](https://github.com/igreenwood/SimpleCropView)||
-|[MaterialProgressBar](https://github.com/zhanghai/MaterialProgressBar)||
-|[ItemZoomRecyclerView](https://github.com/x378320002/ItemZoomRecyclerView)||
-|[android-snowfall](https://github.com/JetradarMobile/android-snowfall)||
-|[Konfetti](https://github.com/DanielMartinus/Konfetti)||
-|[DegreeSeekBar](https://github.com/wuapnjie/DegreeSeekBar)||
-|[AndroidVeil](https://github.com/skydoves/AndroidVeil)||
-|[RoundedBackgroundSpan](https://github.com/Semper-Viventem/RoundedBackgroundSpan)||
-|[ChipsLayoutManager](https://github.com/BelooS/ChipsLayoutManager)||
-|[DownloadProgress](https://github.com/aloj22/DownloadProgress)||
-|[CalendarView](https://github.com/kizitonwose/CalendarView)||
-|[Covert](https://github.com/TradeMe/Covert)||
 |[ImageCropRotateFilter](https://github.com/wangwang4git/ImageCropRotateFilter)||
 |[bubble-layout](https://github.com/tylersuehr7/bubble-layout)||
 |[SocialMentionAutoComplete](https://github.com/ameenmaheen/SocialMentionAutoComplete)||
