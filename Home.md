@@ -115,6 +115,7 @@ _Репозитории могут включать дополнительные
 |[bubble-layout](https://github.com/tylersuehr7/bubble-layout)|An Android ViewGroup that displays avatar bubbles... similar to the chat bubbles on Facebook Messenger|
 |[SocialMentionAutoComplete](https://github.com/ameenmaheen/SocialMentionAutoComplete)|Android EditText for searching and mentioning user from a source|
 |[Android-LongTouch](https://github.com/jakubkinst/Android-LongTouch)|A small library for adding 3D Touch-like popup to your Android App Views|
+|[LongPressPopup](https://github.com/RiccardoMoro/LongPressPopup)|Make a Popup appear long pressing on a view and handle drag-release events on its elements|
 |[ticker](https://github.com/robinhood/ticker)|An Android text view with scrolling text change animation|
 |[OrderSpan](https://github.com/wangli135/OrderSpan)|Android orderd list style|
 |[adp-delightful-details](https://github.com/alexjlockwood/adp-delightful-details)|This sample app accompanies a blog post I wrote on icon animations|
@@ -124,32 +125,26 @@ _Репозитории могут включать дополнительные
 |[Stepper-Touch](https://github.com/DanielMartinus/Stepper-Touch)|Stepper Touch for Android based on MaterialUp submission|
 |[AirBar](https://github.com/5hahryar/AirBar)|A good looking customizable seekBar for android|
 |[ShineButton](https://github.com/ChadCSong/ShineButton)|This is a UI lib for Android. Effects like shining|
-
-|[SmoothBottomBar](https://github.com/ibrahimsn98/SmoothBottomBar)||
-|[GaussianBlur](https://github.com/jrvansuita/GaussianBlur)||
-|[ExpansionPanel](https://github.com/florent37/ExpansionPanel)||
-|[android-animated-menu-items](https://github.com/adonixis/android-animated-menu-items)||
-|[ScaleSeekBar](https://github.com/song234876/ScaleSeekBar)||
-|[SeekBarHint](https://github.com/moondroid/SeekBarHint)||
-|[Switcher](https://github.com/bitvale/Switcher)||
-|[PlayTabLayout](https://github.com/armcha/PlayTabLayout)||
-|[Android-Material-SearchView](https://github.com/EugeneHoran/Android-Material-SearchView)||
-|[waveformSeekBar](https://github.com/massoudss/waveformSeekBar)||
-|[LongPressPopup](https://github.com/RiccardoMoro/LongPressPopup)||
-|[Simple-Calendar](https://github.com/SimpleMobileTools/Simple-Calendar)||
-|[GestureViews](https://github.com/alexvasilkov/GestureViews)||
-|[RecordButton](https://github.com/emrekose26/RecordButton)||
-|[AVLoadingIndicatorView](https://github.com/81813780/AVLoadingIndicatorView)||
-|[BufferTextInputLayout](https://github.com/bufferapp/BufferTextInputLayout)||
-|[ElasticView](https://github.com/armcha/ElasticView)||
-|[ShapesImage](https://github.com/sathishmscict/ShapesImage)||
-|[StoryView](https://github.com/OMARIHAMZA/StoryView)||
-|[TrapezoidPartsView](https://github.com/LightSun/TrapezoidPartsView)||
-|[Circle-Progress-View](https://github.com/jakob-grabner/Circle-Progress-View)||
-|[MaterialPopupMenu](https://github.com/zawadz88/MaterialPopupMenu)||
-|[PanoramaImageView](https://github.com/gjiazhe/PanoramaImageView)||
-|[MultiShapeBlurView](https://github.com/Adnan865/MultiShapeBlurView)||
-|[MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker)||
-|[VectorMaster](https://github.com/harjot-oberai/VectorMaster)||
-|[RichPath](https://github.com/tarek360/RichPath)||
-|[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)||
+|[SmoothBottomBar](https://github.com/ibrahimsn98/SmoothBottomBar)|A lightweight Android material bottom navigation bar library|
+|[GaussianBlur](https://github.com/jrvansuita/GaussianBlur)|An easy and fast library to apply gaussian blur filter on any images|
+|[ExpansionPanel](https://github.com/florent37/ExpansionPanel)|Expansion panels contain creation flows and allow lightweight editing of an element|
+|[android-animated-menu-items](https://github.com/adonixis/android-animated-menu-items)|The example Android project of animated menu items in toolbar|
+|[ScaleSeekBar](https://github.com/song234876/ScaleSeekBar)|Scale SeekBar|
+|[SeekBarHint](https://github.com/moondroid/SeekBarHint)|SeekBarHint allows to add a view witch is moved and updated according to the SeekBar position|
+|[Switcher](https://github.com/bitvale/Switcher)|Android implementation of switch animation|
+|[PlayTabLayout](https://github.com/armcha/PlayTabLayout)|PlayTabLayout is a tab layout very similar to Google Play tab layout. The main feature is that ripple shows in a particular place where user taps|
+|[waveformSeekBar](https://github.com/massoudss/waveformSeekBar)|Android Waveform SeekBar library|
+|[Simple-Calendar](https://github.com/SimpleMobileTools/Simple-Calendar)|A simple calendar with events, customizable widgets and no ads|
+|[GestureViews](https://github.com/alexvasilkov/GestureViews)|ImageView and FrameLayout with gestures control and position animation|
+|[AVLoadingIndicatorView](https://github.com/81813780/AVLoadingIndicatorView)|AVLoadingIndicatorView is a collection of nice loading animations for Android|
+|[BufferTextInputLayout](https://github.com/bufferapp/BufferTextInputLayout)|A simple customised version of the TextInputLayout from the Android Design Support Library|
+|[ElasticView](https://github.com/armcha/ElasticView)|Elastic view is a regular CardView, which can flex from user touches|
+|[ShapesImage](https://github.com/sathishmscict/ShapesImage)|A library for custom shapes ImageView in Android|
+|[StoryView](https://github.com/OMARIHAMZA/StoryView)|StoryView is an Android Library for displaying stories like Facebook|
+|[TrapezoidPartsView](https://github.com/LightSun/TrapezoidPartsView)|Trapezoid Parts View which draw Trapezoid image. and event on it|
+|[Circle-Progress-View](https://github.com/jakob-grabner/Circle-Progress-View)|Animated circular progress view for Android|
+|[MaterialPopupMenu](https://github.com/zawadz88/MaterialPopupMenu)|Shows Material popup menus grouped in sections & more|
+|[PanoramaImageView](https://github.com/gjiazhe/PanoramaImageView)|An imageView can auto scroll with device rotating|
+|[MultiShapeBlurView](https://github.com/Adnan865/MultiShapeBlurView)|An easy and fast library to apply different shaped blur effect on images|
+|[MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker)|Pick a date or time on Android in style|
+|[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)|RecyclerView and LayoutAnimation|
