@@ -277,6 +277,10 @@ Espresso
 # AppWidget
 [Updating your widget for Android 12](https://medium.com/androiddevelopers/updating-your-widget-for-android-12-92e7de87424c)
 
+**Ограничения у виджетов?**  
+Виджеты ограничены по жестам, которые они могут обрабатывать. Доступны только touch и вертикальный swipe. Виджеты поддерживают только следующие лэйауты: FrameLayout, LinearLayout, RelativeLayout, GridLayout. Набор view тоже ограничен (полный список в документации).
+Причина этого в том, что лэйауты виджетов основаны на RemoteViews.
+
 |Lifecycle Method|Summary|
 |:---|:---|
 |`onEnabled()`|Вызывается, когда пользователь добавляет на home screen первый инстанс виджета. При добавлении новых инстансов того же типа, onEnabled() вызываться не будет. В этом методе следует выполнять общие для всех инстансов виджета операции инициализации.|
