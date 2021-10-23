@@ -138,6 +138,9 @@ Room реализует уровень абстракции над базой д
 [ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
 [AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
 
+**Является ли ViewModel заменой onSaveInstanceState()?**  
+Нет. ViewModel и onSaveInstanceState() используются в разных ситуациях. onSaveInstanceState() предназначен для сохранения небольшого количества данных, которые позволяют восстановить состояние UI в следующих случаях: остановка процесса приложения для восстановления ресурсов памяти и изменение конфигурации. Не следует использовать onSaveInstanceState() для сохранения больших массивов данных. ViewModel переживает только изменение конфигурации, но уничтожается при остановке процесса. Это делает ViewModel менее универсальным механизмом, чем onSaveInstanceState(), но позволяет сохранять большие объекты во время изменения конфигурации и пересоздания активити.
+
 # ViewPager2
 [ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
 [Migrate from ViewPager to ViewPager2](https://d.android.com/training/animation/vp2-migration)
