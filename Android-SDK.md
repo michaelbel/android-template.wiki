@@ -208,6 +208,12 @@ addOnBackStackChangeListener -
 **Что такое RemoteViews?**  
 Класс RemoteViews описывает иерархию View, которая может отрисовываться в другом процессе. Например RemoteViews используются при создании виджета или кастомного лэйаута для нотификации. При создании объекта RemoteViews в конструктор передается id лэйаута и имя пакета, в котором этот лэйаут хранится. RemoteViews позволяет обрабатывать клик ивенты. Реализуется это не с помощью листенера, а через PendingIntent. Метод RemoteViews.setOnClickPendingIntent(viewId: Int, pendingIntent: PendingIntent) выставляет PendingIntent, который будет вызван при клике на view с соответствующим id.
 
+**Для чего нужен метод View.forceLayout()?**  
+При вызове метода requestLayout() на ViewGroup, новое измерение дочерних view не гарантируется. Вместо этого используются закэшированные значения. Метод View.forceLayout() инвалидирует закэшированные размеры view, чем провоцирует измерение, при вызове requestLayout() на родительском ViewGroup. forceLayout() не вызывает requestLayout() на view, или ее родителях. Этот метод используется только в связке с requestLayout().
+
+**Для чего нужен метод onInterceptTouchEvent()?**  
+Метод ViewGroup.onInterceptTouchEvent(e: MotionEvent) позволяет перехватить ивент во ViewGroup и не отправлять его вниз по иерархии в таргет-view. Значение, возвращаемое методом onInterceptTouchEvent(), проверяется в dispatchTouchEvent(). Если onInterceptTouchEvent() возвращает false, то dispatchTouchEvent() ищет дочернюю view для обработки ивента и передает ивент вниз по иерархии. Если onInterceptTouchEvent() возвращает true, то ивент передается на обработку текущей ViewGroup в метод onTouchEvent(). При этом ивент все также передается по иерархии до таргет-view, но MotionEvent.getAction() будет иметь значение ACTION_CANCEL.
+
 |Method|Description|
 |:---|:---|
 |`invalidate()`|Вызывает перерисовку view. Результат вызова этого метода – асинхронный вызов `onDraw()`. Используется, когда нужно перерисовать view без изменения размеров, например, когда изменяется цвет бэкграунда.|
@@ -215,9 +221,6 @@ addOnBackStackChangeListener -
 |`onLayout()`||
 |`onDraw()`||
 |`onMeasure()`||
-
-**Для чего нужен метод View.forceLayout()?**  
-При вызове метода requestLayout() на ViewGroup, новое измерение дочерних view не гарантируется. Вместо этого используются закэшированные значения. Метод View.forceLayout() инвалидирует закэшированные размеры view, чем провоцирует измерение, при вызове requestLayout() на родительском ViewGroup. forceLayout() не вызывает requestLayout() на view, или ее родителях. Этот метод используется только в связке с requestLayout().
 
 # RecyclerView
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)  
