@@ -113,6 +113,9 @@ Doze и App Standby введены в Android 6.0 (API level 23). Это фун�
 [IntentService](https://d.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.  
 [MediaBrowserServiceCompat](https://d.android.com/reference/androidx/media/MediaBrowserServiceCompat)
 
+**В каком потоке работает сервис? В главном или фоновом?**  
+Service по умолчанию работает в главном потоке, в андроиде это UI thread. На этот вопрос часто отвечают неправильно, потому что путают понятия фоновой задачи ([background task](https://d.android.com/training/best-background)) и фонового потока ([background thread](https://d.android.com/guide/components/processes-and-threads#WorkerThreads)). Андроид приложение может работать в фоновом режиме. Это значит, что пользователь не видит UI компоненты приложения, а активити на верхушке бэкстека находится в stopped состоянии. Для выполнения асинхронной операции в сервисе можно использовать [multithreading api](https://d.android.com/training/multiple-threads) андроида. Для выполнения всего кода сервиса асинхронно используется специальный вид сервиса, JobIntentService, который по умолчанию работает в фоновом потоке.
+
 # BroadcastReceiver
 [BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver)
 
