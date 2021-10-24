@@ -264,6 +264,9 @@ RecyclerView был создан как улучшенная замена ListVi
 # Spannable
 [Spannable](https://d.android.com/reference/android/text/Spannable)
 
+**Что такое Spannable?**  
+Spannable – это интерфейс, характеризующий текст, который имеет стилистическую разметку. Например с помощью Spannable можно создать текст, часть которого окрашена в иной цвет. Метод Spannable.setSpan() принимает произвольный объект типа Object, который используется для разметки. Этот метод не бросает исключений. Классы, которые реализуют интерфейс Spannable, должны игнорировать неподдерживаемые объекты разметки. [ForegroundColorSpan](https://d.android.com/reference/kotlin/android/text/style/ForegroundColorSpan) – один из примеров класса-разметки. Этот класс используется для изменения цвета текста.
+
 # Drawable
 [Drawable](https://d.android.com/reference/android/graphics/drawable/Drawable)  
 [Drawable resources](https://d.android.com/guide/topics/resources/drawable-resource)  
