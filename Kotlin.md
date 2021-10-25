@@ -1,10 +1,12 @@
 [Kotlin style guide](https://developer.android.com/kotlin/style-guide)  
-[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
+[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)  
+[Kotlin Interview Cheat Sheet](https://medium.com/@kvkvkapilvij/kotlin-interview-cheat-sheet-c62e7850ba73)
 
 **What is the difference between val and var?**  
 var — изменяемая переменная, val — постоянная переменная, которая может быть инициарована только 1 раз.
 
 **What is the difference between val and const val?**  
+Оба представляют неизменяемые значения, доступные только для чтения и дейтсвующие как final в Java. Переменные val используются для объявления значений времени выполнения (run time), а const val для объявления значений времени компеляции (compile time). Const должен использоваться только с примитивными типами данных, а не для функций и конструкторов.
 
 **When to use lateinit and lazy keywords in kotlin?**  
 
