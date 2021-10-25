@@ -87,6 +87,7 @@
 4. Вторым аргументом реализуется логика transform-оператора, с использованием функции, переданной в качестве параметра.
 
 **What is Difference between setValue() and PostValue() in MutableLiveData?**  
+Метод setValue должен вызываться из основного потока (main thread). Если нужно установить значение из фонового потока следует использовать postValue().
 
 # Navigation
 [Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
