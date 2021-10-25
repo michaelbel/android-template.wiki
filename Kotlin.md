@@ -18,6 +18,11 @@ compation object инициализируется при загрузке кла
 Если бы классы были открыты по умолчанию и мы бы забыли пометить класс как final, могли бы возникнуть проблемы. Но когда мы забываем пометить класс как open и расширяем его — компилятор нас уведомляет и никаких проблем не возникает.
 
 **Difference between == operator and === operator?**  
+Оператор == сравнивает значения переменных, а оператор === проверяет, равны ли ссылки на переменную.  
+val number = Integer(1)  
+val anotherNumber = Integer(1)  
+number == anotherNumber // true (structural equality)  
+number === anotherNumber // false (referential equality)
 
 **How to check if lateinit property is initialized or not?**  
 С помощью метода isInitialized(). Пример: kotlin this::variableName.isInitialized
