@@ -203,4 +203,4 @@ https://kotlinlang.ru/docs/reference/keyword-reference.html
 Виден везде в конкретном модуле.
 
 **public**  
-Видим везде.
+Видим везде. Общедоступный модификатор применяется по умолчанию.
