@@ -14,9 +14,31 @@ var — изменяемая переменная, val — постоянная 
 
 **Difference between == operator and === operator?**  
 
+**How to check if lateinit property is initialized or not?**  
+
+**When to use lateinit and lazy keywords in kotlin?**  
+
+**What is difference between companion object and object?**  
+
+**Difference between safe calls(?.) and Non-null Assertion(!!)?**  
+
+**Why kotlin classes are final by default?**  
+
+**What is significance of annotations : @JvmStatic, @JvmOverloads, and @JvmFiled in Kotlin?**
+
+**How to create a singleton in Kotlin?**
+
+**What are advantages to when over switch in kotlin?**
+
+**What are primary and secondary constructors in Kotlin?**
+
+**What are Higher Order Functions?**
+
 # Extension Functions
 [Kotlin Extensions﻿ Site](https://kotlinlang.ru/docs/reference/extensions.html)  
 Kotlin позволяет расширять класс путём добавления нового функционала, не наследуясь от этого класса. Kotlin поддерживает функции-расширения и свойства-расширения. Для того, чтобы объявить функцию-расширение, нам нужно указать в качестве префикса расширяемый тип. Расширения вычисляются статически. Расширения на самом деле не проводят никаких модификаций с классами, которые они расширяют. Объявляя расширение, вы создаёте новую функцию, а не новый член класса.
+
+**What are extension functions in Kotlin?**  
 
 # Null Safety
 [Kotlin Null-Safety Site](https://kotlinlang.ru/docs/reference/null-safety.html)  
@@ -30,6 +52,11 @@ Kotlin позволяет расширять класс путём добавл�
 |inline|Указывает компилятору встроить функцию и лямбда-выражение на стороне вызова.|
 |noinline|Модификатор `inline` влияет и на функцию, и на лямбду, переданную ей: они обе будут встроены в место вызова. Если вы хотите, чтобы некоторые лямбды, переданные inline-функции, не были встроены, то отметьте их модификатором `noinline`. Разница между ними в том, что встраиваемая лямбда может быть вызвана только внутри inline-функции, либо может быть передана в качестве встраиваемого аргумента. В то время как noinline-лямбды можно хранить внутри полей, передавать куда-либо итд.|
 |reified|Обозначает параметр типа встроенной функции, как доступный во время выполнения. Это ключевое слово, которое может быть использовано только в inline-функциях. Его цель - получение доступа к информации о типе класса.|
+
+# Infix Functions
+**What are infix functions?**
+
+**What are inline functions?**  
 
 # Delegates
 [Kotlin Delegates Site](https://kotlinlang.ru/docs/reference/delegated-properties.html)  
@@ -50,6 +77,8 @@ MutableList
 [Kotlin Sealed Classes Site](https://kotlinlang.ru/docs/reference/sealed-classes.html)  
 Изолированные классы используются для отражения ограниченных иерархий классов, когда значение может иметь тип только из ограниченного набора, и никакой другой. Они являются, по сути, расширением enum-классов: набор значений enum типа также ограничен, но каждая enum-константа существует только в единственном экземпляре, в то время как наследник изолированного класса может иметь множество экземпляров, которые могут нести в себе какое-то состояние.
 
+**What are sealed classes in kotlin?**
+
 # Types
 |Name|Summary|
 |:--|:--|
@@ -59,6 +88,8 @@ MutableList
 
 # Data Classes
 [Kotlin Data Classes Site](https://kotlinlang.ru/docs/reference/data-classes.html)
+
+**What are data classes in kotlin?**  
 
 # Lambdas
 [Kotlin Lambdas Site](https://kotlinlang.ru/docs/reference/lambdas.html)
@@ -79,6 +110,8 @@ MutableList
 
 **Scope functions**
 [Kotlin Scope Functions Site](https://kotlinlang.ru/docs/reference/scope-functions.html)  
+
+**What are scope functions in Kotlin?**  
 
 Scoped functions are functions that execute a block of code within the context of an object. There are five scoped functions in kotlin: let, run, with, also and apply.
 
@@ -130,3 +163,11 @@ https://kotlinlang.ru/docs/reference/keyword-reference.html
 
 **suspend**  
 Обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма)
+
+**protected**  
+
+**private**  
+
+**internal**  
+
+**public**  
