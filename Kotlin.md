@@ -17,6 +17,7 @@ var — изменяемая переменная, val — постоянная 
 **Difference between == operator and === operator?**  
 
 **How to check if lateinit property is initialized or not?**  
+С помощью метода isInitialized(). Пример: `this::variableName.isInitialized`
 
 **When to use lateinit and lazy keywords in kotlin?**  
 
