@@ -25,8 +25,6 @@ compation object инициализируется при загрузке кла
 
 **What is difference between companion object and object?**  
 
-**Difference between safe calls(?.) and Non-null Assertion(!!)?**  
-
 **Why kotlin classes are final by default?**  
 
 **What is significance of annotations : @JvmStatic, @JvmOverloads, and @JvmFiled in Kotlin?**
@@ -101,6 +99,11 @@ Nothing — класс, который является наследником �
 [Kotlin Data Classes](https://kotlinlang.ru/docs/reference/data-classes.html)
 
 **What are data classes in kotlin?**  
+Это класс для хранения некоторых данных. При компиляции такого класса компилятор автоматически добавляет в класс функции с определенной реализацией, которая учитывает свойства класса, которые определены в первичном конструкторе:  
+equals() сравнивает два объекта на равенство  
+hashCode() возвращает хеш-код объекта  
+toString() возвращает строковое представление объекта  
+copy() копирует данные объекта в другой объект
 
 # Lambdas
 [Kotlin Lambdas](https://kotlinlang.ru/docs/reference/lambdas.html)
