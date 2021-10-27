@@ -115,7 +115,11 @@ Doze и App Standby введены в Android 6.0 (API level 23). Это фун�
 <img src="https://itsobes.ru/assets/AndroidSobes/149.jpg" width="400">
 
 # Service
+
+**Service**  
 [Service](https://d.android.com/guide/components/services) — является базовым классом для служб Android, который может быть расширен для создания любой из них. Класс, который напрямую расширяет Service запускается в основном потоке. По этой причине он блокирует UI (если он есть) и должен использоваться только для кратковременных задач. Для более длительных задач лучше использовать другие потоки.  
+
+**IntentService**  
 [IntentService](https://d.android.com/reference/android/app/IntentService) — является подклассом Service, который обрабатывает асинхронные запросы (выраженные как «Intent») по требованию. Клиенты отправляют запросы через вызовы startService(Intent). Служба запускается по мере необходимости, по очереди обрабатывает каждую Intent с помощью рабочего потока и останавливается, когда заканчивается работа. Написание IntentServiceможет быть довольно простым; просто расширьте класс IntentService и переопределите метод onHandleIntent(Intent intent), в котором вы можете управлять всеми входящими запросами.  
 [MediaBrowserServiceCompat](https://d.android.com/reference/androidx/media/MediaBrowserServiceCompat)
 
