@@ -105,6 +105,12 @@ Completable – не возвращает никакого значения. Н�
 Maybe – может отработать как Single или как Completable. На подписчиках вызывается один из трех коллбэков: onSuccess(value), onComplete() без какого-либо значения, или onError(throwable). Каждый из коллбэков может быть вызван один раз или не вызван вообще.  
 Flowable – работает как Observable, но поддерживает backpressure по умолчанию.
 
+**Чем отличается subscribeOn и observeOn в RxJava?**  
+subscribeOn() – задает Scheduler, на котором выполняется подписка на Observable. Другими словами, код метода Observable.create() выполняется в потоке, заданном subscribeOn(). Scheduler, который задает subscribeOn() действует от создания Observable и вниз по цепочке вызовов RxJava до первого observeOn(). Место вызова subscribeOn() в цепочке не имеет значения. Если subscribeOn() вызывается несколько раз на одном Rx-стриме, то в большинстве случаев только первый вызов имеет эффект. observeOn() – задает Scheduler, на котором выполняются операторы, следующие после observeOn(). В Rx-стриме может быть несколько observeOn(), каждый из которых будет менять поток выполнения.
+
+**Как создать Observable в RxJava?**  
+Для создания произвольного Observable используется статический метод Observable.create(), который принимает параметром функциональный интерфейс ObservableOnSubscribe<T>. ObservableOnSubscribe имеет один метод subscribe(emitter: ObservableEmitter<T>). Параметром принимается объект типа ObservableEmitter, который имеет методы onNext(value: T), onError(e: Throwable), onComplete(). Эти методы используются для передачи значений вниз по RxJava цепочке. Помимо create() существует ряд фабричных методов, которые создают Observable из заданных элементов: Observable.empty(), Observable.error(), Observable.just().
+
 **Hot vs Cold Observables**  
 В RxJava есть два вида Observable: Hot и Cold. Cold Observable не рассылает объекты, пока на него не подписался хотя бы один подписчик. Если observable имеет несколько подписчиков, то он будет рассылать всю последовательность объектов каждому подписчику. Пример cold observable – методы ретрофит-интерфейса. Каждый раз когда вызывается метод subscribe(), выполняется соответствующий запрос на бэкенд и подписчик получает объект-респонс. Hot Observable рассылает объекты, когда они появляются, независимо от того есть ли подписчики. Каждый новый подписчик получает только новые объекты, а не всю последовательность. Пример hot observable – observable, рассылающий клик-ивенты на view. Смотрите библиотеку RxBinding.
 
