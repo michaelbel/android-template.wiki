@@ -136,6 +136,8 @@ Service по умолчанию работает в главном потоке,
 [BroadcastReceiver](https://d.android.com/reference/android/content/BroadcastReceiver)
 
 # ContentProvider
+
+**ContentProvider**  
 [ContentProvider](https://d.android.com/reference/android/content/ContentProvider) — управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
 # Permissions
