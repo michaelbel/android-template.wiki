@@ -1,5 +1,8 @@
 [Data and file storage overview](https://d.android.com/training/data-storage)  
-[Optimize for Doze and App Standby](https://d.android.com/training/monitoring-device-state/doze-standby)
+[Optimize for Doze and App Standby](https://d.android.com/training/monitoring-device-state/doze-standby)  
+[Monitor the Battery Level and Charging State](https://d.android.com/training/monitoring-device-state/battery-monitoring)  
+[Monitor connectivity status and connection metering](https://d.android.com/training/monitoring-device-state/connectivity-status-type)  
+[Determine and monitor the docking state and type](https://d.android.com/training/monitoring-device-state/docking-monitoring)
 
 **В чем разница между Doze Mode и App Standby?**  
 Doze и App Standby введены в Android 6.0 (API level 23). Это функции ОС, которые ограничивают работу приложений в бэкграунде для сохранения заряда батарейки. Основная разница в том, что Doze Mode – это режим операционной системы, который применяется на все установленные приложения, а App Standby – это состояние конкретного приложения. Система входит в Doze Mode, когда девайс не используется и не стоит на зарядке. Система периодически выходит из Doze для выполнения отложенных фоновых задач. Приложение, которое находится в фоне определенный период времени, входит в режим App Standby. Когда девайс ставится на зарядку все приложения выходят из состояния Standby.
