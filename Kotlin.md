@@ -138,8 +138,7 @@ copy() копирует данные объекта в другой объект
 [Kotlin Scope Functions](https://kotlinlang.ru/docs/reference/scope-functions.html)  
 
 **What are scope functions in Kotlin?**  
-
-Scoped functions are functions that execute a block of code within the context of an object. There are five scoped functions in kotlin: let, run, with, also and apply.
+Scoped functions are functions that execute a block of code within the context of an object. There are five scoped functions in kotlin: let, run, with, also and apply. Scope function различаются результатом, который они возвращают.
 
 **let**  
 
