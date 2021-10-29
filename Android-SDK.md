@@ -249,6 +249,12 @@ addOnBackStackChangeListener -
 **Для чего нужен метод onInterceptTouchEvent()?**  
 Метод ViewGroup.onInterceptTouchEvent(e: MotionEvent) позволяет перехватить ивент во ViewGroup и не отправлять его вниз по иерархии в таргет-view. Значение, возвращаемое методом onInterceptTouchEvent(), проверяется в dispatchTouchEvent(). Если onInterceptTouchEvent() возвращает false, то dispatchTouchEvent() ищет дочернюю view для обработки ивента и передает ивент вниз по иерархии. Если onInterceptTouchEvent() возвращает true, то ивент передается на обработку текущей ViewGroup в метод onTouchEvent(). При этом ивент все также передается по иерархии до таргет-view, но MotionEvent.getAction() будет иметь значение ACTION_CANCEL.
 
+**Основные MotionEvent Actions?**  
+ACTION_DOWN – это первый action, который доставляется в таргет-view, когда пользователь дотрагивается до экрана. Чтобы получить последующие actions, таргет-view должна вернуть true в методе onTouchEvent(). Это значит, что таргет-view заинтересована в обработке ивента. Если вернуть false из onTouchEvent() для ACTION_DOWN, то ивент пойдет на обработку вверх по иерархии, а последующие ивенты не будут доставляться в таргет-view.  
+ACTION_MOVE – ивенты с этим action происходят, когда пользователь перемещает палец на экране. ACTION_MOVE ивенты будут доставляться только во view, которая вернула true из onTouchEvent() для ACTION_DOWN.  
+ACTION_UP – последний action в серии тач ивентов. Он также доставляется только во view, которая начала обработку.  
+ACTION_CANCEL – показывает, что текущий ивент был отменен. Ивенты с ACTION_CANCEL доставляются в таргет-view, если один из родительских ViewGroup перехватил ивент в методе onInterceptTouchEvent().
+
 |Method|Description|
 |:---|:---|
 |`invalidate()`|Вызывает перерисовку view. Результат вызова этого метода – асинхронный вызов `onDraw()`. Используется, когда нужно перерисовать view без изменения размеров, например, когда изменяется цвет бэкграунда.|
