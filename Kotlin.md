@@ -28,6 +28,7 @@ number === anotherNumber // false (referential equality)
 С помощью метода isInitialized(). Пример: kotlin this::variableName.isInitialized
 
 **When to use lateinit and lazy keywords in kotlin?**  
+Lateinit используется с изменяемыми переменными, а lazy — с неизменяемыми. Lazy инициализирует переменную только тогда, когда это впервые необходимо. Есть определенные классы, инициализация объектов которых очень сложна и занимает так много времени, что приводит к задержке всего процесса создания класса.
 
 **What is difference between companion object and object?**  
 
