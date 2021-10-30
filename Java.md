@@ -115,6 +115,15 @@ Completable – не возвращает никакого значения. Н�
 Maybe – может отработать как Single или как Completable. На подписчиках вызывается один из трех коллбэков: onSuccess(value), onComplete() без какого-либо значения, или onError(throwable). Каждый из коллбэков может быть вызван один раз или не вызван вообще.  
 Flowable – работает как Observable, но поддерживает backpressure по умолчанию.
 
+**Как реализован оператор subscribeOn?**  
+subscribeOn() задает поток, на котором происходит подписка, и имеет эффект от создания Observable и вниз по цепочке вызовов RxJava до первого observeOn(). Это поведение обусловлено реализацией оператора subscribeOn():  
+При вызове Observable.subscribeOn() создается объект класса ObservableSubscribeOn, который является наследником Observable и выступает в качестве враппера для оригинального observable.  
+Когда на observable вызывается метод subscribe(), вызов делегируется в абстрактный метод subscribeActual() класса Observable, который реализован в ObservableSubscribeOn.  
+В методе subscribeActual() вызывается scheduleDirect() на объекте типа Scheduler, который был передан аргументом в оператор subscribeOn().
+Параметром метода scheduleDirect() передается Runnable, в котором вызывается source.subscribe(), где source – это оригинальный Observable.
+
+Из такой реализации следует, что все что делает subscribeOn() – это создание класса-враппера, который делегирует вызов subscribe() на оригинальный Observable, со сменой треда на переданный шедулер.
+
 **Чем отличается subscribeOn и observeOn в RxJava?**  
 subscribeOn() – задает Scheduler, на котором выполняется подписка на Observable. Другими словами, код метода Observable.create() выполняется в потоке, заданном subscribeOn(). Scheduler, который задает subscribeOn() действует от создания Observable и вниз по цепочке вызовов RxJava до первого observeOn(). Место вызова subscribeOn() в цепочке не имеет значения. Если subscribeOn() вызывается несколько раз на одном Rx-стриме, то в большинстве случаев только первый вызов имеет эффект. observeOn() – задает Scheduler, на котором выполняются операторы, следующие после observeOn(). В Rx-стриме может быть несколько observeOn(), каждый из которых будет менять поток выполнения.
 
