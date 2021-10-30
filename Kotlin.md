@@ -36,13 +36,17 @@ Companion object инициализируется при загрузке кла
 **Why kotlin classes are final by default?**  
 Если бы классы были открыты по умолчанию и мы бы забыли пометить класс как final могли бы возникнуть проблемы. Если мы не пометим класс как open и попытаемся расширить его — компилятор нас уведомит об ошибке.
 
-**How to create a singleton in Kotlin?**
+**How to create a singleton in Kotlin?**  
+Just use object. For example: object ASingleton.
 
-**What are advantages to when over switch in kotlin?**
+**What are advantages to when over switch in kotlin?**  
+Он более лаконичный и мощный, чем традиционный switch. When может использоваться как выражение или как утверждение.
 
-**What are primary and secondary constructors in Kotlin?**
+**What are primary and secondary constructors in Kotlin?**  
+Primary constructor инициализируется в заголовке класса, идет после имени класса с использованием ключевого слова constructor. Параметры в основном конструкторе необязательны. Первичный конструктор не может содержать никакого кода, код инициализации может быть помещен в отдельный блок инициализатора с префиксом ключевого слова init. Secondary constructor - котлин может иметь один или несколько вторичных конструкторов. Вторичные конструкторы позволяют инициализировать переменные, а также предоставляют некоторую логику классу. Они начинаются с ключевого слова constructor.
 
-**What are Higher Order Functions?**
+**What are Higher Order Functions?**  
+Функция высшего порядка - это функция, которая принимает функции как параметры или возвращает функцию.
 
 # Annotations
 
@@ -81,7 +85,9 @@ Kotlin позволяет расширять класс путём добавл�
 Обозначает параметр типа встроенной функции, как доступный во время выполнения. Это ключевое слово, которое может быть использовано только в inline-функциях. Его цель - получение доступа к информации о типе класса.
 
 # Infix Functions
-**What are infix functions?**
+
+**What are infix functions?**  
+Инфиксная функция используется для вызова функции без использования скобок. Для использования инфиксной функции необходимо использовать ключевое слово infix. Например, infix fun Int.add(b : Int) : Int = this + b. val y = 10 add 20.
 
 # Delegates
 [Kotlin Delegates](https://kotlinlang.ru/docs/reference/delegated-properties.html)  
