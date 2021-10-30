@@ -8,6 +8,8 @@
 # AppSearch
 [AppSearch](https://d.android.com/jetpack/androidx/releases/appsearch)
 
+# Biometric
+
 # CameraX
 [CameraX overview](https://d.android.com/training/camerax)
 
