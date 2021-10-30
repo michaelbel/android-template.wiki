@@ -19,7 +19,8 @@
 [Awesome Mobile Machine Learning](https://github.com/fritzlabs/Awesome-Mobile-Machine-Learning)  
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
-[Public APIs](https://github.com/public-apis/public-apis)
+[Public APIs](https://github.com/public-apis/public-apis)  
+[Android Interview Review](https://itsobes.ru/AndroidSobes)
 
 # Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
