@@ -36,8 +36,6 @@ Companion object инициализируется при загрузке кла
 **Why kotlin classes are final by default?**  
 Если бы классы были открыты по умолчанию и мы бы забыли пометить класс как final могли бы возникнуть проблемы. Если мы не пометим класс как open и попытаемся расширить его — компилятор нас уведомит об ошибке.
 
-**What is significance of annotations : @JvmStatic, @JvmOverloads, and @JvmFiled in Kotlin?**
-
 **How to create a singleton in Kotlin?**
 
 **What are advantages to when over switch in kotlin?**
@@ -45,6 +43,17 @@ Companion object инициализируется при загрузке кла
 **What are primary and secondary constructors in Kotlin?**
 
 **What are Higher Order Functions?**
+
+# Annotations
+
+**@JvmStatic**  
+Сообщает компилятору, что метод является статическим и может использоваться в коде Java.
+
+**@JvmOverloads**  
+Чтобы использовать значения по умолчанию, переданные в качестве аргумента в коде Kotlin из кода Java.
+
+**@JvmFiled**  
+Для доступа к полям класса Kotlin из кода Java без использования каких-либо геттеров и сеттеров.
 
 # Extensions
 [Kotlin Extensions﻿](https://kotlinlang.ru/docs/reference/extensions.html)  
