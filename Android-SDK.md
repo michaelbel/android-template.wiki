@@ -150,7 +150,7 @@ extras – объект Bundle, который содержит дополнит
 
 <img src="https://itsobes.ru/assets/AndroidSobes/149.jpg" width="400">
 
-[**Где хранятся данные onSaveInstanceState()?**](https://itsobes.ru/AndroidSobes/gde-khraniatsia-dannye-onsaveinstancestate)
+[**Где хранятся данные onSaveInstanceState()?**](https://itsobes.ru/AndroidSobes/gde-khraniatsia-dannye-onsaveinstancestate/)
 
 # Service
 
@@ -345,7 +345,7 @@ Canvas имеет методы для рисования простых геом
 Еще одна дорогая операция – обход view-иерархии. При отработке метода requestLayout() система проходит по всей иерархии, чтобы определить размеры каждой из view. Для некоторых лэйаутов проход выполняется несколько раз, что вызывает проблемы с производительностью.
 Для создания плавного UI необходимо уменьшать вложенность вью насколько это возможно. Старайтесь создавать кастомные плоские view, вместо нескольких вложенных стандартных лэйаутов. Для не универсальных view проще вычислять размеры, основываясь на специфике их использования в приложении.
 
-[**Как Touch Event доставляется до таргет-view?**](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view)
+[**Как Touch Event доставляется до таргет-view?**](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view/)
 
 |Method|Description|
 |:---|:---|
