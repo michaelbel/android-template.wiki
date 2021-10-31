@@ -150,7 +150,7 @@ ViewModel – абстрактный класс, упрощающий реали
 **Как ViewModel переживает пересоздание активити?**  
 FragmentActivity наследуется от класса ComponentActivity, который реализует метод getViewModelStore(): ViewModelStore интерфейса ViewModelStoreOwner. ComponentActivity использует переопределенный метод Activity.onRetainNonConfigurationInstance() для сохранения объекта ViewModelStore. Этот метод вызывается между onStop() и onDestroy() и возвращает произвольный объект, который сохраняется системой во время пересоздания активити. При вызове getViewModelStore(), ComponentActivity получает сохраненный ViewModelStore с помощью метода getLastNonConfigurationInstance().
 
-[**Как ViewModel переживает пересоздание фрагмента?**](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta)
+[**Как ViewModel переживает пересоздание фрагмента?**](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta/)
 
 # ViewPager2
 [ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
