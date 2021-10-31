@@ -6,6 +6,15 @@
 [Семантическое версионирование](https://semver.org/lang/ru)  
 [LeakCanary](https://github.com/square/leakcanary)
 
+**What is Android?**  
+Android is an open-source operating system used on mobile devices, including smartphones and tablets. Android applications run on their processes and instances of Dalvik Virtual Machine(DVM) or Android Runtime(ART).
+
+**What is Android Runtime?**  
+Android Runtime (ART) is an application used as a runtime environment by the Android OS. As a result, it has replaced Dalvik, a discontinued process Virtual Machine (VM). ART translates the bytecode of an application into native instructions, which are carried out by the device's runtime environment.
+
+**What is APK format?**  
+APK stands for Android Application Package. It is the compressed file format that is used for distributing and installing application software and middleware onto Google's Android operating system.
+
 **Архитектуру платформы Android?**  
 Архитектура состоит из пяти слоев:  
 1. Ядро Linux. Сердце Android, в котором реализуется безопасность межпроцессного взаимодействия и низкоуровневая работа с памятью.  
