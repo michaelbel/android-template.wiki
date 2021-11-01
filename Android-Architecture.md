@@ -87,6 +87,15 @@ jar и aar являются расширениями файлов-архивов
 **Как фильтровать build-варианты?**  
 При комбинации flavors и build-типов может создаваться много build-вариантов. Для фильтрации build-вариантов используется блок конфигурации variantFilter. variantFilter позволяет проитерироваться по возможным build-вариантам, проверить имена flavors и build-типа для каждого варианта и проигнорировать неиспользуемые build-варианты с помощью метода setIgnore(true).
 
+# AIDL
+[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)  
+
+**AIDL**  
+Язык, который используется для межпроцессного взаимодействия в Андроиде. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов, реализующих Parcelable и Serializable.
+
+**Explain the Android Interface Definition Language?**  
+Android Interface Definition Language allows communication between the client and service. For the communication between processes, the data is divided into small portions that are easily recognized by Android.
+
 # Clean Architecture
 
 **Clean Architecture**  
