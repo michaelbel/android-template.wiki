@@ -2,8 +2,6 @@
 [Firebase YouTube Channel](https://www.youtube.com/c/firebase)  
 [Firebase Android Release Notes](https://firebase.google.com/support/release-notes/android)
 
-***
-
 # AdMob
 [Banner Ads](https://developers.google.com/admob/android/banner)  
 [GitHub GoogleAds Mobile Android Examples](https://github.com/googleads/googleads-mobile-android-examples)
