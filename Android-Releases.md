@@ -1,8 +1,6 @@
 [Non-backward compatibility Android APIs list](https://d.android.com/about/versions)  
 [SDK Platform release notes](https://d.android.com/studio/releases/platforms)
 
-***
-
 ### [Android 12 S (API Level 31)](https://d.android.com/about/versions/12/features)
 * [Widgets improvements](https://d.android.com/about/versions/12/features/widgets)
 * [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
