@@ -23,7 +23,7 @@
 [Test in-app updates](https://d.android.com/guide/playcore/in-app-updates/test)  
 [Share app bundles and APKs internally](https://support.google.com/googleplay/android-developer/answer/9844679)
 
-Чтобы работал Play Internal App Sharing приложение сначало должно быть опубликовано.
+> Чтобы работал Play Internal App Sharing приложение сначало должно быть опубликовано.
 
 # Gson
 [Gson GitHub](https://github.com/google/gson)
