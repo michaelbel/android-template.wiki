@@ -100,8 +100,8 @@
 [Paging](https://d.android.com/jetpack/androidx/releases/paging)  
 [Paging 3 library overview](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
 
-1. Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest
-2. viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview
+> Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
+> viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview.
 
 # Room
 [Room](https://developer.android.com/jetpack/androidx/releases/room)  
