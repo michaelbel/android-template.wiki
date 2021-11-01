@@ -15,13 +15,18 @@ Android Runtime (ART) is an application used as a runtime environment by the And
 **What is APK format?**  
 APK stands for Android Application Package. It is the compressed file format that is used for distributing and installing application software and middleware onto Google's Android operating system.
 
+**Explain the build process in Android?**  
+1: Compiling the resources folder using the Android Asset Packaging Tool (AAPT) is the first step. These are compiled into a single class file called R.java, which contains only constants.  
+2: The second step involves compiling the java source code into .class files using javac, which is then converted to Dalvik bytecode using the 'dx' tool inside the software development kit. Classes.ex is the final output file.  
+3: Lastly, the Android apkbuilder needs to take all the inputs and build the Android Packaging Key (APK) file.
+
 **Архитектуру платформы Android?**  
 Архитектура состоит из пяти слоев:  
-1. Ядро Linux. Сердце Android, в котором реализуется безопасность межпроцессного взаимодействия и низкоуровневая работа с памятью.  
-2. Hardware Abstraction Layer (HAL). Интерфейсы для работы с железом. Драйвер для USB, Bluetooth, программный интерфейс OpenGL. Уровень, который дает платформо-независимость Android.  
-3. Android Runtime и нативные библиотеки. То что выполняет пользовательский код: компиляторы, сборщик мусора, интерпретатор байткода.  
-4. Android Framework. Java API, через которое пользовательская программа взаимодействует с системой. Обеспечение жизненного цикла системных компонентов.  
-5. Android Applications. Непосредственно приложения, как пользовательские, так и системные (календарь, камера, и т.д.).
+1: Ядро Linux. Сердце Android, в котором реализуется безопасность межпроцессного взаимодействия и низкоуровневая работа с памятью.  
+2: Hardware Abstraction Layer (HAL). Интерфейсы для работы с железом. Драйвер для USB, Bluetooth, программный интерфейс OpenGL. Уровень, который дает платформо-независимость Android.  
+3: Android Runtime и нативные библиотеки. То что выполняет пользовательский код: компиляторы, сборщик мусора, интерпретатор байткода.  
+4: Android Framework. Java API, через которое пользовательская программа взаимодействует с системой. Обеспечение жизненного цикла системных компонентов.  
+5: Android Applications. Непосредственно приложения, как пользовательские, так и системные (календарь, камера, и т.д.).
 
 **Опишите структуру APK-файла**  
 APK (Android Package) – это формат файла, который используется для распространения и установки мобильных приложений в операционной системе Android. APK представляет собой архив, который содержит следующие файлы:
@@ -59,22 +64,22 @@ jar и aar являются расширениями файлов-архивов
 
 **Что происходит, когда пользователь кликает на иконку приложения?**  
 Иконки установленных на телефоне приложений отображаются приложением-лаунчером. Когда пользователь кликает на иконку приложения, лаунчер вызывает startActivity(), в который передается интент с main активити этого приложения. Вызов startActivity() делегируется в ActivityManagerService через [Binder IPC](https://habr.com/ru/post/176093). После этого ActivityManagerService:
-1. Получает информацию об активити методом PackageManager.resolveIntent();
-2. Сохраняет информацию об активити в интент, чтобы не выполнять резолюшн в будущем;
-3. Проверяет, имеет ли приложение-лаунчер достаточно прав, чтобы стартовать активити. Проверка выполняется в методе checkGrantUriPermissionLocked();
-4. Проверяет, существует ли ProcessRecord для процесса приложения, которое нужно запустить. Если ProcessRecord null, то создается новый процесс для запуска main активити.
+1: Получает информацию об активити методом PackageManager.resolveIntent();  
+2: Сохраняет информацию об активити в интент, чтобы не выполнять резолюшн в будущем;  
+3: Проверяет, имеет ли приложение-лаунчер достаточно прав, чтобы стартовать активити. Проверка выполняется в методе checkGrantUriPermissionLocked();  
+4: Проверяет, существует ли ProcessRecord для процесса приложения, которое нужно запустить. Если ProcessRecord null, то создается новый процесс для запуска main активити.
 
 **Как система создает новый процесс и стартует приложение?**  
-1. ActivityManagerService стартует новый процесс методом startProcessLocked().
-2. Вызов startProcessLocked() делегируется в Process и далее делегируется в класс ZygoteProcess, который недоступен в публичном API.
-3. Класс ZygoteProcess работает с процессом zygote через сокет соединение. Вызов ZygoteProcess.start() делегируется в startViaZygote(), в котором аргументы метода start() преобразуются в ArrayList<String> в виде флагов, подобных флагам командной строки, и их значений.
-4. Далее список аргументов передается в метод zygoteSendArgsAndGetResult(). В этом методе осуществляется передача аргументов в процесс zygote и получение результата. Работа с сокетом происходит через класс ZygoteState, который хранит локальный сокет и input/output стримы.
-5. Zygote форкает себя и вызывает ZygoteInit.main(), который находит статический метод main() приложения в классе ActivityThread и стартует его.  
+1: ActivityManagerService стартует новый процесс методом startProcessLocked().  
+2: Вызов startProcessLocked() делегируется в Process и далее делегируется в класс ZygoteProcess, который недоступен в публичном API.  
+3: Класс ZygoteProcess работает с процессом zygote через сокет соединение. Вызов ZygoteProcess.start() делегируется в startViaZygote(), в котором аргументы метода start() преобразуются в ArrayList<String> в виде флагов, подобных флагам командной строки, и их значений.  
+4: Далее список аргументов передается в метод zygoteSendArgsAndGetResult(). В этом методе осуществляется передача аргументов в процесс zygote и получение результата. Работа с сокетом происходит через класс ZygoteState, который хранит локальный сокет и input/output стримы.  
+5: Zygote форкает себя и вызывает ZygoteInit.main(), который находит статический метод main() приложения в классе ActivityThread и стартует его.  
 
 Статический метод main() – это входная точка любого Java-приложения. В приложениях под Android этот метод написан за нас и находится в классе ActivityThread. Метод ActivityThread.main() инициализирует ресурсы, необходимые для работы Android-приложения, и создает очередь сообщений главного потока. Для этого:  
-1. Вызывается статический метод Looper.prepareMainLooper(). Этот метод делегирует вызов в метод prepare() и сохраняет созданный Looper в статической переменной sMainLooper. Если при вызове prepareMainLooper() переменная sMainLooper не null, то бросается исключение.
-2. Создается объект ActivityThread. При этом на лупере главного потока создается объект Handler, который хранится как приватная переменная класса ActivityThread и реализует метод handleMessage(). Именно в этом методе обрабатываются сообщения системы, регулирующие жизненные циклы компонентов приложения.
-3. Вызывается метод Looper.loop(). На данном этапе создана очередь сообщений и связанный с ней handler. Можно сказать, что Java-приложение уже инициализировано, но еще не стартовало как Android-приложение, т.к. Application.onCreate() еще не вызван.
+1: Вызывается статический метод Looper.prepareMainLooper(). Этот метод делегирует вызов в метод prepare() и сохраняет созданный Looper в статической переменной sMainLooper. Если при вызове prepareMainLooper() переменная sMainLooper не null, то бросается исключение.  
+2: Создается объект ActivityThread. При этом на лупере главного потока создается объект Handler, который хранится как приватная переменная класса ActivityThread и реализует метод handleMessage(). Именно в этом методе обрабатываются сообщения системы, регулирующие жизненные циклы компонентов приложения.  
+3: Вызывается метод Looper.loop(). На данном этапе создана очередь сообщений и связанный с ней handler. Можно сказать, что Java-приложение уже инициализировано, но еще не стартовало как Android-приложение, т.к. Application.onCreate() еще не вызван.
 
 **Что такое flavor dimensions?**  
 В некоторых случаях нужно получить сборку, содержащую конфигурации из разных flavor. Для комбинации нескольких flavor в одном build-варианте используется атрибут flavorDimensions. Dimensions комбинируются между собой, например minApi21FreeRelease.
