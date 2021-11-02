@@ -20,6 +20,13 @@ APK stands for Android Application Package. It is the compressed file format tha
 2: The second step involves compiling the java source code into .class files using javac, which is then converted to Dalvik bytecode using the 'dx' tool inside the software development kit. Classes.ex is the final output file.  
 3: Lastly, the Android apkbuilder needs to take all the inputs and build the Android Packaging Key (APK) file.
 
+**Explain Android Architecture?**  
+Android architecture describes the different layers in the Android stack. You will find your operating system, middleware, and essential applications on this list. In an android architecture, each layer provides different services to its above-layer. Android stack includes four layers:  
+1: Android Applications  
+2: Android Framework  
+3: Libraries  
+4: Linux Kernel
+
 **Архитектуру платформы Android?**  
 Архитектура состоит из пяти слоев:  
 1: Ядро Linux. Сердце Android, в котором реализуется безопасность межпроцессного взаимодействия и низкоуровневая работа с памятью.  
