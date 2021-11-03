@@ -3,7 +3,8 @@
 [AndroidX Release Notes](https://d.android.com/jetpack/androidx/versions/all-channel)  
 [AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)  
 [Open Source Insights](https://deps.dev)  
-[Google Developer Library](https://devlibrary.withgoogle.com)
+[Google Developer Library](https://devlibrary.withgoogle.com)  
+[Everything you need to build on Android](https://d.android.com/studio/features)
 
 # Roadmap
 [Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)  
