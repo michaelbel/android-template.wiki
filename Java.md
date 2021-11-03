@@ -1,3 +1,24 @@
+**Abstraction**  
+Abstraction is the concept of object-oriented programming that “shows” only essential attributes and “hides” unnecessary information.
+
+**Inheritance**  
+It is a mechanism where you can derive a class from another class for a hierarchy of classes that share a set of attributes and methods.
+
+**Polymorphism**  
+Polymorphism is the method in an object-oriented programming language that performs different things as per the object’s class.
+
+**Interface**  
+An interface is a programming structure/syntax that allows the computer to enforce certain properties on an object (class).
+
+**static**  
+Static is a keyword is used to define the class member that can be used independently of any object of that class.
+
+**final**  
+The final keyword is used to declare, a constant variable, a method that can not be overridden, and a class that can not be inherited.
+
+**Singleton**  
+A singleton class is a class that can have only one object (an instance of the class) at a time.
+
 # Object Class
 В Java определен один специальный класс, называемый Object. Все остальные классы являются подклассами, производными от этого класса, даже если в объявлении это явно не указано. В классе Object определен ряд методов, которые доступны всем классам языка Java.
 
@@ -114,6 +135,7 @@ ArrayList это список, реализованный на основе ма
 # Concurrency
 
 **Thread**  
+A thread, in the context of Java, is the path followed when executing a program. It is a sequence of nested executed statements or method calls that allow multiple activities within a single process.
 
 **Runnable**  
 
