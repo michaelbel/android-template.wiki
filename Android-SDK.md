@@ -139,6 +139,10 @@ extras – объект Bundle, который содержит дополнит
 **Как прослушивать lifecycle коллбэки всех активити в приложении?**  
 Класс Application имеет метод registerActivityLifecycleCallbacks(), который принимают параметром интерфейс ActivityLifecycleCallbacks. Этот метод позволяет зарегистрировать коллбэк, который сообщает о вызове методов жизненного цикла всех активити в приложении. Эта функциональность бывает полезна, когда вам необходимо узнать о создании активити, принадлежащей сторонней библиотеки (нет возможности изменить код активити). Также registerActivityLifecycleCallbacks() можно использовать если вы разработчик библиотеки, в которой необходимо знать о создании активити в приложении. Для удаления коллбэка используется метод unregisterActivityLifecycleCallbacks().
 
+**What is requireActivity?**  
+requireActivity() a method that returns the non-null activity instance to fragment or throws an exception.
+If you are 100% sure that in your fragment’s lifecycle, activity is not null, use requireActivity() as it needs no !! notation inside code, otherwise put it inside try-catch block to avoid NullPointerException.
+
 **Как изменилось поведение onResume() и onPause() в Android 10?**  
 В Android 10 добавлена [поддержка foldables](https://d.android.com/guide/topics/ui/foldables) и девайсов с большим экраном. В связи с этим было изменено поведение коллбэков onResume() и onPause() в режиме multi-window. В Android 9 только активити, с которой взаимодействует пользователь, находилась в состоянии resumed, а все остальные активити на экране имели состояние paused. Начиная с Android 10, все видимые активити в режиме multi-window находятся в состоянии resumed. Это поведение называется [multi-resume](https://d.android.com/guide/topics/ui/foldables#multi-resume). Активити, с которой взаимодействует пользователь, называется topmost resumed. Для того, чтобы различать resumed и topmost resumed активити, в Android 10 добавлен коллбэк onTopResumedActivityChanged(isTopResumed: Boolean). Этот метод вызывается, когда активити получает или теряет состояние topmost.
 
