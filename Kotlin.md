@@ -49,6 +49,9 @@ Primary constructor инициализируется в заголовке кл�
 **What are Higher Order Functions?**  
 Функция высшего порядка - это функция, которая принимает функции как параметры или возвращает функцию.
 
+**What is Varargs?**  
+We can pass n number of parameters to a vararg variable of the defined data type or even of a generic type.
+
 # Annotations
 
 **@JvmStatic**  
@@ -210,7 +213,8 @@ https://kotlinlang.ru/docs/reference/keyword-reference.html
 Обозначает функцию как перегрузку оператора или реализацию соглашения
 
 **suspend**  
-Обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма)
+Обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма).  
+A suspending function is simply a function that can be paused and resumed at a later time. They can execute a long running operation and wait for it to complete without blocking.
 
 # Access Modifiers
 
