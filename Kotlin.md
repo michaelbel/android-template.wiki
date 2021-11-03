@@ -147,9 +147,19 @@ copy() копирует данные объекта в другой объект
 [Flows on Android](https://developer.android.com/kotlin/flow)  
 [Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)  
 [Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)  
-[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)  
+[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
 
-**Dispatchers**
+**What is the Coroutine Dispatcher?**  
+The coroutine context includes a coroutine dispatcher (see CoroutineDispatcher) that determines what thread or threads the corresponding coroutine uses for its execution. The coroutine dispatcher can confine coroutine execution to a specific thread, dispatch it to a thread pool, or let it run unconfined.
+
+**What is Coroutinescope?**  
+A CoroutineScope defines a lifecycle, a lifetime, for Coroutines that are built and launched from it.… Any launch- or async- Coroutine built from a CoroutineScope will, if it is still running, be canceled when its CoroutineScope lifecycle ends.
+
+**Difference between launch v/s await?**  
+The launch is basically fire and forget. Async is basically performing a task and return a result. … async{ }, which has an await() function returns the result of the coroutine.
+
+**What is withContext?**  
+withContext is nothing but another way of writing the async where one does not have to write await(). When withContext, is used, it runs the tasks in series instead of parallel.
 
 **Dispatcher.Default**
 
