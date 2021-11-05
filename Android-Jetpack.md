@@ -130,7 +130,10 @@ Room реализует уровень абстракции над базой д
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
 # View Binding
-[View Binding](https://d.android.com/topic/libraries/view-binding)  
+[View Binding](https://d.android.com/topic/libraries/view-binding)
+
+**Как использовать ViewBinding внутри View?**  
+private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
 
 # ViewModel
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
