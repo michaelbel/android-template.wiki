@@ -106,7 +106,12 @@ Kotlin позволяет расширять класс путём добавл�
 # Collections
 [Kotlin Collections](https://kotlinlang.ru/docs/reference/collections.html)  
 
-**MutableList**  
+**Поиск по коллекции?**  
+```kotlin 
+fun filterByQuery(query: String): List<String> {
+    return namesList.filter { it.contains(query.toRegex()) }
+}
+```
 
 # Sequences
 [Kotlin Sequences](https://kotlinlang.org/docs/sequences.html)  
