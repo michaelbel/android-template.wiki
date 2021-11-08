@@ -112,11 +112,16 @@ Android Interface Definition Language allows communication between the client an
 * Слабая связанность между частями кода. 
 * Легкость тестирования кода.
 
-Domain-слой: Запускает независимую от других уровней бизнес-логику. Представляет собой чистый пакет kotlin без android-зависимостей.  
-Data-слой: Отправляет необходимые для приложения данные в domain-слой, реализуя предоставляемый доменом интерфейс.  
-Presentation-слой: Включает в себя как domain-, так и data-слои, а также является специфическим для android и выполняет UI-логику.
+**Domain**  
+Запускает независимую от других уровней бизнес-логику. Представляет собой чистый пакет kotlin без android-зависимостей.
 
-<img src="https://miro.medium.com/max/1400/0*sfCDEb571WD-7EfP.jpg" width="600">
+**Data**  
+Отправляет необходимые для приложения данные в domain-слой, реализуя предоставляемый доменом интерфейс.
+
+**Presentation**  
+Включает в себя как domain-, так и data-слои, а также является специфическим для android и выполняет UI-логику.
+
+<img src="https://miro.medium.com/max/1400/0*sfCDEb571WD-7EfP.jpg" width="550">
 
 # Object-Oriented Programming (OOP)
 
@@ -193,6 +198,6 @@ Model-View-ViewModel. Модель (Model) представляет собой �
 [Dependency injection in Android](https://d.android.com/training/dependency-injection)  
 DI увеличивает декомпозицию кода. Или простым языком — уменьшает связность разных участков кода, что даёт нам улучшенную тестируемость, масштабируемость и простоту.
 
-Видеоуроки:  
+**Видеоуроки**  
 [Основы Dagger](https://youtu.be/1dOsef2ZzQ8)  
 [Организация модулей. Типы Inject. Способы доставки зависимостей](https://youtu.be/xif-1cnSHxs)
