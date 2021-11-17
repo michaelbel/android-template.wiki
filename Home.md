@@ -45,6 +45,12 @@
 **Lead**  
 Руководит командой разработки.
 
+# Conferences
+**Mobius**  
+Конференция для мобильных разработчиков  
+13-16 апреля  
+22-25 ноября
+
 # YouTube Channels
 [Android](https://www.youtube.com/c/android)  
 [Android Developers](https://www.youtube.com/c/AndroidDevelopers)  
