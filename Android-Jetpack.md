@@ -29,7 +29,8 @@
 [Compose Rich Text](https://github.com/halilozercan/compose-richtext)
 
 # Constraintlayout
-[Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)
+[Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)  
+[ConstraintLayout in Compose](https://d.android.com/jetpack/compose/layouts/constraintlayout)
 
 # CoordinatorLayout
 [CoordinatorLayout](https://d.android.com/reference/androidx/coordinatorlayout/widget/coordinatorLayout)  
