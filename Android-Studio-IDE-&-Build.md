@@ -59,6 +59,9 @@ DEX файл – это результат компиляции кода Android
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
 
 # Detekt
+**gradlew detekt**  
+Запустить анализ кода
+
 **gradlew DetektGenerateConfig**  
 Detekt легко настраивается в соответствии с требованиями вашей команды. Чтобы начать конфигурацию, сгенерируйте файл конфигурации, запустив команду. Созданный файл будет в <project-root>/config/detekt/detekt.yml.
 
