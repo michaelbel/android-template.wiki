@@ -11,6 +11,7 @@
 
 # Compose
 [Compose](https://d.android.com/jetpack/androidx/releases/compose)  
+[Compose and other libraries](https://d.android.com/jetpack/compose/libraries)  
 [Compose Academy](https://compose.academy)  
 [Jetpack Compose Concepts Every Developer Should Know](https://medium.com/captech-corner/jetpack-compose-concepts-every-developer-should-know-5bcb47914542)  
 [Compose Samples GitHub](https://github.com/android/compose-samples)  
