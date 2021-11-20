@@ -21,7 +21,8 @@
 [A Vocabulary of Jetpack Compose Terms](https://www.pamelaahill.com/post/a-vocabulary-of-jetpack-compose-terms)  
 [Jetpack Compose: styling Text](https://alexzh.com/jetpack-compose-styling-text)  
 [Jetpack Compose Catalog](https://jetpackcompose.app)  
-[Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)
+[Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)  
+[ExpandableText in Jetpack Compose](https://proandroiddev.com/expandabletext-in-jetpack-compose-b924ea424774)
 
 **Compose Sample Repos:**  
 [Official Jetpack Compose samples](https://github.com/android/compose-samples)  
