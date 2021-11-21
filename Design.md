@@ -32,7 +32,8 @@ pt – типографский пункт (point), тоже физически�
 Андроид может увеличивать 9-Patch, но не уменьшать. Поэтому чем меньше оригинальный размер картинки, тем лучше. Для вычисления цвета новых пикселей не применяется интерполяция. Увеличение размера достигается дублированием оригинальных пикселей в размеченных областях. Каждый новый пиксель в масштабированном изображении имеет цвет одного из оригинальных пикселей. Если 9-Patch имеет несколько размеченных областей, то каждая область увеличивается пропорционально.
 
 # Material You
-[Unveiling Material You](https://material.io/blog/announcing-material-you)
+[Unveiling Material You](https://material.io/blog/announcing-material-you)  
+[Introducing Material You](https://m3.material.io)
 
 # Fonts
 [Downloadable Fonts](https://d.android.com/guide/topics/ui/look-and-feel/downloadable-fonts)
