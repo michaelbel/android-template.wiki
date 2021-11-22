@@ -64,24 +64,28 @@ DEX файл – это результат компиляции кода Android
 # Detekt
 [Detekt GitHub](https://github.com/detekt/detekt)
 
-**gradlew detekt**  
-Запустить анализ кода
+**`./gradlew detekt`**  
+Запустить анализ кода.
 
-**gradlew DetektGenerateConfig**  
+**`./gradlew DetektGenerateConfig`**  
 Detekt легко настраивается в соответствии с требованиями вашей команды. Чтобы начать конфигурацию, сгенерируйте файл конфигурации, запустив команду. Созданный файл будет в <project-root>/config/detekt/detekt.yml.
 
 # Spotless
 [Spotless GitHub](https://github.com/diffplug/spotless)
+
+**`./gradlew spotlessCheck`**  
+Запускает проверки и выдает ошибку, если какая-то проверка не прошла.
+
+**`./gradlew spotlessApply`**  
+Запускает автоформатирование кода.
 
 # Terminal
 **Java Version**  
 javac -version
 
 # Gradle
-|Command|Summary|
-|:---|:---|
-|`gradlew signinReport`|Получить SHA-1|
-|`gradlew detekt`|Запустить анализ Detekt|
+**`./gradlew signinReport`**  
+Получить SHA-1.
 
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
 Отключить offline mode и выполнить команду rebuild
