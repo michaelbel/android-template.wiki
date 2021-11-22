@@ -58,12 +58,16 @@ DEX файл – это результат компиляции кода Android
 [Improve your code with lint checks](https://d.android.com/studio/write/lint)  
 [Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
 
+# Ktlint
+
 # Detekt
 **gradlew detekt**  
 Запустить анализ кода
 
 **gradlew DetektGenerateConfig**  
 Detekt легко настраивается в соответствии с требованиями вашей команды. Чтобы начать конфигурацию, сгенерируйте файл конфигурации, запустив команду. Созданный файл будет в <project-root>/config/detekt/detekt.yml.
+
+# Spotless
 
 # Terminal
 **Java Version**  
