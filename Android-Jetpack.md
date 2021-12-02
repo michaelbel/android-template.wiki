@@ -24,6 +24,8 @@
 [Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)  
 [ExpandableText in Jetpack Compose](https://proandroiddev.com/expandabletext-in-jetpack-compose-b924ea424774)
 
+**Scaffold**
+
 **Compose Sample Repos:**  
 [Official Jetpack Compose samples](https://github.com/android/compose-samples)  
 [Accompanist](https://github.com/google/accompanist)  
