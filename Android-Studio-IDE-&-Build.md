@@ -96,6 +96,11 @@ javac -version
 **Gradle: Download annotations-null.pom**  
 Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
 
-# Gradle
 **Получить текущий Build Type**  
 `def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"`
+
+**FAILURE: Build failed with an exception.  
+What went wrong:  
+Execution failed for task ':app-injector:kaptDebugKotlin'.  
+A failure occurred while executing org.jetbrains.kotlin.gradle.internal.KaptExecution  
+java.lang.reflect.InvocationTargetException (no error message)**
