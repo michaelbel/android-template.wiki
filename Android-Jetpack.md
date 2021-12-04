@@ -11,6 +11,7 @@
 
 # Compose
 [Thinking in Compose](https://d.android.com/jetpack/compose/mental-model)  
+[Tutorial: Jetpack Compose basics](https://developer.android.com/courses/pathways/compose)  
 [Compose](https://d.android.com/jetpack/androidx/releases/compose)  
 [Compose and other libraries](https://d.android.com/jetpack/compose/libraries)  
 [Compose Academy](https://compose.academy)  
