@@ -11,6 +11,7 @@
 
 # Compose
 [Thinking in Compose](https://d.android.com/jetpack/compose/mental-model)  
+[Theming in Compose](https://developer.android.com/jetpack/compose/themes)  
 [Tutorial: Jetpack Compose basics](https://developer.android.com/courses/pathways/compose)  
 [API Guidelines for Jetpack Compose](https://github.com/androidx/androidx/blob/androidx-main/compose/docs/compose-api-guidelines.md)  
 [Compose](https://d.android.com/jetpack/androidx/releases/compose)  
