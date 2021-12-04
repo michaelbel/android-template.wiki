@@ -12,9 +12,7 @@
 [Android Developer Roadmap 2020](https://github.com/mobile-roadmap/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
-[Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)  
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
-[Coding Interview University](https://github.com/jwasham/coding-interview-university)  
 [Awesome Design](https://github.com/gztchan/awesome-design)  
 [Awesome Android UI](https://github.com/wasabeef/awesome-android-ui)  
 [Free Programming Books](https://github.com/EbookFoundation/free-programming-books)  
@@ -22,9 +20,15 @@
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
 [Public APIs](https://github.com/public-apis/public-apis)  
-[Android Interview Review](https://itsobes.ru/AndroidSobes)  
+
 [Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)  
-[Top 50 Android Interview Questions For Android Developer Jobs](https://code.coursesity.com/android-interview-questions)
+
+# Interviews
+[Interview Questions for Android Developer](https://medium.com/@mohitdholakia4/interview-questions-for-android-developer-3a18e41ebcda)  
+[Top 50 Android Interview Questions For Android Developer Jobs](https://code.coursesity.com/android-interview-questions)  
+[Android Interview Review](https://itsobes.ru/AndroidSobes)  
+[Coding Interview University](https://github.com/jwasham/coding-interview-university)  
+[Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)  
 
 # Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
