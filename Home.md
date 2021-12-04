@@ -166,3 +166,4 @@
 |[MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker)|Pick a date or time on Android in style|
 |[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)|RecyclerView and LayoutAnimation|
 |[TimelineView](https://github.com/akri16/TimelineView)|A TimelineView that will help you create event timelines in apps just like the Google Calendar DayView|
+|[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)|A powerful Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.|
