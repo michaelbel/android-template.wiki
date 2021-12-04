@@ -163,3 +163,4 @@
 |[MultiShapeBlurView](https://github.com/Adnan865/MultiShapeBlurView)|An easy and fast library to apply different shaped blur effect on images|
 |[MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker)|Pick a date or time on Android in style|
 |[Demo-RecyclerViewEnterAnimation](https://github.com/patrick-elmquist/Demo-RecyclerViewEnterAnimation)|RecyclerView and LayoutAnimation|
+|[TimelineView](https://github.com/akri16/TimelineView)|A TimelineView that will help you create event timelines in apps just like the Google Calendar DayView|
