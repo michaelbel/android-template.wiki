@@ -27,6 +27,7 @@
 [Android Interview Review](https://itsobes.ru/AndroidSobes)  
 [Coding Interview University](https://github.com/jwasham/coding-interview-university)  
 [Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)  
+[Kotlin Interview Cheat Sheet](https://medium.com/@kvkvkapilvij/kotlin-interview-cheat-sheet-c62e7850ba73)
 
 # Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
