@@ -23,7 +23,8 @@
 [Telegram Chats List](https://github.com/goq/telegram-list)  
 [Public APIs](https://github.com/public-apis/public-apis)  
 [Android Interview Review](https://itsobes.ru/AndroidSobes)  
-[Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)
+[Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)  
+[Top 50 Android Interview Questions For Android Developer Jobs](https://code.coursesity.com/android-interview-questions)
 
 # Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
