@@ -1,7 +1,6 @@
 [Android’s Kotlin-first approach](https://d.android.com/kotlin/first)  
 [Kotlin style guide](https://d.android.com/kotlin/style-guide)  
-[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)  
-[Kotlin Interview Cheat Sheet](https://medium.com/@kvkvkapilvij/kotlin-interview-cheat-sheet-c62e7850ba73)
+[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
 
 **What is the difference between val and var?**  
 var — изменяемая переменная, val — постоянная переменная, которая может быть инициарована только 1 раз.
