@@ -7,6 +7,7 @@
 [Everything you need to build on Android](https://d.android.com/studio/features)
 
 # Roadmap
+[Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
 [Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)  
 [Android Developer Roadmap 2020](https://github.com/mobile-roadmap/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
@@ -21,7 +22,8 @@
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
 [Public APIs](https://github.com/public-apis/public-apis)  
-[Android Interview Review](https://itsobes.ru/AndroidSobes)
+[Android Interview Review](https://itsobes.ru/AndroidSobes)  
+[Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)
 
 # Code Style 
 [Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
