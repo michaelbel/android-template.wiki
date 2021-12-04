@@ -10,6 +10,7 @@
 [CameraX overview](https://d.android.com/training/camerax)
 
 # Compose
+[Thinking in Compose](https://d.android.com/jetpack/compose/mental-model)  
 [Compose](https://d.android.com/jetpack/androidx/releases/compose)  
 [Compose and other libraries](https://d.android.com/jetpack/compose/libraries)  
 [Compose Academy](https://compose.academy)  
