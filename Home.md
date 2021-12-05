@@ -38,6 +38,7 @@
 [Mustani Android Convention Cheatsheet](https://github.com/mastani/android-convention-cheatsheet)
 
 # Scale
+[GetMentor — открытое сообщество IT-наставников](https://getmentor.dev)
 
 **Junior**  
 Способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.
