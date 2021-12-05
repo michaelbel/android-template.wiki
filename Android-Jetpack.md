@@ -33,6 +33,7 @@
 **Compose Sample Repos:**  
 [Official Jetpack Compose samples](https://github.com/android/compose-samples)  
 [Accompanist](https://github.com/google/accompanist)  
+[Snapper](https://github.com/chrisbanes/snapper)  
 [Live Text](https://github.com/pengj/compose-live-text)  
 [Rich Text](https://github.com/halilozercan/compose-richtext)  
 [MarketChart](https://github.com/ShirobokovNE/MarketChart)
