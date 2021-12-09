@@ -107,7 +107,8 @@ extras – объект Bundle, который содержит дополнит
 
 # Activity
 [Activity](https://d.android.com/reference/android/app/Activity)  
-[OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)
+[OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)  
+[Activity Manifest Attributes](https://d.android.com/guide/topics/manifest/activity-element)
 
 |Lifecycle Method|Summary|
 |:---|:---|
@@ -118,7 +119,7 @@ extras – объект Bundle, который содержит дополнит
 |`onStop()`|Метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.|
 |`onDestroy()`|Метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.|
 
-**Samples**
+**Samples**  
 1: Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume().  
 2: Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume().  
 3: Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
