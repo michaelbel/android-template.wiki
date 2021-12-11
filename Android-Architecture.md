@@ -211,8 +211,5 @@ Model-View-ViewModel. Модель (Model) представляет собой �
 
 # Dependency Injection (DI)
 [Dependency injection in Android](https://d.android.com/training/dependency-injection)  
+[Курс по Dagger2](https://www.youtube.com/playlist?list=PL0SwNXKJbuNkYFUda5rlA-odAVyWItRCP)
 DI увеличивает декомпозицию кода. Или простым языком — уменьшает связность разных участков кода, что даёт нам улучшенную тестируемость, масштабируемость и простоту.
-
-**Видеоуроки**  
-[Основы Dagger](https://youtu.be/1dOsef2ZzQ8)  
-[Организация модулей. Типы Inject. Способы доставки зависимостей](https://youtu.be/xif-1cnSHxs)
