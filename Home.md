@@ -17,8 +17,7 @@
 [Awesome Mobile Machine Learning](https://github.com/fritzlabs/Awesome-Mobile-Machine-Learning)  
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
-[Collective list of public APIs](https://github.com/public-apis/public-apis)
-
+[Collective list of public APIs](https://github.com/public-apis/public-apis)  
 [Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)  
 
 # Interviews
