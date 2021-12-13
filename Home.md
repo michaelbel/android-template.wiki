@@ -53,12 +53,12 @@
 Руководит командой разработки.
 
 # Conferences
-**Mobius**  
-Конференция для мобильных разработчиков  
+**[Mobius](https://mobiusconf.com)**  
+Mobile Developers Conference  
 13-16 апреля  
 22-25 ноября
 
-**Droidcon**  
+**[Droidcon](https://www.droidcon.com)**  
 Android Community on a Global Scale
 
 # YouTube Channels
