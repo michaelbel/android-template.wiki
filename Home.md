@@ -17,7 +17,7 @@
 [Awesome Mobile Machine Learning](https://github.com/fritzlabs/Awesome-Mobile-Machine-Learning)  
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
-[Public APIs](https://github.com/public-apis/public-apis)  
+[Collective list of public APIs](https://github.com/public-apis/public-apis)
 
 [Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)  
 
@@ -93,8 +93,6 @@ Android Community on a Global Scale
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
 [Proandroiddev by Droidcon](https://proandroiddev.com)
-
-[Collective list of public APIs](https://github.com/public-apis/public-apis)
 
 # Jira
 [Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
