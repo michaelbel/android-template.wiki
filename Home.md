@@ -60,6 +60,13 @@ Mobile Developers Conference
 **[Droidcon](https://www.droidcon.com)**  
 Android Community on a Global Scale
 
+# Chats
+[Чат конференции Mobius](https://t.me/mobiusconf)  
+[Android Job](https://t.me/android_jobs)  
+[Mobile Dev Jobs — вакансии и аналитика](https://t.me/mobile_jobs)  
+[Android Broadcast Talks](https://t.me/android_broadcast_talks)  
+[Kotlin Moscow](https://t.me/KotlinMoscow)
+
 # YouTube Channels
 [Android](https://www.youtube.com/c/android)  
 [Android Developers](https://www.youtube.com/c/AndroidDevelopers)  
