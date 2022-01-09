@@ -26,18 +26,11 @@
 [Jetpack Compose: styling Text](https://alexzh.com/jetpack-compose-styling-text)  
 [Jetpack Compose Catalog](https://jetpackcompose.app)  
 [Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)  
-[ExpandableText in Jetpack Compose](https://proandroiddev.com/expandabletext-in-jetpack-compose-b924ea424774)
-
-**Scaffold**
-
-**Compose Sample Repos:**  
+[ExpandableText in Jetpack Compose](https://proandroiddev.com/expandabletext-in-jetpack-compose-b924ea424774)  
 [Official Jetpack Compose samples](https://github.com/android/compose-samples)  
 [Accompanist](https://github.com/google/accompanist)  
-[Snapper](https://github.com/chrisbanes/snapper)  
-[Live Text](https://github.com/pengj/compose-live-text)  
-[Rich Text](https://github.com/halilozercan/compose-richtext)  
-[MarketChart](https://github.com/ShirobokovNE/MarketChart)  
-[ComposeCookBook](https://github.com/Gurupreet/ComposeCookBook)
+
+**Scaffold**
 
 # Constraintlayout
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)  
