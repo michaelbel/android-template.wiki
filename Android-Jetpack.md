@@ -51,6 +51,9 @@
 # DragAndDrop
 [DragAndDrop](https://d.android.com/jetpack/androidx/releases/draganddrop)  
 
+# Glance
+[DragAndDrop](https://d.android.com/jetpack/androidx/releases/glance)  
+
 # Hilt
 [Dagger GitHub](https://github.com/google/dagger)  
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
