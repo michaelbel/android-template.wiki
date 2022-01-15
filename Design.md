@@ -35,7 +35,8 @@ pt – типографский пункт (point), тоже физически�
 
 # Material You
 [Unveiling Material You](https://material.io/blog/announcing-material-you)  
-[Introducing Material You](https://m3.material.io)
+[Introducing Material You](https://m3.material.io)  
+[Dividers](https://github.com/material-components/material-components-android/blob/master/docs/components/Divider.md)
 
 # Fonts
 [Downloadable Fonts](https://d.android.com/guide/topics/ui/look-and-feel/downloadable-fonts)
