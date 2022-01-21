@@ -1,8 +1,6 @@
 [Configure your build](https://d.android.com/studio/build)  
 [Connect to a device over Wi-Fi (Android 11+)](https://d.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi-android-11+)
 
-***
-
 # Android NDK
 **Android NDK** (Native Development Kit) – набор инструментов, которые помогают работать с кодом, написанным на языках C и C++. NDK предоставляет API для доступа к физическим компонентам девайса, таким как сенсоры. Кроме того NDK позволяет скомпилировать и включить в APK C/C++ код, используя Gradle. NDK часто используется в геймдеве для увеличения производительности и для ручного управления памятью. Для взаимодействия нативного и Java-кода используется JNI или JNA.
 
