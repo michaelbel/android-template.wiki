@@ -11,10 +11,13 @@
 
 # AppDestribution
 [Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
+
 `gradlew assembleRelease` — создать сборку  
 `gradlew appDistributionLogin` — зарегистрировать приложение  
 `gradlew appDistributionUploadRelease` — загрузить сборку в AppTester  
-Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console.
+
+1: Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console.  
+2: Во вкладке KEYS добавить ключ Json, он сразу загрузится, установить его в gradle как serviceCredentialsFile
 
 # Cloud Messaging
 [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
