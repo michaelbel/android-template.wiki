@@ -16,8 +16,9 @@
 `gradlew appDistributionLogin` — зарегистрировать приложение  
 `gradlew appDistributionUploadRelease` — загрузить сборку в AppTester  
 
-1: Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console.  
-2: Во вкладке KEYS добавить ключ Json, он сразу загрузится, установить его в gradle как serviceCredentialsFile
+1: Зарегистрировать аккаунт FirebaseAppDistribution с правами на публикацию в Google Cloud Console  
+2: Во вкладке KEYS добавить ключ Json, он сразу загрузится, установить его в gradle как serviceCredentialsFile  
+3: Сборки можно загружать напрямую на сайте firebase, без gradle
 
 # Cloud Messaging
 [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
