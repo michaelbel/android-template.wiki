@@ -180,6 +180,12 @@ override fun onCreate(savedInstanceState: Bundle?) {
 }
 ```
 
+**Как использовать ViewBinding внутри ViewHolder?**
+  
+```Kotlin
+
+```
+
 # ViewModel
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
 [ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
