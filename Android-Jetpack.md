@@ -152,21 +152,21 @@ private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), 
 **Как использовать ViewBinding внутри Fragment?**  
 
 ```Kotlin
-private var _binding: FragmentViewBinding? = null  
-private val binding: FragmentViewBindingget get() = _binding!!  
+private var _binding: FragmentViewBinding? = null
+private val binding: FragmentViewBindingget get() = _binding!!
 
 override fun onCreateView(
-    inflater: LayoutInflater, 
-    container: ViewGroup?, 
+    inflater: LayoutInflater,
+    container: ViewGroup?,
     savedInstanceState: Bundle?
-): View {  
-    _binding = DialogTransactionDetailBinding.inflate(inflater, container, false)  
-    return binding.root  
-}  
+): View {
+    _binding = DialogTransactionDetailBinding.inflate(inflater, container, false)
+    return binding.root
+}
 
-override fun onDestroyView() {  
-    super.onDestroyView()  
-    _binding = null  
+override fun onDestroyView() {
+    super.onDestroyView()
+    _binding = null
 }
 ```
 
