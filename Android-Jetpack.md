@@ -146,6 +146,20 @@ Room реализует уровень абстракции над базой д
 **Как использовать ViewBinding внутри View?**  
 private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
 
+**Как использовать ViewBinding внутри Fragment?**  
+private var _binding: FragmentViewBinding? = null  
+private val binding: FragmentViewBindingget() = _binding!!  
+
+override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View {  
+    _binding = DialogTransactionDetailBinding.inflate(inflater, container, false)  
+    return binding.root  
+}  
+
+override fun onDestroyView() {  
+    super.onDestroyView()  
+    _binding = null  
+}  
+
 # ViewModel
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
 [ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
