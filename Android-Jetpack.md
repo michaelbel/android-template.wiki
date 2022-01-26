@@ -148,9 +148,13 @@ private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), 
 
 **Как использовать ViewBinding внутри Fragment?**  
 private var _binding: FragmentViewBinding? = null  
-private val binding: FragmentViewBindingget() = _binding!!  
+private val binding: FragmentViewBindingget get() = _binding!!  
 
-override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View {  
+override fun onCreateView(
+    inflater: LayoutInflater, 
+    container: ViewGroup?, 
+    savedInstanceState: Bundle?
+): View {  
     _binding = DialogTransactionDetailBinding.inflate(inflater, container, false)  
     return binding.root  
 }  
