@@ -144,9 +144,14 @@ Room реализует уровень абстракции над базой д
 [View Binding](https://d.android.com/topic/libraries/view-binding)
 
 **Как использовать ViewBinding внутри View?**  
+
+```Kotlin
 private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
+```
 
 **Как использовать ViewBinding внутри Fragment?**  
+
+```Kotlin
 private var _binding: FragmentViewBinding? = null  
 private val binding: FragmentViewBindingget get() = _binding!!  
 
@@ -162,7 +167,18 @@ override fun onCreateView(
 override fun onDestroyView() {  
     super.onDestroyView()  
     _binding = null  
-}  
+}
+```
+
+**Как использовать ViewBinding внутри Activity?**
+  
+```Kotlin
+private lateinit var binding: ActivityViewBinding
+
+override fun onCreate(savedInstanceState: Bundle?) {
+    binding = ActivityViewBinding.inflate(layoutInflater)
+}
+```
 
 # ViewModel
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
