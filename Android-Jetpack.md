@@ -183,7 +183,18 @@ override fun onCreate(savedInstanceState: Bundle?) {
 **Как использовать ViewBinding внутри ViewHolder?**
   
 ```Kotlin
+override fun createViewHolder(parent: ViewGroup): Holder {
+    val binding = ListItemBinding.inflate(
+        LayoutInflater.from(parent.context),
+        parent,
+        false
+    )
+    return Holder(binding)
+}
 
+class Holder(
+    private val binding: ListItemBinding
+): ViewHolder(binding.root) {
 ```
 
 # ViewModel
