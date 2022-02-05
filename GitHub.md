@@ -41,6 +41,16 @@ updates:
 ```
 
 # GitHub Actions
+
+### Cancel Previews Runs
+```yml
+- name: Cancel Previous Runs
+  uses: styfle/cancel-workflow-action@0.9.1
+  with:
+    access_token: ${{ github.token }}
+```
+
+
 1. Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла, если он есть и из `Actions Secret`, если сборка удаленная.
 2. Перейти в `Settings` — `Secrets` и добавить переменные `keyAlias`, `keyPassword` и `storePassword`.
 3. С помощью [этого сайта](https://www.base64decode.org) кодируем файл .jks
