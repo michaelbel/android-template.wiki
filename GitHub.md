@@ -51,25 +51,141 @@ updates:
 ```
 
 ### Checkout Repo
+Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+```yml
+- name: Checkout Repo
+  uses: actions/checkout@v2
+```
+
 ### Setup JDK
+```yml
+- name: Setup JDK 11
+  uses: actions/setup-java@v1
+  with:
+    java-version: 1.11
+```
+
 ### Decode Keystore File
-### Set Decoded File Location as Environment
+Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла подписи, если он есть или из `Secrets`, если сборка происходит удаленно. Перед этим необходимо создать переменные KEY_ALIAS, KEY_PASSWORD, KEY_STORE_PASSWORD и KEY_FILE в `Settings` — `Secrets`. [Закодировать](https://www.base64decode.org) файл .jks с помощью base64
+```groovy
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("config/keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    println "Start extract release keystore config from keystore.properties"
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+} else {
+    println "Start extract release keystore config from global vars"
+    keystoreProperties["keyAlias"] = System.env.KEYSTORE_KEY_ALIAS ?: ''
+    keystoreProperties["keyPassword"] = System.env.KEYSTORE_KEY_PASSWORD ?: ''
+    keystoreProperties["storePassword"] = System.env.KEYSTORE_STORE_PASSWORD ?: ''
+    keystoreProperties["storeFile"] = System.env.KEYSTORE_FILE ?: ''
+}
+
+signingConfigs {
+    release {
+        storeFile file(keystoreProperties["storeFile"])
+        keyAlias keystoreProperties["keyAlias"]
+        keyPassword keystoreProperties["keyPassword"]
+        storePassword keystoreProperties["storePassword"]
+    }
+}
+```
+
+```yml
+env:
+  GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
+  KEYSTORE_FILE: ${{secrets.KEYSTORE_FILE}}
+  KEYSTORE_KEY_ALIAS: ${{secrets.KEYSTORE_KEY_ALIAS}}
+  KEYSTORE_KEY_PASSWORD: ${{secrets.KEYSTORE_KEY_PASSWORD}}
+  KEYSTORE_STORE_PASSWORD: ${{secrets.KEYSTORE_STORE_PASSWORD}} 
+
+- name: Decode Keystore File
+  id: decode_keystore_file
+  uses: timheuer/base64-to-file@v1
+  with:
+    fileName: 'keystore_release.jks'
+    encodedString: ${{ secrets.KEYSTORE_FILE }}
+
+- name: Set Decoded File Location as Environment
+  run: echo "KEYSTORE_FILE=${{steps.decode_keystore_file.outputs.filePath}}" >> $GITHUB_ENV
+```
+
 ### Expose Version Name
+```yml
+- name: Expose Version Name
+  uses: michpohl/android-expose-version-name-action@v1.0.0
+  with:
+    path: app/build.gradle
+    expose-version-name: 'true'
+    expose-version-code: 'true'
+```
+
 ### Build Debug Artifacts
+```yml
+- name: Build Debug Artifacts
+  run: bash ./gradlew app:assembleDebug
+```
+
 ### Build Release Artifacts
+```yml
+- name: Build Release Artifacts
+  run: bash ./gradlew app:assembleRelease --stacktrace
+```
+
 ### Build Bundle Artifacts
+```yml
+- name: Build Bundle Artifacts
+- run: bash ./gradlew app:bundleRelease
+```
+
 ### Upload Artifacts to Outputs
+```yml
+- name: Upload Artifacts to Outputs
+  uses: actions/upload-artifact@v2
+  with:
+    path: |
+      app/build/outputs/apk
+      app/build/outputs/bundle
+```
+
 ### Download a Build Artifact
+
 ### Create GitHub Release
+```yml
+- name: Create GitHub Release
+  uses: softprops/action-gh-release@v1
+  with:
+    name: ${{ env.ANDROID_VERSION_NAME }}
+    tag_name: ${{ env.ANDROID_VERSION_NAME }}
+    draft: false
+    prerelease: false
+    files: |
+      app/build/outputs/apk/**/*.apk
+      app/build/outputs/bundle/**/*.aab
+```
+
 ### Distribute Artifacts via Firebase AppDistribution
+```yml
+- name: Distribute Artifacts via Firebase
+  run: bash ./gradlew appDistributionUploadRelease --stacktrace
+  env:
+    FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+```
+
 ### Push Telegram Message
-
-
-
-
-
-
-
-1. Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла, если он есть и из `Actions Secret`, если сборка удаленная.
-2. Перейти в `Settings` — `Secrets` и добавить переменные `keyAlias`, `keyPassword` и `storePassword`.
-3. С помощью [этого сайта](https://www.base64decode.org) кодируем файл .jks
+```yml
+- name: Push Telegram Message
+  uses: appleboy/telegram-action@master
+  with:
+    to: ${{ secrets.TELEGRAM_TO_ID }}
+    token: ${{ secrets.TELEGRAM_TOKEN }}
+    disable_notification: true
+    disable_web_page_preview: true
+    document: app/build/outputs/apk/**/*.apk
+    message: |
+      New Artifact Available!
+      Version: ${{ env.ANDROID_VERSION_NAME }}
+      Code: ${{ env.ANDROID_VERSION_CODE }}
+      Repository: ${{ github.repository }}
+      See changes: https://github.com/${{ github.repository }}/commit/${{github.sha}}
+```
