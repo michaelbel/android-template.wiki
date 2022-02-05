@@ -50,6 +50,25 @@ updates:
     access_token: ${{ github.token }}
 ```
 
+### Checkout Repo
+### Setup JDK
+### Decode Keystore File
+### Set Decoded File Location as Environment
+### Expose Version Name
+### Build Debug Artifacts
+### Build Release Artifacts
+### Build Bundle Artifacts
+### Upload Artifacts to Outputs
+### Download a Build Artifact
+### Create GitHub Release
+### Distribute Artifacts via Firebase AppDistribution
+### Push Telegram Message
+
+
+
+
+
+
 
 1. Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла, если он есть и из `Actions Secret`, если сборка удаленная.
 2. Перейти в `Settings` — `Secrets` и добавить переменные `keyAlias`, `keyPassword` и `storePassword`.
