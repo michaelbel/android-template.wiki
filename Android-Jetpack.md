@@ -141,7 +141,8 @@ Room реализует уровень абстракции над базой д
 [App Startup Library](https://d.android.com/topic/libraries/app-startup)
 
 # View Binding
-[View Binding](https://d.android.com/topic/libraries/view-binding)
+[View Binding](https://d.android.com/topic/libraries/view-binding)  
+[ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
 
 **Как использовать ViewBinding внутри View?**  
 
