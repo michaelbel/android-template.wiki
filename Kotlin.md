@@ -168,6 +168,10 @@ withContext is nothing but another way of writing the async where one does not h
 **Dispatcher.Default**
 
 **Dispatcher.Main**
+Выполнит suspend функции и обычные функции на main потоке, отдавая предпочтение обычным функциям
+
+**Dispatcher.Main.immediate**
+Выполнит suspend функции и обычные функции на main потоке по порядку
 
 **Dispatcher.IO**
 
@@ -239,7 +243,7 @@ A suspending function is simply a function that can be paused and resumed at a l
 Видимый внутри этого конкретного класса или файла, содержащего объявление.
 
 **internal**  
-Виден везде в конкретном модуле.
+Виден на уровне модуля. Например, классы, которые мы используем только в одном конкретном модуле, помеченные как internal, не будут индексироваться в других модулях, мы не будет перегружать компилятор и автодополнение.
 
 **public**  
 Видим везде. Общедоступный модификатор применяется по умолчанию.
