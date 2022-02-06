@@ -3,6 +3,7 @@
 [Habr Многомодульность в Android с точки зрения архитектуры](https://habr.com/ru/company/kaspersky/blog/422555)  
 [Java Design Patterns](https://github.com/iluwatar/java-design-patterns)  
 [Kotlin Design Patterns](https://github.com/dbacinski/Design-Patterns-In-Kotlin)  
+[Design Patterns in Android with Kotlin](https://medium.com/@bhakadepatil/design-patterns-in-android-with-kotlin-a64484665eeb)  
 [Семантическое версионирование](https://semver.org/lang/ru)  
 [LeakCanary](https://github.com/square/leakcanary)
 
