@@ -51,10 +51,13 @@ updates:
 ```
 
 ### Checkout Repo
-Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it.  
+fetch-depth - we need to checkout with tags and commit history
 ```yml
 - name: Checkout Repo
   uses: actions/checkout@v2
+  with:
+    fetch-depth: 0
 ```
 
 ### Setup JDK
