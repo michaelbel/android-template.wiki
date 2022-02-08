@@ -41,6 +41,7 @@ updates:
 ```
 
 # GitHub Actions
+> Несколько Jobs запускаются параллельно
 
 ### Cancel Previews Runs
 ```yml
