@@ -133,13 +133,13 @@ env:
 ### Build Release Artifacts
 ```yml
 - name: Build Release Artifacts
-  run: ./gradlew app:assembleRelease --stacktrace
+  run: ./gradlew app:assembleRelease
 ```
 
 ### Build Bundle Artifacts
 ```yml
 - name: Build Bundle Artifacts
-- run: ./gradlew app:bundleRelease
+  run: ./gradlew app:bundleRelease
 ```
 
 ### Upload Artifacts to Outputs
@@ -151,8 +151,6 @@ env:
       app/build/outputs/apk
       app/build/outputs/bundle
 ```
-
-### Download a Build Artifact
 
 ### Create GitHub Release
 ```yml
@@ -168,12 +166,36 @@ env:
       app/build/outputs/bundle/**/*.aab
 ```
 
-### Distribute Artifacts via Firebase AppDistribution
+### Distribute APK via Firebase AppDistribution
 ```yml
 - name: Distribute Artifacts via Firebase
-  run: bash ./gradlew appDistributionUploadRelease --stacktrace
+  run: ./gradlew appDistributionUploadRelease
   env:
     FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+```
+
+### Upload Bundle to Google Play Console
+```yml
+- name: Create Service Account JSON File
+  run: echo '${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}' > service_account.json
+
+- name: Deploy to Play Store
+  uses: sokchanbo/android-upload-google-play@v1.0.0
+  with:
+    service-account: service_account.json
+    package-name: org.michaelbel.template
+    release-file: app/build/outputs/bundle/**/*.aab
+    track: internal
+```
+
+### Get Commits since Last Release
+```yml
+- name: Get Commits since last Release
+  id: changes
+  uses: simbo/changes-since-last-release-action@v1
+  with:
+    line-prefix: "• "
+    include-hashes: true
 ```
 
 ### Push Telegram Message
@@ -186,10 +208,10 @@ env:
     disable_notification: true
     disable_web_page_preview: true
     document: app/build/outputs/apk/**/*.apk
+    format: markdown
     message: |
-      New Artifact Available!
+      New Artifacts Available in [Repository](https://github.com/${{github.repository}})!
       Version: ${{ env.ANDROID_VERSION_NAME }}
       Code: ${{ env.ANDROID_VERSION_CODE }}
-      Repository: ${{ github.repository }}
       See changes: https://github.com/${{ github.repository }}/commit/${{github.sha}}
 ```
