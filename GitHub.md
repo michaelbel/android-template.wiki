@@ -2,13 +2,13 @@
 
 # GitFlow
 
-## Codeowners
+### Codeowners
 .github/codeowners  
 ```yml
 * @michaelbel
 ```
 
-## Pull Request Template
+### Pull Request Template
 .github/pull_request_template
 ```yml
 **Task:**
@@ -16,14 +16,14 @@
 **Screenshots:**
 ```
 
-## Issue Template
+### Issue Template
 [Configuring issue templates for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository). 
 
-## Sponsorships
+### Sponsorships
 
-## Discussions
+### Discussions
 
-## Dependabot
+### Dependabot
 .github/dependabot.yml
 ```yml
 version: 2
@@ -127,19 +127,19 @@ env:
 ### Build Debug Artifacts
 ```yml
 - name: Build Debug Artifacts
-  run: bash ./gradlew app:assembleDebug
+  run: ./gradlew app:assembleDebug
 ```
 
 ### Build Release Artifacts
 ```yml
 - name: Build Release Artifacts
-  run: bash ./gradlew app:assembleRelease --stacktrace
+  run: ./gradlew app:assembleRelease --stacktrace
 ```
 
 ### Build Bundle Artifacts
 ```yml
 - name: Build Bundle Artifacts
-- run: bash ./gradlew app:bundleRelease
+- run: ./gradlew app:bundleRelease
 ```
 
 ### Upload Artifacts to Outputs
