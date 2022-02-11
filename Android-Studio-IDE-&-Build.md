@@ -96,3 +96,13 @@ javac -version
 
 **Получить текущий Build Type**  
 `def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"`
+
+**Git Commits Count**  
+```groovy
+static def generateVersionCode() {
+    def result = "git rev-list HEAD --count".execute().text.trim() // unix
+    if (result.empty) result = "PowerShell -Command git rev-list HEAD --count".execute().text.trim() // windows
+    if (result.empty) throw new RuntimeException("Could not generate versioncode on this platform? Cmd output: ${result.text}")
+    return result.toInteger()
+}
+```
