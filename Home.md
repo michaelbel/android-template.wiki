@@ -10,7 +10,6 @@
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
-[Free Programming Books](https://github.com/EbookFoundation/free-programming-books)  
 [Awesome Mobile Machine Learning](https://github.com/fritzlabs/Awesome-Mobile-Machine-Learning)  
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
