@@ -10,7 +10,6 @@
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
-[Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
 [Collective list of public APIs](https://github.com/public-apis/public-apis)
 
