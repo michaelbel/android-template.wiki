@@ -22,9 +22,7 @@
 [Interviews: Everything you need to know to get the job](https://github.com/kdn251/interviews)  
 [Kotlin Interview Cheat Sheet](https://medium.com/@kvkvkapilvij/kotlin-interview-cheat-sheet-c62e7850ba73)
 
-# Code Style 
-[Surf Android Standart Code Style](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/G-0.5.0/docs/main.md)   
-[Surf Studio Java Code Style](https://github.com/surfstudio/java-code-style)   
+# Code Style
 [Habr Манифест чистого программирования](https://habr.com/ru/post/424051/)   
 [Ajdevy Android Project Guidelines](https://gist.github.com/ajdevy/9e70df7b82e521668c15aaff24cd4e76)   
 [Ribot Android Project Guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)  
