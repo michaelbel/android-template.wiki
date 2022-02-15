@@ -12,8 +12,7 @@
 [CodePath Android Cliffnotes](https://github.com/codepath/android_guides)  
 [Android Development Best Practices](https://github.com/niharika2810/android-development-best-practices)  
 [Telegram Chats List](https://github.com/goq/telegram-list)  
-[Collective list of public APIs](https://github.com/public-apis/public-apis)  
-[Android-разработка для начинающих: план изучения](https://apptractor.ru/learn/plan-izucheniya-android-razrabotki-dlya-nachinayushhih.html/amp)  
+[Collective list of public APIs](https://github.com/public-apis/public-apis)
 
 # Interviews
 [Interview Questions for Android Developer](https://medium.com/@mohitdholakia4/interview-questions-for-android-developer-3a18e41ebcda)  
