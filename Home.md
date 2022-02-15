@@ -1,7 +1,6 @@
 [Android for Developers](https://d.android.com)  
 [Core App Quality Checklist](https://d.android.com/quality)  
 [AndroidX Release Notes](https://d.android.com/jetpack/androidx/versions/all-channel)  
-[AndroidX Maven Repository Artifacts](https://mvnrepository.com/artifact/androidx)  
 [Open Source Insights](https://deps.dev)  
 [Google Developer Library](https://devlibrary.withgoogle.com)  
 [Everything you need to build on Android](https://d.android.com/studio/features)
