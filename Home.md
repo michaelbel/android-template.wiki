@@ -7,7 +7,6 @@
 
 # Roadmap
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
-[Android Developer Roadmap 2021](https://infinite.education/expertise/Android_Developer_2021)  
 [Android Developer Roadmap 2020](https://github.com/mobile-roadmap/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
