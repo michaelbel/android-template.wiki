@@ -444,7 +444,8 @@ Application Not Responding – это системный диалог, кото�
 # Testing
 [Mockito GitHub](https://github.com/mockito/mockito)  
 [Robolectric GitHub](https://github.com/robolectric/robolectric)  
-[Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240)
+[Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240). 
+[Toast Testing](https://avito-tech.github.io/avito-android/test/Toast)
 
 Kotest  
 JUnit  
