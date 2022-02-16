@@ -75,10 +75,8 @@ fetch-depth - we need to checkout with tags and commit history
 def keystoreProperties = new Properties()
 def keystorePropertiesFile = rootProject.file("config/keystore.properties")
 if (keystorePropertiesFile.exists()) {
-    println "Start extract release keystore config from keystore.properties"
     keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
 } else {
-    println "Start extract release keystore config from global vars"
     keystoreProperties["keyAlias"] = System.env.KEYSTORE_KEY_ALIAS ?: ''
     keystoreProperties["keyPassword"] = System.env.KEYSTORE_KEY_PASSWORD ?: ''
     keystoreProperties["storePassword"] = System.env.KEYSTORE_STORE_PASSWORD ?: ''
@@ -91,6 +89,28 @@ signingConfigs {
         keyAlias keystoreProperties["keyAlias"]
         keyPassword keystoreProperties["keyPassword"]
         storePassword keystoreProperties["storePassword"]
+    }
+}
+```
+
+```kotlin
+signingConfigs {
+    val keystoreProperties = Properties()
+    val keystorePropertiesFile: File = rootProject.file("config/keystore.properties")
+    if (keystorePropertiesFile.exists()) {
+        keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+    } else {
+        keystoreProperties["keyAlias"] = System.getenv("KEYSTORE_KEY_ALIAS").orEmpty()
+        keystoreProperties["keyPassword"] = System.getenv("KEYSTORE_KEY_PASSWORD").orEmpty()
+        keystoreProperties["storePassword"] = System.getenv("KEYSTORE_STORE_PASSWORD").orEmpty()
+        keystoreProperties["storeFile"] = System.getenv("KEYSTORE_FILE").orEmpty()
+    }
+
+    create("release") {
+        keyAlias = keystoreProperties["keyAlias"] as String
+        keyPassword = keystoreProperties["keyPassword"] as String
+        storeFile = file(keystoreProperties["storeFile"] as String)
+        storePassword = keystoreProperties["storePassword"] as String
     }
 }
 ```
@@ -122,6 +142,42 @@ env:
     path: app/build.gradle
     expose-version-name: 'true'
     expose-version-code: 'true'
+```
+
+### Run Unit Tests
+```yml
+- name: Unit Tests
+  run: ./gradlew testDebugUnitTest
+```
+
+### Lint
+```yml
+- name: Lint
+  run: ./gradlew lint
+```
+
+### Ktlint
+```yml
+- name: Ktlint
+  run: ./gradlew ktlintCheck
+```
+
+### Detekt
+```yml
+- name: Detekt
+  run: ./gradlew detekt
+```
+
+### Spotless
+```yml
+- name: Spotless
+  run: ./gradlew spotlessCheck
+```
+
+### Build
+```yml
+- name: Build
+  run: ./gradlew compileDebugKotlin
 ```
 
 ### Build Debug Artifacts
