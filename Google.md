@@ -25,9 +25,6 @@
 
 > Чтобы работал Play Internal App Sharing приложение сначало должно быть опубликовано.
 
-# Gson
-[Gson GitHub](https://github.com/google/gson)
-
 # Material
 [Material Design for Android](https://d.android.com/guide/topics/ui/look-and-feel)  
 [Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)  
