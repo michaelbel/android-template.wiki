@@ -442,10 +442,13 @@ Application Not Responding – это системный диалог, кото�
 Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в бэкграунд потоке.
 
 # Testing
-[Mockito GitHub](https://github.com/mockito/mockito)  
-[Robolectric GitHub](https://github.com/robolectric/robolectric)  
 [Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240). 
 [Toast Testing](https://avito-tech.github.io/avito-android/test/Toast)
+
+Проверка не включены ли тестовые зависимости в релизную сборку
+```script
+./gradlew :app:dependencies --configuration releaseRuntimeClasspath | grep -e test -e junit
+```
 
 Kotest  
 JUnit  
