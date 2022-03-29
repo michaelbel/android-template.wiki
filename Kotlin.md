@@ -114,6 +114,12 @@ Kotlin позволяет расширять класс путём добавл�
 # Collections
 [Kotlin Collections](https://kotlinlang.ru/docs/reference/collections.html)  
 
+**ArrayList**  
+
+**LinkedList**  
+
+**HashSet**  
+
 **Поиск по коллекции?**  
 ```kotlin 
 fun filterByQuery(query: String): List<String> {
