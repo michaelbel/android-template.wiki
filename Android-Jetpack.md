@@ -54,12 +54,15 @@
 # Glance
 [Glance](https://d.android.com/jetpack/androidx/releases/glance)  
 
-# Hilt
+# Hilt Dagger
 [Dagger GitHub](https://github.com/google/dagger)  
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
 [Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
-[Dagger Hilt Release Notes](https://github.com/google/dagger/releases)  
+[Dagger Hilt Release Notes](https://github.com/google/dagger/releases)
+
+**Плюсы Dagger**  
+Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает.
 
 # LiveData
 [LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
