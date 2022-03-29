@@ -27,6 +27,9 @@ JNA (Java Native Access) – сторонняя open-source библиотека
 # Gradle Plugin
 [Gradle Plugin Release Notes](https://d.android.com/studio/releases/gradle-plugin)
 
+**Инкрементальная сборка**  
+Это сборка, которая позволяет избежать выполнения задач по сборке модулей, которые не изменились с момента предыдущей сборки.
+
 # Configure build variants
 [Configure build variants](https://d.android.com/studio/build/build-variants)
 
