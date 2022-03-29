@@ -61,6 +61,12 @@
 [Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
 [Dagger Hilt Release Notes](https://github.com/google/dagger/releases)
 
+**@Provides**  
+Реализация передает зависимости методу в качестве параметров
+
+**@Singleton**  
+Идентифицирует тип, экземпляр которого инжектор создает только один раз. Дополнительное хранение параметра как кэш в компоненте и не более
+
 **Плюсы Dagger**  
 Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает.
 
