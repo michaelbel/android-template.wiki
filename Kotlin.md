@@ -221,7 +221,9 @@ https://kotlinlang.ru/docs/reference/keyword-reference.html
 
 # Modifiers
 
-**crossline**  
+**noinline**  
+
+**crossinline**  
 Запрещает нелокальные возвраты в лямбде, передаваемом встроенной функции
 
 **open**  
