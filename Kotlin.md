@@ -51,6 +51,9 @@ Primary constructor инициализируется в заголовке кл�
 **What is Varargs?**  
 We can pass n number of parameters to a vararg variable of the defined data type or even of a generic type.
 
+**init**  
+Это обычная inline-функция, которая обрабатывается до вызова конструктора класса
+
 # Annotations
 
 **@JvmStatic**  
@@ -165,6 +168,10 @@ equals() сравнивает два объекта на равенство
 hashCode() возвращает хеш-код объекта  
 toString() возвращает строковое представление объекта  
 copy() копирует данные объекта в другой объект
+
+В методы класса попадают переменные, переданные в конструктор. На вопрос почему так — Андрей Бреслав ответил, что брать еще и поля не переданные в конструкторе сложно и запарно.
+
+От data класса нельзя наследовать потому, что при наследовании нагенеренный код не был бы корректным.
 
 # Lambdas
 [Kotlin Lambdas](https://kotlinlang.ru/docs/reference/lambdas.html)
