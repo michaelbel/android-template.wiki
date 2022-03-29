@@ -78,13 +78,13 @@ Detekt легко настраивается в соответствии с тр
 **`./gradlew spotlessApply`**  
 Запускает автоформатирование кода.
 
-# Terminal
-**Java Version**  
-javac -version
-
 # Gradle
-**`./gradlew signinReport`**  
-Получить SHA-1.
+
+**Java version**  
+`java -version`
+
+**Получить SHA-1**  
+`./gradlew signinReport`
 
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
 Отключить offline mode и выполнить команду rebuild
