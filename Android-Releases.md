@@ -1,7 +1,7 @@
 [Non-backward compatibility Android APIs list](https://d.android.com/about/versions)  
 [SDK Platform release notes](https://d.android.com/studio/releases/platforms)
 
-### [Android 13 (API Level 33)](https://d.android.com/about/versions/13/features)
+### [Android 13 Tiramisu (API Level 33)](https://d.android.com/about/versions/13/features)
 * [Themed app icons](https://developer.android.com/about/versions/13/features#themed-app-icons)
 * [Quick Settings placement API](https://developer.android.com/about/versions/13/features#quick-settings)
 * [Better support for multilingual users](https://developer.android.com/about/versions/13/features#language-support)
