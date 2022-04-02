@@ -1,6 +1,22 @@
 [Non-backward compatibility Android APIs list](https://d.android.com/about/versions)  
 [SDK Platform release notes](https://d.android.com/studio/releases/platforms)
 
+### [Android 13 (API Level 33)](https://d.android.com/about/versions/13/features)
+* [Themed app icons](https://developer.android.com/about/versions/13/features#themed-app-icons)
+* [Quick Settings placement API](https://developer.android.com/about/versions/13/features#quick-settings)
+* [Better support for multilingual users](https://developer.android.com/about/versions/13/features#language-support)
+* [Faster hyphenation](https://developer.android.com/about/versions/13/features#faster-hyphenation)
+* [Color vector fonts](https://developer.android.com/about/versions/13/features#color-vector-fonts)
+* [Photo picker](https://developer.android.com/about/versions/13/features#photo-picker)
+* [New runtime permission for nearby Wi-Fi devices](https://developer.android.com/about/versions/13/features#nearby-wifi-devices-permission)
+* [Developer downgradable permissions](https://developer.android.com/about/versions/13/features#developer-downgradable-permissions)
+* [Programmable shaders](https://developer.android.com/about/versions/13/features#shaders)
+
+### [Android 12L (API Level 32)](https://d.android.com/about/versions/12/12L/summary)
+* [An OS optimized for large screens](https://d.android.com/about/versions/12/12L/summary#system-ui)
+* [Powerful and intuitive multitasking](https://d.android.com/about/versions/12/12L/summary#multitasking)
+* [Improved compatibility experience](https://d.android.com/about/versions/12/12L/summary#compatibility)
+
 ### [Android 12 S (API Level 31)](https://d.android.com/about/versions/12/features)
 * [Widgets improvements](https://d.android.com/about/versions/12/features/widgets)
 * [Audio-coupled haptic effect](https://d.android.com/about/versions/12/features#haptics)
