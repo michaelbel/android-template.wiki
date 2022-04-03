@@ -3,7 +3,8 @@
 [AndroidX Release Notes](https://d.android.com/jetpack/androidx/versions/all-channel)  
 [Open Source Insights](https://deps.dev)  
 [Google Developer Library](https://devlibrary.withgoogle.com)  
-[Everything you need to build on Android](https://d.android.com/studio/features)
+[Everything you need to build on Android](https://d.android.com/studio/features)  
+[Google's Maven Repository](https://maven.google.com)
 
 # Roadmap
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
