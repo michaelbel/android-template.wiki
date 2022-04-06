@@ -24,10 +24,22 @@ Doze и App Standby введены в Android 6.0 (API level 23). Это фун�
 [App Manifest Overview](https://d.android.com/guide/topics/manifest/manifest-intro)  
 
 **Android Manifest**  
-Важный факл в корне проекта, который описывает информацию о приложении для инструментов сборки, операционной системы и Google Play.
+Важный файл в корне проекта, который описывает информацию о приложении для инструментов сборки, операционной системы и Google Play.
 
 **Может ли AndroidManifest содержать несколько main activity?**  
 Под main activity понимается активити, у которой intent-filter содержит ACTION_MAIN и CATEGORY_LAUNCHER. В AndroidManifest можно добавить несколько main activity. Для каждой активити появится иконка в меню приложений. По-умолчанию будет использоваться иконка и имя приложения, заданные в атрибутах icon и label элемента application в манифесте. Эти атрибуты можно переопределить в элементе activity. Этот механизм может быть полезен для библиотек, которые используются в debug/testing билдах. Так библиотека leakcanary добавляет иконку для запуска своей активити из меню приложений.
+
+**Manifest Variables**  
+```xml
+<meta-data
+    android:name="apiKey"
+    android:value="${apiKey}"/>
+```
+```kotlin
+defaultConfig {
+    manifestPlaceholders += mapOf("apiKey" to "key")
+}
+```
 
 # App Links
 [Handling Android App Links](https://d.android.com/training/app-links)
