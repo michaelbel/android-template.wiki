@@ -1,0 +1,1 @@
+[Android Architecture](https://github.com/michaelbel/android-app-template/wiki/Android-Architecture) • [Android Jetpack](https://github.com/michaelbel/android-app-template/wiki/Android-Jetpack)
