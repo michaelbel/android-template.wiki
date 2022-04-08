@@ -205,6 +205,138 @@ withContext is nothing but another way of writing the async where one does not h
 
 **Dispatcher.IO**
 
+Flow
+
+**Какие бывают типы функций над потоками?**  
+В зависимости от того, возвращают они конкретное значение или обработанный поток эти функции делятся на два вида: терминальные функции и промежуточные функции
+
+**Терминальные функции потоков?**  
+Терминальные функции потоков (Terminal operators) представляют suspend-функции, которые позволяют непосредственно получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold
+
+**Промежуточные функции потоков?**  
+Промежуточные функции (Intermediate operator) принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
+
+**flowOf**  
+Cоздает поток из набора переданных в функцию значений
+```kotlin
+val numberFlow: Flow<Int> = flowOf(1, 2, 3, 5, 8)
+numberFlow.collect { number -> println(number) }
+```
+
+**asFlow**  
+Стандартные коллекции и последовательности в Kotlin имеют метод расширения asFlow(), который позволяет преобразовать коллекцию или последовательность в поток
+```kotlin
+val numberFlow: Flow<Int> = (1..5).asFlow()
+numberFlow.collect { number -> println(number) }
+ 
+val nameFlow = listOf("Tom", "Sam", "Bob").asFlow()
+nameFlow.collect({ name -> println(name) })
+```
+
+**collect**  
+Получает из потока переданные значения
+
+**toList**  
+Преобразует поток значений в коллекцию List
+
+**toSet**  
+Преобразует поток значений в коллекцию Set
+
+**first**  
+Получает первый объект из потока
+
+**firstOrNull**  
+Получает первый объект из потока или null
+
+**last**  
+Получает последний объект из потока
+
+**lastOrNull**  
+Получает последний объект из потока или null
+
+**single**  
+Ожидает получение одного объекта из потока
+
+**singleOrNull**  
+Ожидает получение одного объекта из потока или null
+
+**count**  
+Получает количество элементов в потоке
+
+**reduce**  
+Получает результат определенной операции над элементами потока. Сводит все значения потока к одному значению. Первый параметр при первом запуске представляет первый объект потока, а при последующих запусках - результат функции над предыдущими объектами. А второй параметр функции - следующий объект
+```kotlin
+val numbersFlow: Flow<Int> = listOf(1, 2, 3).asFlow()
+numbersFlow
+    .reduce { accumulator, value -> accumulator + value } // 6
+
+val namesFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+namesFlow
+    .reduce { accumulator, value -> "$accumulator $value" } // Tom Bob Kate Sam Alice
+```
+
+**fold**  
+Получает результат определенной операции над элементами потока, в отличие от функции reduce() принимает начальное значение. Сводит все элементы потока в один.
+```kotlin
+val namesFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+namesFlow
+    .fold("Names:") { accumulator, value -> "$accumulator $value" } // Names: Tom Bob Kate Sam Alice
+```
+
+**combine**  
+Объединяет два потока в один, после применения к их элементам функции преобразования
+
+**drop**  
+Исключает из начала потока определенное количество значений и возвращает полученный поток
+
+**filter**  
+Фильтрует поток, оставляя те элементы, которые соответствуют условию
+
+**filterNot**  
+Фильтрует поток, оставляя те элементы, которые не соответствуют условию
+
+**filterNotNull**  
+Фильтрует поток, удаляя все элементы, которые равны null
+
+**map**  
+Применяет к элементам потока фукцию преобразования
+
+**onEach**  
+Применяет к элементам потока определенную функцию перед тем, как они будут переданы в возвращаемый поток
+
+**take**  
+Выбирает из потока определенное количество элементов
+
+**transform**  
+Применяет к элементам потока функцию преобразования
+
+**zip**  
+Позволяет объединить 2 потока данных. Оператор zip принимает два параметра. Первый параметр - поток данных, с которым надо выполнить объединение. Второй параметр - собственно функция объединения. Она принимает соответствующие элементы обоих потоков в качестве параметров и возвращает результат их объединения
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val namesFlow: Flow<String> = listOf("Tom", "Bob", "Sam").asFlow()
+val agesFlow: Flow<Int> = listOf(37, 41, 25).asFlow()
+namesFlow
+    .zip(agesFlow) { name, age -> Person(name, age) }
+    .collect { person -> println("Name: ${person.name}, Age: ${person.age}") }
+```
+
+
+**debounce**  
+**sample**  
+**flatmapMerge**  
+**flatmapConcat**  
+**buffer**  
+
+StateFlow
+
+SharedFlow
+
+MutableStateFlow
+
+MutableSharedFlow
+
 # Scope functions
 [Kotlin Scope Functions](https://kotlinlang.ru/docs/reference/scope-functions.html)  
 
