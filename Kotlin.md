@@ -229,18 +229,22 @@ numberFlow.collect { number -> println(number) }
 val numberFlow: Flow<Int> = (1..5).asFlow()
 numberFlow.collect { number -> println(number) }
  
-val nameFlow = listOf("Tom", "Sam", "Bob").asFlow()
+val nameFlow: Flow<String> = listOf("Tom", "Sam", "Bob").asFlow()
 nameFlow.collect({ name -> println(name) })
 ```
 
 **collect**  
 Получает из потока переданные значения
 
+**collectLatest**  
+
 **toList**  
 Преобразует поток значений в коллекцию List
 
 **toSet**  
 Преобразует поток значений в коллекцию Set
+
+**toCollection**  
 
 **first**  
 Получает первый объект из потока
@@ -314,6 +318,8 @@ nameFlow.fold("Names:") { accumulator, value -> "$accumulator $value" } // Names
 **combine**  
 Объединяет два потока в один, после применения к их элементам функции преобразования
 
+**combineTransform**  
+
 **drop**  
 Удаляет из потока определенное количество элементов. В качестве параметра принимает количество элементов с начала потока, которые надо убрать
 ```kotlin
@@ -323,14 +329,32 @@ nameFlow
     .collect { name -> println(name) } // Sam, Alice
 ```
 
+**dropWhile**  
+
 **filter**  
-Фильтрует поток, оставляя те элементы, которые соответствуют условию
+Выполняет фильтрацию объектов в потоке
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val peopleFlow: Flow<Person> = listOf(
+    Person("Tom", 37),
+    Person("Bill", 5),
+    Person("Sam", 14),
+    Person("Bob", 21),
+).asFlow()
+ 
+peopleFlow
+    .filter { person -> person.age > 17 }
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") }
+```
 
 **filterNot**  
 Фильтрует поток, оставляя те элементы, которые не соответствуют условию
 
 **filterNotNull**  
 Фильтрует поток, удаляя все элементы, которые равны null
+
+**filterIsInstance**  
 
 **map**  
 Преобразует данные потока. В качестве параметра он принимает функцию преобразования. Функция преобразования принимает в качестве единственного параметра объект из потока и возвращает преобразованные данные
@@ -356,6 +380,8 @@ peopleFlow
     .collect { user -> println("name: ${user.name}, adult: ${user.isAdult}") }
 ```
 
+**mapNotNull**  
+
 **onEach**  
 Применяет к элементам потока определенную функцию перед тем, как они будут переданы в возвращаемый поток
 
@@ -367,6 +393,28 @@ nameFlow
     .take(3)
     .collect { user -> println(user) } // Tom, Bob, Kate
 ```
+
+**takeIf**  
+
+**takeWhile**  
+Выбирает из потока элементы, пока будет истино некоторое условие
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val peopleFlow: Flow<Person> = listOf(
+    Person("Tom", 37),
+    Person("Alice", 32),
+    Person("Bill", 5),
+    Person("Sam", 14),
+    Person("Bob", 25),
+).asFlow()
+ 
+peopleFlow
+    .takeWhile { person -> person.age > 17 }
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Alice
+```
+
+**takeUnless**  
 
 **transform**  
 Выполняем преобразование объектов в потоке. В отличие от map позволяет использовать функцию emit(), чтобы передавать в поток произвольные объекты
@@ -397,6 +445,10 @@ numberFlow
     .collect { number -> println(number) } // 2, 4, 3, 9, 4, 16
 ```
 
+**transformLatest**  
+
+**transformWhile**  
+
 **zip**  
 Позволяет объединить 2 потока данных. Оператор zip принимает два параметра. Первый параметр - поток данных, с которым надо выполнить объединение. Второй параметр - собственно функция объединения. Она принимает соответствующие элементы обоих потоков в качестве параметров и возвращает результат их объединения
 ```kotlin
@@ -411,8 +463,9 @@ nameFlow
 
 **debounce**  
 **sample**  
-**flatmapMerge**  
-**flatmapConcat**  
+**flatMapMerge**  
+**flatMapConcat**  
+**flatMapLatest**  
 **buffer**  
 
 StateFlow
