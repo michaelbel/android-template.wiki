@@ -244,42 +244,83 @@ nameFlow.collect({ name -> println(name) })
 
 **first**  
 Получает первый объект из потока
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
+    .first() // Tom
+nameFlow
+    .first { name -> name.length > 3 } // Kate
+```
 
 **firstOrNull**  
-Получает первый объект из потока или null
+Получает первый объект из потока или null, если список пустой или условию не соответствует ни один из элементов потока
+```kotlin
+val nameFlow: Flow<String> = listOf<String>().asFlow()
+nameFlow
+    .firstOrNull()
+nameFlow
+    .firstOrNull { name -> name.length > 3 }
+```
 
 **last**  
 Получает последний объект из потока
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
+    .last() // Alice
+```
 
 **lastOrNull**  
 Получает последний объект из потока или null
+```kotlin
+val nameFlow: Flow<String> = listOf<String>().asFlow()
+nameFlow
+    .lastOrNull()
+```
 
 **single**  
-Ожидает получение одного объекта из потока
+Возвращает единственный элемент потока, если поток содержит только один элемент. Если поток не содержит элементов генерируется исключение NoSuchElementException, а если в потоке больше одного элемента - исключение IllegalStateException
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom").asFlow()
+userFlow
+    .single() // Tom
+```
 
 **singleOrNull**  
-Ожидает получение одного объекта из потока или null
+Ожидает получение одного объекта из потока или null, если поток пуст или если в потоке больше одного элемента
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob").asFlow()
+userFlow
+    .singleOrNull()
+```
 
 **count**  
-Получает количество элементов в потоке
+Получить количество элементов в потоке
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
+    .count() // 5
+nameFlow
+    .count { name -> name.length > 3 } // 2
+```
 
 **reduce**  
 Получает результат определенной операции над элементами потока. Сводит все значения потока к одному значению. Первый параметр при первом запуске представляет первый объект потока, а при последующих запусках - результат функции над предыдущими объектами. А второй параметр функции - следующий объект
 ```kotlin
-val numbersFlow: Flow<Int> = listOf(1, 2, 3).asFlow()
-numbersFlow
+val numberFlow: Flow<Int> = listOf(1, 2, 3).asFlow()
+numberFlow
     .reduce { accumulator, value -> accumulator + value } // 6
 
-val namesFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
-namesFlow
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
     .reduce { accumulator, value -> "$accumulator $value" } // Tom Bob Kate Sam Alice
 ```
 
 **fold**  
 Получает результат определенной операции над элементами потока, в отличие от функции reduce() принимает начальное значение. Сводит все элементы потока в один.
 ```kotlin
-val namesFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
-namesFlow
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
     .fold("Names:") { accumulator, value -> "$accumulator $value" } // Names: Tom Bob Kate Sam Alice
 ```
 
@@ -287,7 +328,13 @@ namesFlow
 Объединяет два потока в один, после применения к их элементам функции преобразования
 
 **drop**  
-Исключает из начала потока определенное количество значений и возвращает полученный поток
+Удаляет из потока определенное количество элементов. В качестве параметра принимает количество элементов с начала потока, которые надо убрать
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
+    .drop(3)
+    .collect { name -> println(name) } // Sam, Alice
+```
 
 **filter**  
 Фильтрует поток, оставляя те элементы, которые соответствуют условию
@@ -305,7 +352,13 @@ namesFlow
 Применяет к элементам потока определенную функцию перед тем, как они будут переданы в возвращаемый поток
 
 **take**  
-Выбирает из потока определенное количество элементов
+Ограничивает количество элементов в потоке. В качестве параметра принимает количество элементов с начала потока, которые надо оставить
+```kotlin
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
+nameFlow
+    .take(3)
+    .collect { user -> println(user) } // Tom, Bob, Kate
+```
 
 **transform**  
 Применяет к элементам потока функцию преобразования
@@ -315,10 +368,10 @@ namesFlow
 ```kotlin
 data class Person(val name: String, val age: Int)
 
-val namesFlow: Flow<String> = listOf("Tom", "Bob", "Sam").asFlow()
-val agesFlow: Flow<Int> = listOf(37, 41, 25).asFlow()
-namesFlow
-    .zip(agesFlow) { name, age -> Person(name, age) }
+val nameFlow: Flow<String> = listOf("Tom", "Bob", "Sam").asFlow()
+val ageFlow: Flow<Int> = listOf(37, 41, 25).asFlow()
+nameFlow
+    .zip(ageFlow) { name, age -> Person(name, age) }
     .collect { person -> println("Name: ${person.name}, Age: ${person.age}") }
 ```
 
