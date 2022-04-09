@@ -31,23 +31,23 @@
 Cоздает поток из набора переданных в функцию значений
 ```kotlin
 val numberFlow: Flow<Int> = flowOf(1, 2, 3, 5, 8)
-numberFlow.collect { number -> println(number) }
 ```
 
 **asFlow**  
 Стандартные коллекции и последовательности в Kotlin имеют метод расширения asFlow(), который позволяет преобразовать коллекцию или последовательность в поток
 ```kotlin
 val numberFlow: Flow<Int> = (1..5).asFlow()
-numberFlow.collect { number -> println(number) }
- 
 val nameFlow: Flow<String> = listOf("Tom", "Sam", "Bob").asFlow()
-nameFlow.collect({ name -> println(name) })
 ```
 
 **collect**  
 Получает из потока переданные значения
+```kotlin
+```
 
 **collectLatest**  
+```kotlin
+```
 
 **toList**  
 Преобразует поток значений в коллекцию List
@@ -102,7 +102,7 @@ nameFlow.last() // Alice
 Получает последний объект из потока или null
 ```kotlin
 val nameFlow: Flow<String> = listOf<String>().asFlow()
-nameFlow.lastOrNull()
+nameFlow.lastOrNull() // null
 ```
 
 **single**  
@@ -116,7 +116,7 @@ nameFlow.single() // Tom
 Ожидает получение одного объекта из потока или null, если поток пуст или если в потоке больше одного элемента
 ```kotlin
 val nameFlow: Flow<String> = listOf("Tom", "Bob").asFlow()
-nameFlow.singleOrNull()
+nameFlow.singleOrNull() // null
 ```
 
 **count**  
@@ -157,16 +157,12 @@ nameFlow.fold("Names:") { accumulator, value -> "$accumulator $value" } // Names
 Удаляет из потока определенное количество элементов. В качестве параметра принимает количество элементов с начала потока, которые надо убрать
 ```kotlin
 val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
-nameFlow
-    .drop(3)
-    .collect { name -> println(name) } // Sam, Alice
+nameFlow.drop(3) // Sam, Alice
 ```
 
 **dropWhile**  
 Удаляет из потока элементы, пока они не начнут соответствовать некоторому условию
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Alice", 32),
@@ -175,16 +171,12 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Bob", 25)
 ).asFlow()
  
-peopleFlow
-    .dropWhile { person -> person.age > 17 }
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Bill, Sam, Bob
+peopleFlow.dropWhile { person -> person.age > 17 } // Bill, Sam, Bob
 ```
 
 **filter**  
 Фильтрует объекты в потоке
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Bill", 5),
@@ -192,16 +184,12 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Bob", 21)
 ).asFlow()
  
-peopleFlow
-    .filter { person -> person.age > 17 }
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Bob
+peopleFlow.filter { person -> person.age > 17 } // Tom, Bob
 ```
 
 **filterNot**  
 Фильтрует поток, оставляя те элементы, которые не соответствуют условию
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Bill", 5),
@@ -209,16 +197,12 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Bob", 21)
 ).asFlow()
  
-peopleFlow
-    .filterNot { person -> person.age > 17 }
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Bill, Sam
+peopleFlow.filterNot { person -> person.age > 17 } // Bill, Sam
 ```
 
 **filterNotNull**  
 Фильтрует поток, удаляя все элементы, которые равны null
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person?> = listOf(
     Person("Tom", 37),
     null
@@ -226,9 +210,7 @@ val peopleFlow: Flow<Person?> = listOf(
     null
 ).asFlow()
  
-peopleFlow
-    .filterNotNull()
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Sam
+peopleFlow.filterNotNull() // Tom, Sam
 ```
 
 **filterIsInstance**  
@@ -240,16 +222,12 @@ val anyFlow: Flow<Any> = listOf(
     2
 ).asFlow()
 
-anyFlow
-    .filterIsInstance<Int>()
-    .collect { any -> printLn(any) } // 1, 2
+anyFlow.filterIsInstance<Int>() // 1, 2
 ```
 
 **map**  
 Преобразует данные потока. В качестве параметра он принимает функцию преобразования. Функция преобразования принимает в качестве единственного параметра объект из потока и возвращает преобразованные данные
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Sam", 41),
@@ -257,39 +235,37 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Bill", 5)
 ).asFlow()
 
-peopleFlow
-    .map{ person -> person.name }
-    .collect { personName -> println(personName) }
+peopleFlow.map { person -> person.name } // Tom, Sam, Bob, Bill
 
 peopleFlow
     .map { person -> object {
         val name: String = person.name
         val isAdult: Boolean = person.age > 17
     } }
-    .collect { user -> println("name: ${user.name}, adult: ${user.isAdult}") }
 ```
 
 **mapNotNull**  
 
 **onEach**  
 Применяет к элементам потока определенную функцию перед тем, как они будут переданы в возвращаемый поток
+```kotlin
+onEach { delay(1000) }
+```
 
 **take**  
 Ограничивает количество элементов в потоке. В качестве параметра принимает количество элементов с начала потока, которые надо оставить
 ```kotlin
 val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow()
-nameFlow
-    .take(3)
-    .collect { user -> println(user) } // Tom, Bob, Kate
+nameFlow.take(3) // Tom, Bob, Kate
 ```
 
 **takeIf**  
+```kotlin
+```
 
 **takeWhile**  
 Выбирает из потока элементы, пока будет истино некоторое условие
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Alice", 32),
@@ -298,18 +274,16 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Bob", 25)
 ).asFlow()
  
-peopleFlow
-    .takeWhile { person -> person.age > 17 }
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Alice
+peopleFlow.takeWhile { person -> person.age > 17 } // Tom, Alice
 ```
 
 **takeUnless**  
+```kotlin
+```
 
 **transform**  
 Выполняем преобразование объектов в потоке. В отличие от map позволяет использовать функцию emit(), чтобы передавать в поток произвольные объекты
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Bill", 5),
@@ -322,27 +296,27 @@ peopleFlow
         if (person.age > 17) {
             emit(person.name)
         }
-    }
-    .collect { personName -> println(personName) } // Tom, Bob
+    } // Tom, Bob
 
 val numberFlow: Flow<Int> = listOf(2, 3, 4).asFlow()
 numberFlow
     .transform { number ->
         emit(number)
         emit(number * number)
-    }
-    .collect { number -> println(number) } // 2, 4, 3, 9, 4, 16
+    } // 2, 4, 3, 9, 4, 16
 ```
 
 **transformLatest**  
+```kotlin
+```
 
 **transformWhile**  
+```kotlin
+```
 
 **zip**  
 Позволяет объединить 2 потока данных. Оператор zip принимает два параметра. Первый параметр - поток данных, с которым надо выполнить объединение. Второй параметр - собственно функция объединения. Она принимает соответствующие элементы обоих потоков в качестве параметров и возвращает результат их объединения
 ```kotlin
-data class Person(val name: String, val age: Int)
-
 val nameFlow: Flow<String> = listOf("Tom", "Bob", "Sam").asFlow()
 val ageFlow: Flow<Int> = listOf(37, 41, 25).asFlow()
 nameFlow
@@ -355,6 +329,7 @@ nameFlow
 **flatMapMerge**  
 **flatMapConcat**  
 **flatMapLatest**  
+**flattenMerge?**  
 **buffer**  
 
 StateFlow
