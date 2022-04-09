@@ -245,11 +245,26 @@ peopleFlow
 ```
 
 **mapNotNull**  
+Возвращает поток, содержащий только ненулевые результаты применения заданной функции преобразования к каждому значению исходного потока
+```kotlin
+val peopleFlow: Flow<Person?> = listOf(
+    Person("Tom", 37),
+    null,
+    Person("Sam", 41),
+    null,
+    Person("Bob", 21),
+    null,
+    Person("Bill", 5)
+).asFlow()
+
+peopleFlow.mapNotNull { person -> person?.name } // Tom, Sam, Bob, Bill
+```
 
 **onEach**  
 Применяет к элементам потока определенную функцию перед тем, как они будут переданы в возвращаемый поток
 ```kotlin
-onEach { delay(1000) }
+val numberFlow: Flow<Int> = flowOf(1, 2, 3)
+numberFlow.onEach { delay(1000L) }
 ```
 
 **take**  
@@ -260,6 +275,10 @@ nameFlow.take(3) // Tom, Bob, Kate
 ```
 
 **takeIf**  
+```kotlin
+```
+
+**takeUnless**  
 ```kotlin
 ```
 
@@ -275,10 +294,6 @@ val peopleFlow: Flow<Person> = listOf(
 ).asFlow()
  
 peopleFlow.takeWhile { person -> person.age > 17 } // Tom, Alice
-```
-
-**takeUnless**  
-```kotlin
 ```
 
 **transform**  
@@ -325,12 +340,38 @@ nameFlow
 ```
 
 **debounce**  
+```kotlin
+```
+
 **sample**  
+```kotlin
+```
+
 **flatMapMerge**  
+```kotlin
+```
+
 **flatMapConcat**  
+```kotlin
+```
+
 **flatMapLatest**  
-**flattenMerge?**  
+```kotlin
+```
+
 **buffer**  
+```kotlin
+```
+
+**onEmpty**  
+Вызывает действие, если поток завершается без испускания элементов
+```kotlin
+val nameFlow: Flow<String> = flowOf()
+nameFlow.onEmpty {
+    emit("Bob")
+    emit("Alice")
+} // Bob, Alice
+```
 
 StateFlow
 
