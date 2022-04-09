@@ -4,9 +4,11 @@
 [Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)  
 [Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
 
-# Dispatchers
+# Context & Dispatchers
+[Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
 **Dispatcher.Default**  
+Диспетчер по умолчанию используется, когда в области действия явно не указан другой диспетчер. Он представлен использует общий фоновый пул потоков. Подходящий выбор для ресурсоемких задач, потребляющих ресурсы центральной памяти
 
 **Dispatcher.IO**  
 
@@ -15,6 +17,13 @@
 
 **Dispatcher.Main.immediate**  
 Выполнит suspend функции и обычные функции на main потоке по порядку
+
+Job
+runCatching
+runBlocking
+withContext
+launch
+async
 
 # Flow
 
