@@ -307,6 +307,9 @@ copy() копирует данные объекта в другой объект
 # Lambdas
 [Kotlin Lambdas](https://kotlinlang.ru/docs/reference/lambdas.html)
 
+```kotlin
+```
+
 # Scope functions
 [Kotlin Scope Functions](https://kotlinlang.ru/docs/reference/scope-functions.html)  
 
