@@ -155,6 +155,20 @@ val range: IntProgression = 1 until 9 step 2 // 1 3 5 7
 
 val isInRange: Boolean = 5 in 1..5
 val isNotInRange: Boolean = 5 !in 1..5
+
+val numbers: Array<Int> = arrayOf(1, 2, 3, 4, 5)
+val numbers = Array(3) { 5 } // [5, 5, 5]
+
+var i = 1;
+val numbers = Array(3) { i++ * 2 } // [2, 4, 6]
+
+val numbers: IntArray = intArrayOf(1, 2, 3, 4, 5)
+val doubles: DoubleArray = doubleArrayOf(2.4, 4.5, 1.2)
+
+val numbers: IntArray = IntArray(3) { 5 }
+val doubles: DoubleArray = DoubleArray(3) { 1.5 }
+
+val table: Array<Array<Int>> = Array(3) { Array(5) { 0 } } // двумерный массив
 ```
 
 ```kotlin
