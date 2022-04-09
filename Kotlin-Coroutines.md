@@ -51,11 +51,27 @@ nameFlow.collect({ name -> println(name) })
 
 **toList**  
 Преобразует поток значений в коллекцию List
+```kotlin
+val numberFlow: Flow<Int> = flowOf(1, 2, 3)
+val list: MutableList<Int> = mutableListOf()
+numberFlow.toList()
+numberFlow.toList(list)
+```
 
 **toSet**  
 Преобразует поток значений в коллекцию Set
+```kotlin
+val numberFlow: Flow<Int> = flowOf(1, 2, 3)
+val set: LinkedHashSet<Int> = linkedSetOf()
+numberFlow.toSet()
+numberFlow.toSet(set)
+```
 
 **toCollection**  
+Collects given flow into a collection
+val numberFlow: Flow<Int> = flowOf(1, 2, 3)
+val collection: MutableList<Int> = mutableListOf()
+numberFlow.toCollection(collection)
 
 **first**  
 Получает первый объект из потока
