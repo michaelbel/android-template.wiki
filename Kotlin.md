@@ -71,7 +71,7 @@ We can pass n number of parameters to a vararg variable of the defined data type
 **Int**  
 Хранит целое число от -2 147 483 648 (-231) до 2 147 483 647 (231 - 1) и занимает 4 байта
 
-**Long**
+**Long**  
 Хранит целое число от –9 223 372 036 854 775 808 (-263) до 9 223 372 036 854 775 807 (263-1) и занимает 8 байт
 
 **UByte**  
@@ -139,6 +139,7 @@ val c: Char = '\\' // обратный слеш
 
 val name: String = "Michael"
 val name: String = """Michael"""
+```
 
 **Any**  
 Аналог Object в Java, но с меньшим количеством методов: equals, hashCode, toString. Все классы в Kotlin являются наследниками Any.
