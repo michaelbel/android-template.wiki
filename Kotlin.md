@@ -172,6 +172,13 @@ val table: Array<Array<Int>> = Array(3) { Array(5) { 0 } } // двумерный
 ```
 
 ```kotlin
+fun changeNumbers(vararg values: Int, koef: Int) {}
+
+val numbers: IntArray = intArrayOf(1, 2, 3, 4)
+changeNumbers(*numbers, koef = 2)
+```
+
+```kotlin
 val a: Int = 65 % 10  // 5. Возвращает остаток от целочисленного деления двух чисел
 ```
 
