@@ -141,6 +141,22 @@ nameFlow
 ```
 
 **dropWhile**  
+Удаляет из потока элементы, пока они не начнут соответствовать некоторому условию
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val peopleFlow: Flow<Person> = listOf(
+    Person("Tom", 37),
+    Person("Alice", 32),
+    Person("Bill", 5),
+    Person("Sam", 14),
+    Person("Bob", 25),
+).asFlow()
+ 
+peopleFlow
+    .dropWhile { person -> person.age > 17 }
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Bill, Sam, Bob
+```
 
 **filter**  
 Выполняет фильтрацию объектов в потоке
