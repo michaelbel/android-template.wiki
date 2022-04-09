@@ -146,8 +146,12 @@ nameFlow.fold("Names:") { accumulator, value -> "$accumulator $value" } // Names
 
 **combine**  
 Объединяет два потока в один, после применения к их элементам функции преобразования
+```kotlin
+```
 
 **combineTransform**  
+```kotlin
+```
 
 **drop**  
 Удаляет из потока определенное количество элементов. В качестве параметра принимает количество элементов с начала потока, которые надо убрать
@@ -168,7 +172,7 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Alice", 32),
     Person("Bill", 5),
     Person("Sam", 14),
-    Person("Bob", 25),
+    Person("Bob", 25)
 ).asFlow()
  
 peopleFlow
@@ -177,7 +181,7 @@ peopleFlow
 ```
 
 **filter**  
-Выполняет фильтрацию объектов в потоке
+Фильтрует объекты в потоке
 ```kotlin
 data class Person(val name: String, val age: Int)
 
@@ -185,21 +189,61 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Bill", 5),
     Person("Sam", 14),
-    Person("Bob", 21),
+    Person("Bob", 21)
 ).asFlow()
  
 peopleFlow
     .filter { person -> person.age > 17 }
-    .collect { person -> println("name: ${person.name}, age: ${person.age}") }
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Bob
 ```
 
 **filterNot**  
 Фильтрует поток, оставляя те элементы, которые не соответствуют условию
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val peopleFlow: Flow<Person> = listOf(
+    Person("Tom", 37),
+    Person("Bill", 5),
+    Person("Sam", 14),
+    Person("Bob", 21)
+).asFlow()
+ 
+peopleFlow
+    .filterNot { person -> person.age > 17 }
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Bill, Sam
+```
 
 **filterNotNull**  
 Фильтрует поток, удаляя все элементы, которые равны null
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val peopleFlow: Flow<Person?> = listOf(
+    Person("Tom", 37),
+    null
+    Person("Sam", 14),
+    null
+).asFlow()
+ 
+peopleFlow
+    .filterNotNull()
+    .collect { person -> println("name: ${person.name}, age: ${person.age}") } // Tom, Sam
+```
 
 **filterIsInstance**  
+```kotlin
+val anyFlow: Flow<Any> = listOf(
+    "Alice",
+    1,
+    "Bob",
+    2
+).asFlow()
+
+anyFlow
+    .filterIsInstance<Int>()
+    .collect { any -> printLn(any) } // 1, 2
+```
 
 **map**  
 Преобразует данные потока. В качестве параметра он принимает функцию преобразования. Функция преобразования принимает в качестве единственного параметра объект из потока и возвращает преобразованные данные
@@ -251,7 +295,7 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Alice", 32),
     Person("Bill", 5),
     Person("Sam", 14),
-    Person("Bob", 25),
+    Person("Bob", 25)
 ).asFlow()
  
 peopleFlow
@@ -270,7 +314,7 @@ val peopleFlow: Flow<Person> = listOf(
     Person("Tom", 37),
     Person("Bill", 5),
     Person("Sam", 14),
-    Person("Bob", 21),
+    Person("Bob", 21)
 ).asFlow()
 
 peopleFlow
