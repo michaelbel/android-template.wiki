@@ -6,14 +6,14 @@
 
 # Dispatchers
 
-**Dispatcher.Default**
+**Dispatcher.Default**  
 
-**Dispatcher.IO**
+**Dispatcher.IO**  
 
-**Dispatcher.Main**
+**Dispatcher.Main**  
 Выполнит suspend функции и обычные функции на main потоке, отдавая предпочтение обычным функциям
 
-**Dispatcher.Main.immediate**
+**Dispatcher.Main.immediate**  
 Выполнит suspend функции и обычные функции на main потоке по порядку
 
 # Flow
