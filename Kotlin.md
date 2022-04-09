@@ -142,6 +142,22 @@ val name: String = """Michael"""
 ```
 
 ```kotlin
+val range: IntRange = 1..5 // [1, 2, 3, 4, 5]
+val range: CharRange = 'a'..'d'
+val range: LongRange = 0L..1L
+val range: ClosedRange<String> = "a".."d"
+
+val range: IntProgression = 5 downTo 1 // 5 4 3 2 1
+val range: IntProgression = 1..10 step 2 // 1 3 5 7 9
+val range: IntProgression = 10 downTo 1 step 3 // 10 7 4 1
+val range: IntProgression = 1 until 9 // 1 2 3 4 5 6 7 8
+val range: IntProgression = 1 until 9 step 2 // 1 3 5 7
+
+val isInRange: Boolean = 5 in 1..5
+val isNotInRange: Boolean = 5 !in 1..5
+```
+
+```kotlin
 val a: Int = 65 % 10  // 5. Возвращает остаток от целочисленного деления двух чисел
 ```
 
