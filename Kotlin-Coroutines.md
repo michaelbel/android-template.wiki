@@ -69,9 +69,11 @@ numberFlow.toSet(set)
 
 **toCollection**  
 Collects given flow into a collection
+```kotlin
 val numberFlow: Flow<Int> = flowOf(1, 2, 3)
 val collection: MutableList<Int> = mutableListOf()
 numberFlow.toCollection(collection)
+```
 
 **first**  
 Получает первый объект из потока
