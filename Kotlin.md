@@ -48,7 +48,7 @@ Primary constructor инициализируется в заголовке кл�
 **What are Higher Order Functions?**  
 Функция высшего порядка - это функция, которая принимает функции как параметры или возвращает функцию
 
-**What is Varargs?**  
+**varargs**  
 We can pass n number of parameters to a vararg variable of the defined data type or even of a generic type
 
 **init**  
