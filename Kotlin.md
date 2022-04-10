@@ -405,6 +405,25 @@ class MediaPlayer: Video(), AudioPlayable {
 }
 ```
 
+**inner**  
+Вложенный класс по умолчанию не имеет доступа к свойствам и функциям внешнего класса. Чтобы вложенный класс мог иметь доступ к свойствам и функциям внешнего класса, необходимо определить вложенный класс с ключевым словом inner
+```kotlin
+class A {
+    private val n: Int = 1
+        
+    inner class B {
+        private val n: Int = 1
+            
+        fun action() {
+            println(n)        // n из класса B
+            println(this.n)   // n из класса B
+            println(this@B.n) // n из класса B
+            println(this@A.n) // n из класса A
+        }
+    }
+}
+```
+
 **operator**  
 ```kotlin
 ```
