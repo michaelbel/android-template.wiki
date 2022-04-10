@@ -54,6 +54,8 @@ We can pass n number of parameters to a vararg variable of the defined data type
 **init**  
 Это обычная inline-функция, которая обрабатывается до вызова конструктора класса
 
+
+
 # Types
 
 **Целочисленные типы?**  
@@ -195,6 +197,8 @@ val a: Int = 65 % 10  // 5. Возвращает остаток от целоч�
 TODO("do this") // Пример функции Nothing
 ```
 
+
+
 # Lambdas
 [Kotlin Lambdas](https://kotlinlang.ru/docs/reference/lambdas.html)
 
@@ -204,6 +208,8 @@ val printer: (String) -> Unit = { message: String ->
 }
 printer("Hello")
 ```
+
+
 
 # Annotations
 
@@ -229,6 +235,8 @@ printer("Hello")
 * `LazyThreadSafetyMode.PUBLICATION` - Используется, когда синхронизация не требуется, тогда несколько потоков смогут исполнять вычисление одновременно.
 * `LazyThreadSafetyMode.NONE` - Используется, если инициализация всегда будет происходить в одном потоке исполнения. Не гарантирует никакой потокобезопасности и связанных с этим дополнительных затрат.
 
+
+
 # Extensions
 [Kotlin Extensions﻿](https://kotlinlang.ru/docs/reference/extensions.html)  
 
@@ -238,9 +246,13 @@ Kotlin позволяет расширять класс путём добавл�
 **Extensions under the hood?**  
 Как статические функции в Java
 
+
+
 # Null Safety
 [Kotlin Null-Safety](https://kotlinlang.ru/docs/reference/null-safety.html)  
 Система типов Kotlin различает ссылки на те, которые могут иметь значение null (nullable ссылки) и те, которые таковыми быть не могут (non-null ссылки). Безопасные вызовы ?. полезны в цепочках. Элвис-оператор ?: — если у нас есть nullable ссылка, мы можем либо провести проверку этой ссылки и использовать её, либо использовать non-null значение.
+
+
 
 # Inline Functions
 [Kotlin Inline Functions](https://kotlinlang.ru/docs/reference/inline-functions.html)  
@@ -260,6 +272,8 @@ Kotlin позволяет расширять класс путём добавл�
 **reified**  
 Может использоваться только в inline функциях. Обозначает, что параметр типа будет доступен во время компиляции
 
+
+
 # Infix Functions
 
 **What are infix functions?**  
@@ -272,6 +286,8 @@ val y: Int = 10 add 20
 
 **infix**  
 Позволяет вызывать функцию в инфиксной записи
+
+
 
 # Collections
 [Kotlin Collections](https://kotlinlang.ru/docs/reference/collections.html)  
@@ -289,9 +305,13 @@ fun filterByQuery(query: String): List<String> {
 }
 ```
 
+
+
 # Sequences
 [Kotlin Sequences](https://kotlinlang.org/docs/sequences.html)  
 Стандартная библиотека Kotlin, помимо коллекций, содержит еще один тип контейнера - последовательности `Sequence<T>`. Последовательности предлагают те же функции, что и `Iterable`, но реализуют другой подход к многоэтапной обработке коллекции. Когда обработка `Iterable` включает в себя несколько шагов, они выполняются с нетерпением: каждый шаг обработки завершается и возвращает свой результат - промежуточную коллекцию. Следующий шаг выполняется для этой коллекции. В свою очередь, многоступенчатая обработка последовательностей по возможности выполняется лениво: фактические вычисления происходят только тогда, когда запрашивается результат всей цепочки обработки. Также различается порядок выполнения операций: `Sequence` выполняет все этапы обработки один за другим для каждого отдельного элемента. В свою очередь, `Iterable` завершает каждый шаг для всей коллекции, а затем переходит к следующему шагу. Таким образом, последовательности позволяют избежать построения результатов промежуточных шагов, тем самым улучшая производительность всей цепочки обработки коллекции. Однако ленивый характер последовательностей добавляет некоторые накладные расходы, которые могут быть значительными при обработке небольших коллекций или выполнении более простых вычислений. Следовательно, вы должны рассмотреть как `Sequence`, так и `Iterable`, и решить, какой из них лучше для вашего случая.
+
+
 
 # Sealed Classes
 [Kotlin Sealed Classes](https://kotlinlang.ru/docs/reference/sealed-classes.html)  
@@ -299,6 +319,8 @@ fun filterByQuery(query: String): List<String> {
 
 **What are sealed classes in kotlin?**  
 Запечатанные классы аналогичны Enum-классам: набор значений для Enum также ограничен, но каждая константа Enum существует только как единственный экземпляр, тогда как подкласс запечатанного класса может иметь несколько экземпляров, каждый со своим собственным состоянием. Sealed класс является абстрактным по умолчанию.
+
+
 
 # Data Classes
 [Kotlin Data Classes](https://kotlinlang.ru/docs/reference/data-classes.html)
@@ -316,6 +338,30 @@ data class Person(val name: String, val age: Int)
 val alice: Person = Person("Alice", 24)
 val (name, age) = alice // Декомпозиция на переменные
 ```
+
+
+
+# Enums
+Перечисления представляют тип данных, который позволяет определить набор логически связанных констант
+```kotlin
+enum class Day {
+    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+}
+
+enum class Day(val value: Int) {
+    MONDAY(1), TUESDAY(2), WEDNESDAY(3), THURSDAY(4), FRIDAY(5), SATURDAY(6), SUNDAY(7)
+
+    fun getDuration(day: Day): Int {
+        return value - day.value;
+    }
+}
+
+val day: Day = Day.FRIDAY
+println(day.name)    // FRIDAY. Возвращает название константы в виде строки
+println(day.ordinal) // 4. Возвращает порядковый номер константы
+```
+
+
 
 # Scope functions
 [Kotlin Scope Functions](https://kotlinlang.ru/docs/reference/scope-functions.html)  
@@ -336,6 +382,8 @@ Scoped functions are functions that execute a block of code within the context o
 **also**  
 Метод для обмена значениями между двумя переменными без участия третьей переменной.
 
+
+
 # Special Identifiers
 **it**  
 Используется внутри лямбды, чтобы косвенно ссылаться на ее параметр.
@@ -351,8 +399,12 @@ var age: Int = 18
     }
 ```
 
+
+
 # Parcelable
 [Parcelable implementation generator](https://d.android.com/kotlin/parcelize)
+
+
 
 # Keywords and operators
 https://kotlinlang.ru/docs/reference/keyword-reference.html
@@ -380,6 +432,8 @@ for (n in 1..8) {
 
 **typealias**  
 Объявляет псевдоним типа
+
+
 
 # Modifiers
 
@@ -442,6 +496,8 @@ class A {
 
 **public**  
 Видны везде. Общедоступный модификатор по умолчанию
+
+
 
 # Context Receivers
 
