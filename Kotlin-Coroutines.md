@@ -4,6 +4,10 @@
 [Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)  
 [Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
 
+**suspend**  
+Обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма).  
+A suspending function is simply a function that can be paused and resumed at a later time. They can execute a long running operation and wait for it to complete without blocking
+
 # Context & Dispatchers
 [Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
