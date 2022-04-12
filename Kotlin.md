@@ -206,7 +206,13 @@ TODO("do this") // Пример функции Nothing
 val printer: (String) -> Unit = { message: String -> 
     println(message) 
 }
+
 printer("Hello")
+
+val empty: (value: String) -> Boolean
+    get() = { it.isEmpty() }
+
+empty("World)
 ```
 
 
