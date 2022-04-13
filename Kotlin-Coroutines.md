@@ -158,8 +158,12 @@ nameFlow.fold("Names:") { accumulator, value -> "$accumulator $value" } // Names
 ```
 
 **combine**  
-Объединяет два потока в один, после применения к их элементам функции преобразования
+Объединяет два потока в один, после применения к их элементам функции преобразования. Последние элементы потоков всегда объединяются. 
 ```kotlin
+flowOf("A", "B")
+    .combine(flowOf("1", "2", "3")) { a, b ->
+        a + b
+    } // A1, B1, B2, B3
 ```
 
 **combineTransform**  
@@ -409,7 +413,8 @@ flowOf("A", "B", "C")
 
 flowOf("A", "B", "C")
     .onEach  { delay(300) }
-    .buffer(3) // Output takes 300ms as all items are processed in parallel at buffer operator and delivered to collect immediately.
+    .buffer(3) // Output takes 300ms as all items are processed in parallel at buffer operator 
+               // and delivered to collect immediately.
 ```
 
 **onEmpty**  
