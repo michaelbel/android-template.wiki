@@ -380,11 +380,21 @@ flow {
 ```
 
 **flatMapMerge**  
+Сопоставляет каждый элемент потока с новым потоком, представленным операцией преобразования, а затем объединяет элементы этих потоков и сглаживает его
 ```kotlin
+flowOf(1, 2, 3)
+    .flatMapMerge { number: Int ->
+        flowOf("$number A", "$number B")
+    } // 1A, 1B, 2A, 2B, 3A, 3B
 ```
 
 **flatMapConcat**  
+Подобен flatMapMerge, но здесь потоки объединяются, а не сливаются. Важно: flatmapMerge имеет лучшую производительность, поскольку может обрабатывать потоки параллельно
 ```kotlin
+flowOf(1, 2, 3)
+    .flatMapConcat { number: Int ->
+        flowOf("$number A", "$number B")
+    } // 1A, 1B, 2A, 2B, 3A, 3B
 ```
 
 **flatMapLatest**  
@@ -392,7 +402,14 @@ flow {
 ```
 
 **buffer**  
+Не меняет поток элементов, а помогает с производительностью. Если мы добавим буфер между операторfvb onEach и collect, он создаст отдельную сопрограмму для параллельного сбора элементов из оператора onEach в соответствии с предоставленной емкостью буфера. Это позволит нам собрать все элементы за 300 мс, так как все операторские операции не должны выполняться последовательно
 ```kotlin
+flowOf("A", "B", "C")
+    .onEach  { delay(300) } // Output takes 900ms as all items are processed sequentially
+
+flowOf("A", "B", "C")
+    .onEach  { delay(300) }
+    .buffer(3) // Output takes 300ms as all items are processed in parallel at buffer operator and delivered to collect immediately.
 ```
 
 **onEmpty**  
