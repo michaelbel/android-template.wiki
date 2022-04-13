@@ -1,33 +1,54 @@
-[Coroutines on Android](https://developer.android.com/kotlin/coroutines)  
+[Kotlin coroutines on Android](https://developer.android.com/kotlin/coroutines)  
 [Flows on Android](https://developer.android.com/kotlin/flow)  
 [Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)  
 [Best practices for coroutines in Android](https://developer.android.com/kotlin/coroutines/coroutines-best-practices)  
-[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
+[Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)  
+[Improve app performance with Kotlin coroutines](https://d.android.com/kotlin/coroutines/coroutines-adv)
+
+[Coroutines Features](https://d.android.com/kotlin/coroutines#features)
+
+**CoroutineScope**  
+Отслеживает любую корутину, которую он создает, используя launch или async
+
+**CoroutineContext**  
+Определяет поведение корутины
+
+**Job**  
+Это описание корутины. Каждая корутина, которую вы создаете с помощью launch или async, возвращает экземпляр Job, который однозначно идентифицирует корутину и управляет ее жизненным циклом.
 
 **suspend**  
 Обозначает функцию или лямбда как приостанавливаемую (используется как сопрограмма).  
 A suspending function is simply a function that can be paused and resumed at a later time. They can execute a long running operation and wait for it to complete without blocking
 
-# Context & Dispatchers
+**launch**  
+Запускает новую сопрограмму и не возвращает результат вызывающей стороне. Любую работу, которая считается «выстрелил и забыл», можно запустить с помощью запуска
+
+**async**  
+запускает новую сопрограмму и позволяет вам вернуть результат с помощью функции приостановки await
+
+**withContext**  
+Переносит выполнение текущей корутины на новый контекст, в большинстве случаев на новый диспетчер
+
+**runCatching**  
+Вызывает указанный функциональный блок и возвращает его инкапсулированный результат, если вызов был успешным, перехватывая любое исключение Throwable, которое было сгенерировано при выполнении функции блока, и инкапсулируя его как сбой
+
+**runBlocking**  
+Запускает новую корутину и блокирует текущий поток до его завершения. Эта функция не должна использоваться из корутины. Он предназначен для соединения обычного блокирующего кода с библиотеками, написанными в стиле приостановки, для использования в основных функциях и в тестах
+
+# Dispatchers
 [Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
 **Dispatcher.Default**  
-Диспетчер по умолчанию используется, когда в области действия явно не указан другой диспетчер. Он представлен использует общий фоновый пул потоков. Подходящий выбор для ресурсоемких задач, потребляющих ресурсы центральной памяти
+Диспетчер по умолчанию используется, когда в области действия явно не указан другой диспетчер. Он представлен использует общий фоновый пул потоков. Этот диспетчер оптимизирован для выполнения задач с интенсивным использованием ЦП вне основного потока. Примеры использования включают сортировку списка и синтаксический анализ JSON
 
 **Dispatcher.IO**  
+Этот оператор оптимизирован для выполнения дискового или сетевого ввода-вывода вне основного потока. Примеры включают использование Room, чтение файлов или запись в них, а также выполнение любых сетевых операций
 
 **Dispatcher.Main**  
-Выполнит suspend функции и обычные функции на main потоке, отдавая предпочтение обычным функциям
+Выполнит suspend функции и обычные функции на main потоке (основном потоке Android), отдавая предпочтение обычным функциям. Это следует использовать только для взаимодействия с пользовательским интерфейсом и выполнения быстрой работы. Пример: обновление объектов LiveData
 
 **Dispatcher.Main.immediate**  
 Выполнит suspend функции и обычные функции на main потоке по порядку
-
-Job
-runCatching
-runBlocking
-withContext
-launch
-async
 
 # Flow
 
