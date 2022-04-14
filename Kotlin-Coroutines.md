@@ -51,6 +51,7 @@ A suspending function is simply a function that can be paused and resumed at a l
 Выполнит suspend функции и обычные функции на main потоке по порядку
 
 # Flow
+[Kotlin coroutines flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/index.html)
 
 **Какие бывают типы функций над потоками?**  
 В зависимости от того, возвращают они конкретное значение или обработанный поток эти функции делятся на два вида: терминальные функции и промежуточные функции
@@ -62,6 +63,7 @@ A suspending function is simply a function that can be paused and resumed at a l
 Промежуточные функции (Intermediate operator) принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
 
 **Flow**  
+Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
 
 **flowOf**  
 Cоздает поток из набора переданных в функцию значений
@@ -401,10 +403,21 @@ numberFlow
 ```
 
 **transformLatest**  
+Возвращает поток, который создает элемент с помощью функции преобразования каждый раз, когда исходный поток выдает значение. Когда исходный поток выдает новое значение, предыдущий блок преобразования отменяется
 ```kotlin
+flow {
+    emit("A")
+    delay(100)
+    emit("B")
+}.transformLatest { value ->
+    emit(value)
+    delay(200)
+    emit(value + "_last")
+} // A, B, B_last
 ```
 
 **transformWhile**  
+Применяет функцию преобразования к каждому значению данного потока, пока эта функция возвращает значение true
 ```kotlin
 ```
 
