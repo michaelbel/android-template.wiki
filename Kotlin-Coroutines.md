@@ -51,19 +51,21 @@ A suspending function is simply a function that can be paused and resumed at a l
 Выполнит suspend функции и обычные функции на main потоке по порядку
 
 # Flow
-[Kotlin coroutines flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/index.html)
 
-**Какие бывают типы функций над потоками?**  
-В зависимости от того, возвращают они конкретное значение или обработанный поток эти функции делятся на два вида: терминальные функции и промежуточные функции
-
-**Терминальные функции потоков?**  
-Терминальные функции потоков (Terminal operators) представляют suspend-функции, которые позволяют непосредственно получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold
-
-**Промежуточные функции потоков?**  
-Промежуточные функции (Intermediate operator) принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
-
-**Flow**  
+**[Flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html)**  
 Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
+
+**[SharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html)**  
+
+
+**[MutableSharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-shared-flow/index.html)**  
+
+
+**[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
+
+
+**[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
+
 
 **flowOf**  
 Cоздает поток из набора переданных в функцию значений
@@ -355,14 +357,6 @@ val nameFlow: Flow<String> = listOf("Tom", "Bob", "Kate", "Sam", "Alice").asFlow
 nameFlow.take(3) // Tom, Bob, Kate
 ```
 
-**takeIf**  
-```kotlin
-```
-
-**takeUnless**  
-```kotlin
-```
-
 **takeWhile**  
 Выбирает из потока элементы, пока будет истино некоторое условие
 ```kotlin
@@ -514,14 +508,6 @@ nameFlow.onEmpty {
 } // Bob, Alice
 ```
 
-StateFlow
-
-SharedFlow
-
-MutableStateFlow
-
-MutableSharedFlow
-
 **What is the Coroutine Dispatcher?**  
 The coroutine context includes a coroutine dispatcher (see CoroutineDispatcher) that determines what thread or threads the corresponding coroutine uses for its execution. The coroutine dispatcher can confine coroutine execution to a specific thread, dispatch it to a thread pool, or let it run unconfined
 
@@ -534,3 +520,5 @@ The launch is basically fire and forget. Async is basically performing a task an
 **What is withContext?**  
 withContext is nothing but another way of writing the async where one does not have to write await(). When withContext, is used, it runs the tasks in series instead of parallel
 
+**Какие бывают типы функций над потоками?**  
+В зависимости от того, возвращают они конкретное значение или обработанный поток эти функции делятся на два вида: терминальные функции и промежуточные функции. Терминальные функции потоков представляют suspend-функции, которые позволяют непосредственно получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold. Промежуточные функции принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
