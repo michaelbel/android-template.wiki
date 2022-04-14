@@ -221,7 +221,15 @@ flowOf("A", "B")
 ```
 
 **combineTransform**  
+Возвращает поток, значения которого генерируются функцией преобразования, обрабатывающей последние переданные значения каждым потоком
 ```kotlin
+combineTransform(
+    flowOf("A", "B", "C"), 
+    flowOf("1", "2", "3")
+) { letter, number ->
+    val result = "$letter$number"
+    emit(result)
+} // A1, B1, B2, C2, C3
 ```
 
 **drop**  
