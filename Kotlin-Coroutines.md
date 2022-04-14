@@ -61,6 +61,8 @@ A suspending function is simply a function that can be paused and resumed at a l
 **Промежуточные функции потоков?**  
 Промежуточные функции (Intermediate operator) принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
 
+**Flow**  
+
 **flowOf**  
 Cоздает поток из набора переданных в функцию значений
 ```kotlin
@@ -74,13 +76,44 @@ val numberFlow: Flow<Int> = (1..5).asFlow()
 val nameFlow: Flow<String> = listOf("Tom", "Sam", "Bob").asFlow()
 ```
 
-**collect**  
-Получает из потока переданные значения
+**flowOn**  
+Изменить CoroutineContext потока. flowOn изменяет CoroutineContext восходящего потока, то есть производитель и любые промежуточные операторы, применяемые до (или выше) flowOn. Если имеется несколько операторов flowOn, каждый из них изменяет восходящий поток относительно своего текущего местоположения.
 ```kotlin
+flowOf("A", "B", "C")
+    .catch { Timber.e(it) }
+    .flowOn(Dispatchers.IO)
+    .collect {}
+```
+
+**collect**  
+Получить все значения в потоке по мере их создания
+```kotlin
+flowOf("A", "B", "C")
+    .collect {} // A, B, C
 ```
 
 **collectLatest**  
+Оператор терминального потока, который собирает данный поток с заданным действием. Принципиальное отличие от collect заключается в том, что когда исходный поток выдает новое значение, блок действий для предыдущего значения отменяется
 ```kotlin
+flow {
+    emit(1)
+    delay(50)
+    emit(2)
+}.collectLatest { value ->
+    println("collect $value")
+    delay(100)
+    println("$value collected")
+} // collect 1, collect 2, 2 collected
+```
+
+**catch**  
+Оператор обработки исключений
+```kotlin
+newsRepository.favoriteLatestNews
+    .catch { exception -> notifyError(exception) }
+    .collect { favoriteNews ->
+        // Update View with the latest favorite news
+    }
 ```
 
 **toList**  
@@ -423,7 +456,19 @@ flowOf(1, 2, 3)
 ```
 
 **flatMapLatest**  
+Возвращает поток, который переключается на новый поток, создаваемый функцией преобразования, каждый раз, когда исходный поток выдает значение. Когда исходный поток выдает новое значение, предыдущий поток, созданный блоком преобразования, отменяется
 ```kotlin
+flow {
+    emit("A")
+    delay(100)
+    emit("B")
+}.flatMapLatest { value ->
+    flow {
+        emit(value)
+        delay(200)
+        emit(value + "_last")
+    }
+} // A, B, B_last
 ```
 
 **buffer**  
