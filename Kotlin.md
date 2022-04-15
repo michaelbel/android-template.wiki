@@ -311,12 +311,6 @@ val y: Int = 10 add 20
 **LinkedList**  
 
 **HashSet**  
-
-**Поиск по коллекции?**  
-```kotlin 
-fun filterByQuery(query: String): List<String> {
-    return namesList.filter { it.contains(query.toRegex()) }
-}
 ```
 
 
