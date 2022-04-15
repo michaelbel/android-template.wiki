@@ -56,16 +56,14 @@ A suspending function is simply a function that can be paused and resumed at a l
 Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
 
 **[SharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html)**  
-
+Горячий поток. Генерирует события, даже если вы не вызываете collect() на нем. Может иметь несколько подписчиков
 
 **[MutableSharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-shared-flow/index.html)**  
 
-
 **[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
-
+Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам
 
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
-
 
 **flowOf**  
 Cоздает поток из набора переданных в функцию значений
