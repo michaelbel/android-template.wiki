@@ -223,12 +223,6 @@ empty("World)
 
 
 
-# DSL
-```kotlin
-```
-
-
-
 # Annotations
 
 **@JvmStatic**  
@@ -614,4 +608,41 @@ fun Float.dp(view: View) = this * view.resources.displayMetrics.dencity
 
 context(View)
 fun Float.dp() = this * resources.displayMetrics.dencity
+```
+
+
+
+# Type-safe builders (DSL)
+
+Типобезопасные статически-типизированные билдеры 
+```kotlin
+data class User(
+    var location: Location? = null
+)
+
+data class Location(
+    var long: String = ""
+) {
+    fun long(lambda: () -> String) {
+        this.long = lambda()
+    }
+}
+
+fun user(lambda: User.() -> Unit): User {
+    val user = User()
+    user.apply(lambda)
+    return user
+}
+
+fun location(lambda: Location.() -> Unit): Location {
+    val location = Location()
+    location.apply(lambda)
+    return location
+}
+
+val user = user {
+    location = location {
+        long { "30.0" }
+    }
+}
 ```
