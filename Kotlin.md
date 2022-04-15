@@ -481,10 +481,6 @@ class A {
 }
 ```
 
-**operator**  
-```kotlin
-```
-
 **private**  
 Видны только в том файле, в котором определены
 
@@ -508,6 +504,7 @@ class A {
 
 
 # Exceptions
+
 Исключение представляет событие, которое возникает при выполнении программы и нарушает ее нормальной ход. Конструкция try может возвращать значение
 ```kotlin
 try {
@@ -528,6 +525,7 @@ throw Exception("Invalid value")
 
 
 # Smart casts
+
 **is**  
 Проверяет выражение на пренадлежность к определенному типу данных
 ```kotlin
@@ -540,6 +538,45 @@ hello !is Int
 ```kotlin
 hello as String
 hello as? String
+```
+
+
+
+# Operator overloading
+
+**operator**  
+Позволяет определить для типов ряд встроенных операторов
+```kotlin
+class Counter(var value: Int) {
+    operator fun plus(counter: Counter): Counter {
+        return Counter(this.value + counter.value)
+    }
+
+    operator fun minus(counter: Counter): Counter {
+        return Counter(this.value - counter.value)
+    }
+
+    operator fun compareTo(counter: Counter): Int {
+        return this.value - counter.value
+    }
+}
+
+operator fun Counter.plus(value: Int): Counter {
+    return Counter(this.value + value)
+}
+
+operator fun Int.plus(counter: Counter): Counter {
+    return Counter(this + counter.value)
+}
+
+val counter1 = Counter(5)
+val counter2 = Counter(7)
+
+val plus: Counter = counter1 + counter2
+val plus: Counter = 4 + counter1
+val plus: Counter = counter1 + 4
+val minus: Counter = counter1 - counter2
+val compareTo: Boolean = counter1 > counter2
 ```
 
 
