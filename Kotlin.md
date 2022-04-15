@@ -2,6 +2,12 @@
 [Kotlin style guide](https://d.android.com/kotlin/style-guide)  
 [RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
 
+**Features**  
+Null safety, интерполяция строк ($), выведение типов (val number = 10), extensions, lambdas, data classes, inline classes, delegates
+
+**Null safety**  
+Cистема типов Kotlin различает ссылки на nullable и not null. Для безопасных вызовов в используются операторы `?.` и `?:` (элвис). Для утверждающего вызова оператор `!!`
+
 **What is the difference between val and var?**  
 var — изменяемая переменная, val — постоянная переменная, которая может быть инициарована только 1 раз
 
@@ -260,14 +266,6 @@ Kotlin позволяет расширять класс путём добавл�
 
 
 
-# Null Safety
-[Kotlin Null-Safety](https://kotlinlang.ru/docs/reference/null-safety.html)  
-Система типов Kotlin различает ссылки на те, которые могут иметь значение null (nullable ссылки) и те, которые таковыми быть не могут (non-null ссылки). Безопасные вызовы ?. полезны в цепочках. Элвис-оператор ?: — если у нас есть nullable ссылка, мы можем либо провести проверку этой ссылки и использовать её, либо использовать non-null значение
-```kotlin
-```
-
-
-
 # Inline Functions
 [Kotlin Inline Functions](https://kotlinlang.ru/docs/reference/inline-functions.html)  
 
@@ -311,7 +309,6 @@ val y: Int = 10 add 20
 **LinkedList**  
 
 **HashSet**  
-```
 
 
 
