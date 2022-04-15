@@ -6,6 +6,7 @@
 [Android Studio IDE & Build](https://github.com/michaelbel/android-app-template/wiki/Android-Studio-IDE-&-Build) • 
 [Android Views](https://github.com/michaelbel/android-app-template/wiki/Android-Views) • 
 [Design](https://github.com/michaelbel/android-app-template/wiki/Design) • 
+[Develop](https://github.com/michaelbel/android-app-template/wiki/Develop) • 
 [Firebase](https://github.com/michaelbel/android-app-template/wiki/Firebase) • 
 [Git](https://github.com/michaelbel/android-app-template/wiki/Git) • 
 [GitHub](https://github.com/michaelbel/android-app-template/wiki/GitHub) • 
