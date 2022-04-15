@@ -263,6 +263,12 @@ Kotlin позволяет расширять класс путём добавл�
 Может использоваться только в inline функциях. Обозначает, что параметр типа будет доступен во время компиляции
 
 ```kotlin
+inline val Int.toHexColor: String
+    get() = String.format("#%06X", 0xFFFFFF and this)
+
+fun <T> lazyUnsafe(initializer: () -> T): Lazy<() -> T> {
+    return lazy(LazyThreadSafetyMode.NONE) { initializer }
+}
 ```
 
 
