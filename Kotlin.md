@@ -529,6 +529,23 @@ throw Exception("Invalid value")
 
 
 
+# Smart casts
+**is**  
+Проверяет выражение на пренадлежность к определенному типу данных
+```kotlin
+hello is String
+hello !is Int
+```
+
+**as**  
+Приводит значения одного типа к другому
+```kotlin
+hello as String
+hello as? String
+```
+
+
+
 # Context Receivers
 
 ```kotlin
