@@ -242,10 +242,7 @@ class InstantMessenger: Messenger {
     }
 }
 
-class SmartPhone(
-    name: String, 
-    messenger: Messenger
-): Messenger by messenger
+class SmartPhone(name: String, messenger: Messenger): Messenger by messenger
 
 val telegram = InstantMessenger()
 val pixel = SmartPhone("Pixel 5", telegram)
