@@ -587,9 +587,41 @@ class A {
 
 # Generics
 
+Generics или обобщения представляют технику, посредством которой методы и классы могут использовать объекты, типы которых на момент определения классов и функций неизвестны. Обобщения позволяют определять шаблоны, в которые можно подставлять различные типы. Ограничения обобщений (generic constraints) ограничивают набор типов, которые могут передаваться вместо параметра в обобщениях. По умолчанию ко всем параметрам типа также применяется ограничение в виде типа Any?. То есть определение параметра типа <T> фактически аналогично определению <T: Any?>
+
 **in**  
 
 **out**  
+
+**where**  
+Используется для указания нескольких ограничений типов
+
+```kotlin
+class Person<T>(val id: T, val name: String)
+
+fun <T> display(obj: T) {
+    println(obj)
+}
+
+val tom: Person<Int> = Person(367, "Tom")
+val bob: Person<String> = Person("A65", "Bob")
+
+display("Hello Kotlin")
+display(1234)
+display(true)
+
+fun <T: Comparable<T>> getBiggest(a: T, b: T): T {
+    return if (a > b) a else b
+}
+
+fun <T> getBiggest(a: T, b: T): T where T: Comparable<T>, T: Number {
+    return if (a > b) a else b
+}
+
+class Messenger<T> where T: Serializable, T: Parcelable {
+    fun convert(obj: T) {}
+}
+```
 
 
 
