@@ -360,18 +360,35 @@ val y: Int = 10 add 20
 
 **List**  
 Представляет обычный список. MutableList - представляет изменяемый список
+```kotlin
+val people: List<String> = listOf("Tom", "Sam", "Bob", "Mike")
+val people: MutableList<String> = mutableListOf("Tom", "Sam", "Bob", "Mike")
+val people: ArrayList<String> = arrayListOf("Tom", "Sam", "Bob", "Mike") // java collections
+```
 
 **Set**  
-Представляет неупорядоченную коллекцию элементов, не допускающую дублирования элементов. MutableSet - предствляет изменяемую неупорядоченную коллекцию уникальных элементов
+Представляет неупорядоченную коллекцию элементов, не допускающую дублирования элементов. MutableSet - предствляет изменяемую неупорядоченную коллекцию уникальных элементов. Интерфейс MutableSet реализуется следующими типами изменяемых наборов: LinkedHashSet: объединяет возможности хеш-таблицы и связанного списка, HashSet: представляет хеш-таблицу
+```kotlin
+val people: Set<String> = setOf("Tom", "Sam", "Bob", "Mike")
+val people: MutableSet<String> = mutableSetOf("Tom", "Sam", "Bob", "Mike")
+val people: HashSet<String> = hashSetOf("Tom", "Sam", "Bob", "Mike") // java collections
+val people: LinkedHashSet<String> = linkedSetOf("Tom", "Sam", "Bob", "Mike") // java collections
+```
 
 **Map**  
-Не расширяет Collection и представляет набор пар ключ-значение, где каждому ключу сопоставляет некоторое значение. Все ключи в коллекции являются уникальными. MutableMap - представляет изменяемую карту
+Не расширяет Collection и представляет набор пар ключ-значение, где каждому ключу сопоставляет некоторое значение. Все ключи в коллекции являются уникальными. Изменяемые коллекции представлены интерфейсом MutableMap. Интерфейс MutableMap реализуется рядом коллекций: 
+HashMap: простейшая реализация интерфейса MutableMap, не гарантирует порядок элементов в коллекции, LinkedHashMap: представляет комбинацию HashMap и связанного списка
+```kotlin
+val people: Map<Int, String> = mapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
+val people: MutableMap<Int, String> = mutableMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
+val people: LinkedHashMap<Int, String> = linkedMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
+val people: HashMap<Int, String> = hashMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
+val people: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // android collections
+```
 
 **ArrayList**  
 
 **LinkedList**  
-
-**HashSet**  
 
 **HashMap**  
 
