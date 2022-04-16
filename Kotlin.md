@@ -523,9 +523,6 @@ import java.util.UUID
 actual fun randomUUID(): String = UUID.randomUUID().toString() // Android
 ```
 
-**typealias**  
-Объявляет псевдоним типа
-
 
 
 # Modifiers
@@ -721,6 +718,34 @@ val user = user {
     location = location {
         long { "30.0" }
     }
+}
+```
+
+
+
+# Type Aliases
+
+**typealias**  
+Псевдонимы типов предоставляют альтернативные имена для существующих типов. Если имя типа слишком длинное, вы можете ввести другое более короткое имя и использовать вместо него новое
+```kotlin
+typealias OnClick = (view: View) -> Unit
+
+class A {
+    inner class Inner
+}
+
+typealias AInner = A.Inner
+
+typealias Predicate<T> = (T) -> Boolean
+
+fun foo(p: Predicate<Int>) = p(42)
+
+fun main() {
+    val f: (Int) -> Boolean = { it > 0 }
+    println(foo(f)) // prints "true"
+
+    val p: Predicate<Int> = { it > 0 }
+    println(listOf(1, -2).filter(p)) // prints "[1]"
 }
 ```
 
