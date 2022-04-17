@@ -1,33 +1,51 @@
 [RxJava: Reactive Extensions for the JVM](https://github.com/ReactiveX/RxJava)
 
-## Observable
+# Observable
 Представляет собой стрим объектов. Подписчики на Observable имеют коллбэки onNext(value), onComplete(), onError(throwable). onNext() может не вызываться, или вызываться произвольное количество раз. При завершении стрима вызывается onComplete() или onError()
 
-## Single
+
+
+# Single
 Отправляет объект, который принимается в коллбэке onSuccess(value), или бросает исключение в коллбэк onError(throwable) в случае ошибки
 
-## Completable
+
+
+# Completable
 Не возвращает никакого значения. На подписчиках вызывается onComplete() при удачном завершении или onError(throwable) в случае ошибки
 
-## Maybe
+
+
+# Maybe
 Может отработать как Single или как Completable. На подписчиках вызывается один из трех коллбэков: onSuccess(value), onComplete() без какого-либо значения, или onError(throwable). Каждый из коллбэков может быть вызван один раз или не вызван вообще
 
-## Flowable
+
+
+# Flowable
 Работает как Observable, но поддерживает backpressure по умолчанию
 
-## PublishSubject
+
+
+# PublishSubject
 Подписчики получают новые данные с момента подписки. PublishSubject не кэширует и не рассылает прошлые элементы (студент слушает лекцию с того момента, как вошел в аудиторию)
 
-## ReplaySubject
+
+
+# ReplaySubject
 Подписчики получают все данные, отправленные до подписки и все новые данные с момента подписки (студент опоздал на лекцию, но получает ее содержимое с самого начала). Если ReplaySubject создается фабричным методом createWithSize(size: Int), то подписчики будут получать только заданное количество элементов, отправленных в прошлом.
 
-## BehaviorSubject
+
+
+# BehaviorSubject
 Подписчики получат последний элемент данных, разосланный до подписки и все новые данные с момента подписки
 
-## AsyncSubject
+
+
+# AsyncSubject
 Подписчики получат только самый последний элемент данных, который был отправлен перед вызовом onComplete() (студент пришел на пару и получил только домашку)
 
-## UnicastSubject
+
+
+# UnicastSubject
 Работает также как ReplaySubject, но может иметь только одного подписчика. Все последующие подписчики получают onError() с IllegalStateException
 
 **Какие виды стримов есть в RxJava?**  
