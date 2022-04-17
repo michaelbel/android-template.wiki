@@ -1,4 +1,3 @@
-[Non-backward compatibility Android APIs list](https://d.android.com/about/versions)  
 [SDK Platform release notes](https://d.android.com/studio/releases/platforms)
 
 ### [Android 13 Tiramisu (API Level 33)](https://d.android.com/about/versions/13/features)
