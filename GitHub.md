@@ -40,6 +40,8 @@ updates:
       - "michaelbel"
 ```
 
+
+
 # GitHub Actions
 > Несколько Jobs запускаются параллельно
 
