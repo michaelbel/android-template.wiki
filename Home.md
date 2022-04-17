@@ -32,34 +32,21 @@
 [GetMentor — открытое сообщество IT-наставников](https://getmentor.dev)
 
 **Junior**  
-Способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения.
+Способность самостоятельно выполнять технические задачи. Реализовать очередной кусок типовой логики приложения
 
 **Middle**  
-Способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки.
+Способность самостоятельно выполнять бизнес-задачи. Нужно понимать требования бизнеса и уметь переводить их в технические решения. Владеет инструментами коллективной разработки
 
 **Senior**  
-Принимает правильные технологические решения в проекте, которые приносят максимальную пользу бизнесу и минимизируют затраты. Решает проблемы до того, как они появились.
+Принимает правильные технологические решения в проекте, которые приносят максимальную пользу бизнесу и минимизируют затраты. Решает проблемы до того, как они появились
 
 **Lead**  
 Руководит командой разработки.
-
-# Conferences
-[**Mobius**](https://mobiusconf.com)  
-Mobile Developers Conference  
-13-16 апреля  
-22-25 ноября
-
-[**Droidcon**](https://www.droidcon.com)  
-Android Community on a Global Scale
-
-[**AppsConf**](https://appsconf.ru)  
-Профессиональная конференция разработчиков мобильных приложений
 
 # Chats
 [Чат конференции Mobius](https://t.me/mobiusconf)  
 [Android Job](https://t.me/android_jobs)  
 [Mobile Dev Jobs — вакансии и аналитика](https://t.me/mobile_jobs)  
-[Android Broadcast Talks](https://t.me/android_broadcast_talks)  
 [Kotlin Moscow](https://t.me/KotlinMoscow)
 
 # YouTube Channels
@@ -88,12 +75,7 @@ Android Community on a Global Scale
 [GitHub Material Components](https://github.com/material-components)  
 [GitHub StylingAndroid](https://github.com/StylingAndroid)
 
-> Репозитории могут включать дополнительные ветки разработки. Например, проект android-paging включает множество веток для разных версий библиотек.
-
 # Sources
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
 [Proandroiddev by Droidcon](https://proandroiddev.com)
-
-# Jira
-[Интеграция с инструментами разработки](https://www.atlassian.com/ru/software/jira/guides/developers/developer-tool-integrations)
