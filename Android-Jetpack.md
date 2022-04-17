@@ -1,13 +1,5 @@
 [**Android Jetpack**](https://d.android.com/jetpack)  
-Набор библиотек и инструментов, созданный командой Google для упрощения разработки под Android. Jetpack-библиотеки используют пакет androidx.*. Support-библиотеки также стали частью Jetpack.
-
-# AppSearch
-[AppSearch](https://d.android.com/jetpack/androidx/releases/appsearch)
-
-# Biometric
-
-# CameraX
-[CameraX overview](https://d.android.com/training/camerax)
+Набор библиотек и инструментов, созданный командой Google для упрощения разработки под Android. Jetpack-библиотеки используют пакет androidx.*. Support-библиотеки также стали частью Jetpack
 
 # Compose
 [Thinking in Compose](https://d.android.com/jetpack/compose/mental-model)  
@@ -41,19 +33,6 @@
 Позволяет контролировать взаимодействие дочерних View между собой. Одна из задач, которая решается с помощью CoordinatorLayout – скрыть ActionBar при скролле вниз и показать при скролле вверх. Для настройки поведения дочерних View используются Behaviors-атрибуты.
 Кроме существующих реализаций Behaviors, таких как AppBarLayout.ScrollingViewBehavior, можно создавать кастомные. Для этого необходимо создать наследника класса CoordinatorLayout.Behavior и указать полное имя класса в атрибуте app:layout_behavior.
 
-# DataBinding
-[Data Binding Library](https://d.android.com/topic/libraries/data-binding)  
-
-# DataStore
-[DataStore](https://d.android.com/jetpack/androidx/releases/datastore)  
-[DataStore Library](https://d.android.com/topic/libraries/architecture/datastore)
-
-# DragAndDrop
-[DragAndDrop](https://d.android.com/jetpack/androidx/releases/draganddrop)  
-
-# Glance
-[Glance](https://d.android.com/jetpack/androidx/releases/glance)  
-
 # Hilt Dagger
 [Dagger GitHub](https://github.com/google/dagger)  
 [Hilt](https://d.android.com/jetpack/androidx/releases/hilt)  
@@ -65,16 +44,14 @@
 Одна из распространенных наших разработческих проблем — это долгий старт приложения. Обычно причина в одном — мы слишком много всего грузим и инициализируем при старте. Кроме того, Dagger2 строит граф зависимостей в основном потоке. И часто далеко не все конструируемые Даггером объекты нужны сразу же. Поэтому библиотека дает нам возможность отложить инициализацию объекта до первого вызова с помощью интерфейсов `Provider<>` и `Lazy<>`.
 
 **Provider<>**  
-До первого вызова get() Dagger не инициализирует данную зависимость. Но при каждом последующем вызове get() будет создаваться новый экземпляр зависимости. Provider нужен, когда мы провайдим какую-то мутабельную зависимость, меняющую свое состояние в течении времени, и при каждом обращении нам необходимо получать актуальное состояние. 
- 
+До первого вызова get() Dagger не инициализирует данную зависимость. Но при каждом последующем вызове get() будет создаваться новый экземпляр зависимости. Provider нужен, когда мы провайдим какую-то мутабельную зависимость, меняющую свое состояние в течении времени, и при каждом обращении нам необходимо получать актуальное состояние
 ```kotlin
 @Inject lateinit var dependency: Provider<Dependency>
 dependency.get()
 ```
 
 **Lazy<>**
-Dagger инициализирует зависимость при первом вызове get(). Далее Dagger кэширует проинициализированное значение зависимости и при повторном вызове get() выдает закэшированный объект. Если мы к зависимости добавим аннотацию @Singleton, то объект будет кешироваться для всего дерева зависимостей. 
-  
+Dagger инициализирует зависимость при первом вызове get(). Далее Dagger кэширует проинициализированное значение зависимости и при повторном вызове get() выдает закэшированный объект. Если мы к зависимости добавим аннотацию @Singleton, то объект будет кешироваться для всего дерева зависимостей
 ```kotlin
 @Inject lateinit var dependency: Lazy<Dependency>
 dependency.get()
@@ -179,25 +156,16 @@ Room реализует уровень абстракции над базой д
 [AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
 [Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
 
-# SplashScreen
-[Migrate your existing splash screen implementation to Android 12](https://d.android.com/about/versions/12/splash-screen-migration)
-
-# Startup  
-[Startup](https://d.android.com/jetpack/androidx/releases/startup)  
-[App Startup Library](https://d.android.com/topic/libraries/app-startup)
-
 # View Binding
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
 [ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
 
 **Как использовать ViewBinding внутри View?**  
-
 ```Kotlin
 private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
 ```
 
 **Как использовать ViewBinding внутри Fragment?**  
-
 ```Kotlin
 private var _binding: FragmentViewBinding? = null
 private val binding: FragmentViewBindingget get() = _binding!!
@@ -218,7 +186,6 @@ override fun onDestroyView() {
 ```
 
 **Как использовать ViewBinding внутри Activity?**
-  
 ```Kotlin
 private lateinit var binding: ActivityViewBinding
 
@@ -228,7 +195,6 @@ override fun onCreate(savedInstanceState: Bundle?) {
 ```
 
 **Как использовать ViewBinding внутри ViewHolder?**
-  
 ```Kotlin
 override fun createViewHolder(parent: ViewGroup): Holder {
     val binding = ListItemBinding.inflate(
@@ -261,12 +227,4 @@ If you need to use context inside your ViewModel you should use AndroidViewModel
 **Как ViewModel переживает пересоздание активити?**  
 FragmentActivity наследуется от класса ComponentActivity, который реализует метод getViewModelStore(): ViewModelStore интерфейса ViewModelStoreOwner. ComponentActivity использует переопределенный метод Activity.onRetainNonConfigurationInstance() для сохранения объекта ViewModelStore. Этот метод вызывается между onStop() и onDestroy() и возвращает произвольный объект, который сохраняется системой во время пересоздания активити. При вызове getViewModelStore(), ComponentActivity получает сохраненный ViewModelStore с помощью метода getLastNonConfigurationInstance().
 
-[**Как ViewModel переживает пересоздание фрагмента?**](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta/)
-
-# ViewPager2
-[ViewPager2](https://d.android.com/jetpack/androidx/releases/viewpager2)  
-[Migrate from ViewPager to ViewPager2](https://d.android.com/training/animation/vp2-migration)
-
-# WorkManager
-[WorkManager](https://d.android.com/jetpack/androidx/releases/work)  
-[Schedule tasks with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager)
+[**Как ViewModel переживает пересоздание фрагмента?**](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta)
