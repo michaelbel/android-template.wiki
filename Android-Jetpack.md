@@ -19,8 +19,56 @@
 # Hilt
 [Dagger GitHub](https://github.com/google/dagger)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
-[Hilt & Dagger Annotations](https://d.android.com/images/training/dependency-injection/hilt-annotations.pdf)  
-[Dagger Hilt Release Notes](https://github.com/google/dagger/releases)
+
+**@HiltAndroidApp**  
+Запускает генерацию кода Hilt. Базовый класс приложения служит контейнером зависимостей на уровне приложения
+
+**@AndroidEntryPoint**  
+Создает отдельный компонент Hilt для класса и предоставляет для него зависимости. Поддерживает: Activity, Fragment, View, Service, BroadcastReceiver, ViewModel
+
+**@HiltViewModel**  
+Предоставляет зависимости для ViewModel
+
+**@Inject**  
+Базовая аннотация, с помощью которой запрашивается зависимость
+
+**@Module**  
+Информирует Hilt о том, как предоставлять зависимости определенных типов
+
+**@InstallIn**  
+Информирует в каком классе Android будет использоваться или устанавливаться каждый модуль. SingletonComponent (Application), ViewModelComponent (ViewModel), ActivityComponent (Activity), FragmentComponent (Fragment), ViewComponent (View), ServiceComponent (Service)
+
+**@Binds**  
+Сообщает Hilt какую реализацию использовать, когда ему нужно предоставить реализацию интерфейса
+
+**@Provide**  
+Сообщает Hilt о том, как предоставлять экземпляры этого типа. Внедрение зависимостей в конструктор невозможно, если класс получен из внешней библиотеки (Room, Retrofit)
+
+**@Qualifier**  
+Позволяет предоставлять различные реализации одного и того же типа в качестве зависимостей
+
+**@ApplicationContext**  
+Переопределенный квалификатор контекста приложения
+
+**@ActivityContext**  
+Переопределенный квалификатор контекста активити
+
+**Component scopes**  
+По умолчанию все привязки в Hilt не имеют области действия. Это означает, что каждый раз, когда ваше приложение запрашивает привязку, Hilt создает новый экземпляр нужного типа. Hilt позволяет привязать область действия к определенному компоненту. Hilt создает привязку с ограниченной областью только один раз для каждого экземпляра компонента, на который распространяется привязка, и все запросы для этой привязки используют один и тот же экземпляр
+
+| Android class | Generated component | Scope |
+|:---|:---|:---|
+| Application |	SingletonComponent | @Singleton |
+| Activity | ActivityRetainedComponent | @ActivityRetainedScoped |
+| ViewModel | ViewModelComponent | @ViewModelScoped |
+| Activity | ActivityComponent | @ActivityScoped |
+| Fragment | FragmentComponent | @FragmentScoped |
+| View | ViewComponent | @ViewScoped |
+| View annotated with @WithFragmentBindings | ViewWithFragmentComponent | @ViewScoped |
+| Service | ServiceComponent | @ServiceScoped |
+
+**Плюсы Dagger**  
+Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает
 
 **Отложенная инициализация**  
 Одна из распространенных наших разработческих проблем — это долгий старт приложения. Обычно причина в одном — мы слишком много всего грузим и инициализируем при старте. Кроме того, Dagger2 строит граф зависимостей в основном потоке. И часто далеко не все конструируемые Даггером объекты нужны сразу же. Поэтому библиотека дает нам возможность отложить инициализацию объекта до первого вызова с помощью интерфейсов `Provider<>` и `Lazy<>`
@@ -38,33 +86,6 @@ Dagger инициализирует зависимость при первом �
 @Inject lateinit var dependency: Lazy<Dependency>
 dependency.get()
 ```
-
-**@Inject**  
-Базовая аннотация, с помощью которой запрашивается зависимость
-
-**@Module**  
-Классы, чьи методы предоставляют зависимости
-
-**@InstallIn**  
-
-
-**@Provide**  
-Метод внутри @Module, говорящий Dagger, как мы хотим сконструировать и предоставить зависимость
-
-**@Binds**  
-
-
-**@Scope**  
-Предоставляют возможность создания глобальных и локальных синглтонов
-
-**@Qualifier**  
-Если необходимы разные объекты одного типа
-
-**@Singleton**  
-Идентифицирует тип, экземпляр которого инжектор создает только один раз. Дополнительное хранение параметра как кэш в компоненте и не более
-
-**Плюсы Dagger**  
-Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает
 
 
 
