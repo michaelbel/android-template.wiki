@@ -173,12 +173,16 @@ Room реализует уровень абстракции над базой д
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
 [ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
 
-**Как использовать ViewBinding внутри View?**  
+**Activity**
 ```Kotlin
-private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
+private lateinit var binding: ActivityViewBinding
+
+override fun onCreate(savedInstanceState: Bundle?) {
+    binding = ActivityViewBinding.inflate(layoutInflater)
+}
 ```
 
-**Как использовать ViewBinding внутри Fragment?**  
+**Fragment**  
 ```Kotlin
 private var _binding: FragmentViewBinding? = null
 private val binding: FragmentViewBindingget get() = _binding!!
@@ -198,16 +202,12 @@ override fun onDestroyView() {
 }
 ```
 
-**Как использовать ViewBinding внутри Activity?**
+**View**  
 ```Kotlin
-private lateinit var binding: ActivityViewBinding
-
-override fun onCreate(savedInstanceState: Bundle?) {
-    binding = ActivityViewBinding.inflate(layoutInflater)
-}
+private val binding = CustomVidgetBinding.inflate(LayoutInflater.from(context), this, true)
 ```
 
-**Как использовать ViewBinding внутри ViewHolder?**
+**ViewHolder**
 ```Kotlin
 override fun createViewHolder(parent: ViewGroup): Holder {
     val binding = ListItemBinding.inflate(
@@ -228,16 +228,13 @@ class Holder(
 # ViewModel
 
 [ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
-[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)  
-[AndroidViewModel](https://d.android.com/reference/kotlin/androidx/lifecycle/AndroidViewModel)
+[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)
 
-**Для чего нужен класс ViewModel?**  
-ViewModel – абстрактный класс, упрощающий реализацию паттерна MVVM в Android-приложении. В общем случае ViewModel используется следующим образом: создается наследник класса ViewModel, который реализует VM-логику в MVVM компоненте, объект ViewModel инстанциируется во View-слое (активити или фрагменте) с помощью delegated property viewModels(): val viewModel: MyViewModel by viewModels(), активити или фрагмент использует объект viewModel для получения обновлений UI. Объект, созданный с помощью by viewModels() переживает пересоздание активити и фрагмента при изменении конфигурации (например при повороте экрана). Объект ViewModel уничтожается только в случае, если соответсвующий View-класс не пересоздается. Для активити это происходит, когда вызывается onDestroy() после вызова метода finish(). В случае фрагмента – после вызова onDetach(). При уничтожении объекта ViewModel вызывается метод onCleared()
+**ViewModel**  
+Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации
 
-**AndroidViewModel**
-
-**What is Android View Model?**  
-If you need to use context inside your ViewModel you should use AndroidViewModel (AVM), because it contains the application context. To retrieve the context call getApplication(), otherwise use the regular ViewModel (VM).
+**AndroidViewModel**  
+ViewModel с контекстом приложения
 
 **Является ли ViewModel заменой onSaveInstanceState()?**  
 Нет. ViewModel и onSaveInstanceState() используются в разных ситуациях. onSaveInstanceState() предназначен для сохранения небольшого количества данных, которые позволяют восстановить состояние UI в следующих случаях: остановка процесса приложения для восстановления ресурсов памяти и изменение конфигурации. Не следует использовать onSaveInstanceState() для сохранения больших массивов данных. ViewModel переживает только изменение конфигурации, но уничтожается при остановке процесса. Это делает ViewModel менее универсальным механизмом, чем onSaveInstanceState(), но позволяет сохранять большие объекты во время изменения конфигурации и пересоздания активити.
