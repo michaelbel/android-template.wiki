@@ -190,6 +190,10 @@ FragmentActivity наследуется от класса ComponentActivity, к�
 
 
 
+# WorkManager
+
+
+
 # View Binding
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
 [ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
