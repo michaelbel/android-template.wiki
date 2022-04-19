@@ -1,3 +1,8 @@
+**RemoteViews**  
+Класс RemoteViews описывает иерархию View, которая может отрисовываться в другом процессе. Например RemoteViews используются при создании виджета или кастомного лэйаута для нотификации. При создании объекта RemoteViews в конструктор передается id лэйаута и имя пакета, в котором этот лэйаут хранится. RemoteViews позволяет обрабатывать клик ивенты. Реализуется это не с помощью листенера, а через PendingIntent. Метод RemoteViews.setOnClickPendingIntent(viewId: Int, pendingIntent: PendingIntent) выставляет PendingIntent, который будет вызван при клике на view с соответствующим id
+
+
+
 # View
 
 [Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
@@ -7,9 +12,6 @@
 [ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
 [View Binding](https://d.android.com/topic/libraries/view-binding)
 [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)  
-
-**Что такое RemoteViews?**  
-Класс RemoteViews описывает иерархию View, которая может отрисовываться в другом процессе. Например RemoteViews используются при создании виджета или кастомного лэйаута для нотификации. При создании объекта RemoteViews в конструктор передается id лэйаута и имя пакета, в котором этот лэйаут хранится. RemoteViews позволяет обрабатывать клик ивенты. Реализуется это не с помощью листенера, а через PendingIntent. Метод RemoteViews.setOnClickPendingIntent(viewId: Int, pendingIntent: PendingIntent) выставляет PendingIntent, который будет вызван при клике на view с соответствующим id
 
 **Для чего нужен метод View.forceLayout()?**  
 При вызове метода requestLayout() на ViewGroup, новое измерение дочерних view не гарантируется. Вместо этого используются закэшированные значения. Метод View.forceLayout() инвалидирует закэшированные размеры view, чем провоцирует измерение, при вызове requestLayout() на родительском ViewGroup. forceLayout() не вызывает requestLayout() на view, или ее родителях. Этот метод используется только в связке с requestLayout()
@@ -69,11 +71,9 @@ Canvas имеет методы для рисования простых геом
 # RecyclerView
 
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)  
-[GitHub RecyclerView PrefetchViewPool](https://github.com/vivid-money/prefetchviewpool)  
-[Windows 11: Добавляем поддержку клавиатуры в Android-приложение](https://habr.com/ru/company/funcorp/blog/571952)
 
-**В чем разница между ListView и RecyclerView?**  
-RecyclerView был создан как улучшенная замена ListView. В целом RecyclerView имеет более гибкий API, чем ListView, благодаря хорошему дизайну и соответствию принципу единственной ответсвенности. Основные отличия следующие:
+**ListView vs RecyclerView**  
+RecyclerView - улучшенная замена ListView. В целом RecyclerView имеет более гибкий API, чем ListView, благодаря хорошему дизайну и соответствию принципу единственной ответсвенности. Основные отличия следующие:
 1: RecyclerView переиспользует ячейки списка при скроллинге. Для реализации этой логики используется класс ViewHolder.
 В ListView тоже можно реализовать адаптер с ViewHolder, но это необязательно и требует написания бойлерплейт кода.  
 2: RecyclerView разделяет хранение данных и логику отображения. С RecyclerView легко изменить лэйаут в рантайме, используя различные реализации абстрактного класса LayoutManager.  
@@ -95,9 +95,8 @@ RecyclerView был создан как улучшенная замена ListVi
 [ScrollView](https://d.android.com/reference/android/widget/ScrollView)  
 [NestedScrollView](https://d.android.com/reference/androidx/core/widget/NestedScrollView)
 
-|Method|Description|
-|:---|:---|
-|`fillViewport`|Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра.|
+**fillViewport**  
+Определяет, должно ли ScrollView растягивать свое содержимое для заполнения области просмотра
 
 
 
@@ -106,10 +105,13 @@ RecyclerView был создан как улучшенная замена ListVi
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)  
 [ConstraintLayout in Compose](https://d.android.com/jetpack/compose/layouts/constraintlayout)
 
+chains
+guideline
+flow
+
 
 
 # CoordinatorLayout
 
-[CoordinatorLayout](https://d.android.com/reference/androidx/coordinatorlayout/widget/coordinatorLayout)  
 Позволяет контролировать взаимодействие дочерних View между собой. Одна из задач, которая решается с помощью CoordinatorLayout – скрыть ActionBar при скролле вниз и показать при скролле вверх. Для настройки поведения дочерних View используются Behaviors-атрибуты.
 Кроме существующих реализаций Behaviors, таких как AppBarLayout.ScrollingViewBehavior, можно создавать кастомные. Для этого необходимо создать наследника класса CoordinatorLayout.Behavior и указать полное имя класса в атрибуте app:layout_behavior
