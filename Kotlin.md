@@ -383,7 +383,6 @@ val people: Map<Int, String> = mapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 val people: MutableMap<Int, String> = mutableMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 val people: LinkedHashMap<Int, String> = linkedMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
 val people: HashMap<Int, String> = hashMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
-val people: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // android collections
 ```
 
 **ArrayList**  
