@@ -317,8 +317,6 @@ addOnBackStackChangeListener -
 
 # Sensor
 
-[Sensors Overview](https://d.android.com/guide/topics/sensors)
-
 [**Sensor**](https://d.android.com/reference/android/hardware/Sensor)  
 Предоставляет методы для определения возможностей, которые доступны конкретному датчику.
 
@@ -331,15 +329,18 @@ addOnBackStackChangeListener -
 [**SensorEventListener**](https://d.android.com/reference/android/hardware/SensorEventListener)  
 Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
 
+
+
 # SharedPreferences
 
 [**SharedPreferences**](https://d.android.com/reference/android/content/SharedPreferences)  
-Интерфейс для доступа и изменения данных и настроек.  
+Интерфейс для доступа и изменения данных и настроек
 
-|Method|Summary|
-|:---|:---|
-|`commit()`|Синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию.|
-|`apply()`|Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены.|
+**commit**  
+Синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию
+
+**apply**  
+Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены
 
 
 
@@ -371,6 +372,7 @@ Intent описывает операцию к исполнению. Интент
 
 
 # Spannable
+
 [Spannable](https://d.android.com/reference/android/text/Spannable)
 
 **Что такое Spannable?**  
@@ -379,20 +381,23 @@ Spannable – это интерфейс, характеризующий текс
 
 
 # Drawable
-[Drawable](https://d.android.com/reference/android/graphics/drawable/Drawable)  
-[Drawable resources](https://d.android.com/guide/topics/resources/drawable-resource)  
 
-**Что такое Compound Drawable?**  
-Compound Drawable – это картинка drawable, который можно добавить в TextView. Часто совместные картинка и текст верстаются с помощью LinearLayout, но использование Compound Drawable более эффективно. Для добавления Compound Drawable используется метод TextView.setCompoundDrawable(left: Drawable?, top: Drawable?, right: Drawable?, bottom: Drawable?). Drawable-объект передается в соответствующий параметр, который задает положение относительно текста. В остальные параметры передается null.
+[**Drawable**](https://d.android.com/reference/android/graphics/drawable/Drawable)  
+Общая абстракция для чего-то, что можно нарисовать. Чаще всего - тип ресурса. В отличие от View не имеет возможностей получать события и взаимодецствовать с пользователем
+
+**Compound Drawable**  
+Это drawable, который можно добавить в TextView. Эффективнее, чем использовать LinearLayout
 
 
 
 # Media
+
 [Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
 
 
 
 # ANRs
+
 [ANRs](https://d.android.com/topic/performance/vitals/anr)  
 
 Application Not Responding – это системный диалог, который показывается пользователю, когда андроид-приложение зависает. Система показывает ANR-диалог если:
@@ -428,6 +433,7 @@ Espresso
 
 
 # AppWidget
+
 [Updating your widget for Android 12](https://medium.com/androiddevelopers/updating-your-widget-for-android-12-92e7de87424c)
 
 **Ограничения у виджетов?**  
@@ -448,8 +454,18 @@ RemoteViewsService используется для создания виджет
 
 
 # Collections
-**Что такое ArrayMap и ArraySet?**  
-ArrayMap<K, V> – это хранилище общего назначения пар ключ-значение. ArrayMap реализует интерфейс Map<K, V> и добавлен в Android SDK как более эффективная по памяти замена HashMap. Реализация ArrayMap похожа на SparseArray. ArrayMap хранит отсортированный массив хэш-кодов ключей и массив объектов ключ-значение. При добавлении элемента в ArrayMap, бинарным поиском ищется место (index) в массиве, куда будет добавлен хэш-код ключа. После этого ключ добавляется в массив объектов на место index * 2, а значение на место index * 2 + 1. Для разрешения коллизий используется метод открытой адресации. В случае коллизии, для места вставки хэш-кода используется соседнее место index + 1. В HashMap для разрешения коллизий используется метод цепочек. Как и SparseArray, ArrayMap медленнее, чем HashMap, потому что ищет позицию ключа бинарным поиском, а вставка и удаление элементов требуют выполнения вставки и удаления на массивах. В отличие от большинства стандартных Java-коллекций, ArrayMap при удалении элементов сокращает массивы, используемые для хранения данных. ArraySet<E> реализует интерфейсы Collection<E> и Set<E>. Соотносится с ArrayMap также как HashSet с HashMap, т.е. в качестве ключей выступают добавляемые элементы.
+
+**[ArrayMap](https://d.android.com/reference/android/util/ArrayMap)**  
+Коллекция, предназначенная для более эффективного использования памяти, чем традиционная HashMap
+```kotlin
+val people: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
+```
+
+**[ArraySet](https://d.android.com/reference/android/util/ArraySet)**  
+Универсальная структура данных, для более эффективного использования памяти, чем традиционный HashSet.
+```kotlin
+val people: ArraySet<String> = arraySetOf("Tom", "Sam", "Bob")
+```
 
 
 
