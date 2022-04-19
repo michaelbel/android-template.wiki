@@ -1,22 +1,18 @@
 [**Android Jetpack**](https://d.android.com/jetpack)  
 Набор библиотек и инструментов, созданный командой Google для упрощения разработки под Android. Jetpack-библиотеки используют пакет androidx.*. Support-библиотеки также стали частью Jetpack
 
-# Compose
-[Thinking in Compose](https://d.android.com/jetpack/compose/mental-model)  
-[API Guidelines for Jetpack Compose](https://github.com/androidx/androidx/blob/androidx-main/compose/docs/compose-api-guidelines.md)  
-[Compose and other libraries](https://d.android.com/jetpack/compose/libraries)  
-[Compose Academy](https://compose.academy)  
-[Jetpack Compose Concepts Every Developer Should Know](https://medium.com/captech-corner/jetpack-compose-concepts-every-developer-should-know-5bcb47914542)  
-[Accompanist: Utils for Jetpack Compose](https://google.github.io/accompanist)  
-[Accompanist — первый аккорд. Обзор библиотеки для Jetpack Compose](https://habr.com/ru/company/surfstudio/blog/570994)  
-[A Vocabulary of Jetpack Compose Terms](https://www.pamelaahill.com/post/a-vocabulary-of-jetpack-compose-terms)  
-[Jetpack Compose Catalog](https://jetpackcompose.app)  
-[Observing Live connectivity status in Jetpack Compose way](https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7)  
-[Accompanist](https://github.com/google/accompanist)  
+
+
+# [**Compose**](https://d.android.com/jetpack/compose)  
+Cовременный декларативный набор инструментов для создания пользовательского интерфейса Android. Упрощает проектирование, связанное с созданием и обновлением пользовательских интерфейсов
+
+[**Accompanist**](https://google.github.io/accompanist)  
+Группа библиотек, целью которых является дополнение Jetpack Compose функциями, которые обычно требуются разработчикам, но пока недоступны
 
 
 
 # Hilt
+
 [Dagger GitHub](https://github.com/google/dagger)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
 
@@ -67,7 +63,7 @@
 | View annotated with @WithFragmentBindings | ViewWithFragmentComponent | @ViewScoped |
 | Service | ServiceComponent | @ServiceScoped |
 
-**Плюсы Dagger**  
+**Features**  
 Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает
 
 **Отложенная инициализация**  
@@ -90,10 +86,8 @@ dependency.get()
 
 
 # LiveData
-[LiveData](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
-[LiveData Overview](https://d.android.com/topic/libraries/architecture/livedata)
 
-**LiveData**  
+[**LiveData**](https://d.android.com/reference/android/arch/lifecycle/LiveData)  
 Класс, который хранит данные и реализует паттерн Observable. LiveData учитывает жизненный цикл компонентов Android
 
 **MediatorLiveData**  
@@ -130,16 +124,11 @@ dependency.get()
 
 
 
-# Navigation
-[Navigation](https://d.android.com/jetpack/androidx/releases/navigation)  
-[Get started with the Navigation component](https://d.android.com/guide/navigation/navigation-getting-started)  
-[Navigation Component](https://d.android.com/guide/navigation)  
-[Navigation best practices for multi-module projects](https://d.android.com/guide/navigation/navigation-multi-module) 
+# [**Navigation**](https://d.android.com/guide/navigation)
 
 
 
-# Paging
-[Paging 3 library overview](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
+# [**Paging**](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
 
 > Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
 > viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview.
@@ -147,9 +136,6 @@ dependency.get()
 
 
 # Room
-[Room](https://developer.android.com/jetpack/androidx/releases/room)  
-[Save data in a local database using Room](https://d.android.com/training/data-storage/room)  
-[Habr: Используем join в SQLite-запросах Room для android](https://habr.com/ru/post/570400)
 
 **Room**  
 Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
@@ -163,16 +149,9 @@ Room реализует уровень абстракции над базой д
 |INTEGER|val it: Int, val it: Long, val it: Boolean|
 |REAL|val it: Double, val it: Float|
 
-### Migration
-[AutoMigration](https://d.android.com/reference/androidx/room/AutoMigration)  
-[Medium Room auto-migrations](https://medium.com/androiddevelopers/room-auto-migrations-d5370b0ca6eb)
-
 
 
 # ViewModel
-
-[ViewModel](https://d.android.com/reference/androidx/lifecycle/ViewModel)  
-[ViewModel Overview](https://d.android.com/topic/libraries/architecture/viewmodel)
 
 **ViewModel**  
 Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации
@@ -195,6 +174,7 @@ FragmentActivity наследуется от класса ComponentActivity, к�
 
 
 # View Binding
+
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
 [ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
 
