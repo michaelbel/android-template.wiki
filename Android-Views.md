@@ -5,13 +5,10 @@
 
 # View
 
-[Optimizing Layout Hierarchies](https://d.android.com/training/improving-layouts/optimizing-layout)  
-[Custom View Components](https://d.android.com/guide/topics/ui/custom-components)  
 [Creating a View Class](https://d.android.com/training/custom-views/create-view)
 [View](https://d.android.com/reference/android/view/View)  
 [ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
 [View Binding](https://d.android.com/topic/libraries/view-binding)
-[The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)  
 
 **Для чего нужен метод View.forceLayout()?**  
 При вызове метода requestLayout() на ViewGroup, новое измерение дочерних view не гарантируется. Вместо этого используются закэшированные значения. Метод View.forceLayout() инвалидирует закэшированные размеры view, чем провоцирует измерение, при вызове requestLayout() на родительском ViewGroup. forceLayout() не вызывает requestLayout() на view, или ее родителях. Этот метод используется только в связке с requestLayout()
