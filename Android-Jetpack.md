@@ -3,7 +3,9 @@
 
 
 
-# [**Compose**](https://d.android.com/jetpack/compose)  
+# Compose
+
+[**Compose**](https://d.android.com/jetpack/compose)  
 Cовременный декларативный набор инструментов для создания пользовательского интерфейса Android. Упрощает проектирование, связанное с созданием и обновлением пользовательских интерфейсов
 
 [**Accompanist**](https://google.github.io/accompanist)  
@@ -13,7 +15,6 @@ Cовременный декларативный набор инструмент
 
 # Hilt
 
-[Dagger GitHub](https://github.com/google/dagger)  
 [Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
 
 **@HiltAndroidApp**  
@@ -176,7 +177,6 @@ FragmentActivity наследуется от класса ComponentActivity, к�
 # View Binding
 
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
-[ViewBindingPropertyDelegate](https://github.com/androidbroadcast/ViewBindingPropertyDelegate)
 
 **Activity**
 ```Kotlin
