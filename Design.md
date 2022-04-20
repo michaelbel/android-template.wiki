@@ -1,7 +1,3 @@
-[IconKitchen app icon generator](https://icon.kitchen)  
-[Awesome Design](https://github.com/gztchan/awesome-design)  
-[Awesome Android UI](https://github.com/wasabeef/awesome-android-ui)
-
 **Что такое плотность экрана?**  
 [Плотность экрана](https://d.android.com/guide/practices/screens_support#density) – это характеристика устройства, которая отражает количество пикселей на физической площади экрана. В Андроиде для обозначения плотности экрана используется сокращение DPI (dots per inch). Приложения под Андроид должны быть сверстаны так, чтобы размеры элементов выглядели одинаково на экранах с разной плотностью. Поэтому вместо px используется измерение dp (density-independent pixels) для указания размеров View и sp (scalable pixels) для размера текста. Также существуют ресурсные квалификаторы, которые характеризуют плотность экрана: -ldpi, -mdpi, -hdpi, -xhdpi, и т.д.
 
