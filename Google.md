@@ -1,9 +1,6 @@
 [Gson](https://github.com/google/gson)  
 [Protocol Buffers](https://github.com/protocolbuffers/protobuf)  
 [Kotlin Symbol Processing API](https://github.com/google/ksp)  
-[Accompanist](https://github.com/google/accompanist)  
-
-# AdMob
 
 
 
@@ -15,10 +12,7 @@
 
 [ExoPlayer Site](https://exoplayer.dev)  
 [ExoPlayer Guide](https://developer.android.com/guide/topics/media/exoplayer)  
-[ExoPlayer Release Notes](https://github.com/google/ExoPlayer/blob/release-v2/RELEASENOTES.md)  
 [Media streaming with ExoPlayer](https://developer.android.com/codelabs/exoplayer-intro)  
-[Medium Blog](https://medium.com/google-exoplayer)  
-[Habr Live Stream on mobile platforms](https://habr.com/ru/company/odnoklassniki/blog/467669)
 
 
 
@@ -29,9 +23,6 @@
 [Habr: Android purchases](https://habr.com/ru/company/adapty/blog/576164)
 
 
-
-# In-App Review
-[Google Play In-App Review API](https://d.android.com/guide/playcore/in-app-review)
 
 
 
@@ -49,9 +40,3 @@
 [Material Design for Android](https://d.android.com/guide/topics/ui/look-and-feel)  
 [Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)  
 [Responsive layouts for large screen development](https://d.android.com/large-screens)
-
-
-
-# MLKit
-[Machine learning for mobile developers](https://developers.google.com/ml-kit)  
-[ML Kit Overview](https://developers.google.com/ml-kit/guides)
