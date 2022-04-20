@@ -13,5 +13,4 @@
 [Java](https://github.com/michaelbel/android-app-template/wiki/Java) • 
 [Kotlin](https://github.com/michaelbel/android-app-template/wiki/Kotlin) • 
 [Kotlin Coroutines](https://github.com/michaelbel/android-app-template/wiki/Kotlin-Coroutines) • 
-[Kotlin Gradle DSL](https://github.com/michaelbel/android-app-template/wiki/Kotlin-Gradle-DSL) • 
 [RxJava](https://github.com/michaelbel/android-app-template/wiki/RxJava)
