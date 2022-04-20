@@ -1,5 +1,3 @@
-[Migrate your build configuration from Groovy to KTS ](https://d.android.com/studio/build/migrate-to-kts)
-
 **Git commits count**  
 ```kotlin
 val gitVersion: Int by lazy {
