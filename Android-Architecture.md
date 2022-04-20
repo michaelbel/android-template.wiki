@@ -1,9 +1,4 @@
 [Guide to app architecture](https://developer.android.com/jetpack/guide)  
-[GitHub Android Architecture Book](https://github.com/AndroidArchitecture/AndroidArchitectureBook)  
-[Habr Многомодульность в Android с точки зрения архитектуры](https://habr.com/ru/company/kaspersky/blog/422555)  
-[Java Design Patterns](https://github.com/iluwatar/java-design-patterns)  
-[Kotlin Design Patterns](https://github.com/dbacinski/Design-Patterns-In-Kotlin)  
-[Design Patterns in Android with Kotlin](https://medium.com/@bhakadepatil/design-patterns-in-android-with-kotlin-a64484665eeb)  
 
 **What is Android?**  
 Android is an open-source operating system used on mobile devices, including smartphones and tablets. Android applications run on their processes and instances of Dalvik Virtual Machine(DVM) or Android Runtime(ART)
