@@ -38,18 +38,11 @@ defaultConfig {
 
 
 
-# App Links
-
-[Handling Android App Links](https://d.android.com/training/app-links)
-
-
-
 # Intent
 
 [Intent](https://developer.android.com/reference/android/content/Intent)  
 [Intents and Intent Filters](https://d.android.com/guide/components/intents-filters)  
 [PendingIntent](https://d.android.com/reference/android/app/PendingIntent)  
-[Habr: Все о PendingIntents](https://habr.com/ru/company/otus/blog/560492)
 
 **Intent**  
 Абстрактное описание выполняемой операции
@@ -130,7 +123,6 @@ extras – объект Bundle, который содержит дополнит
 # Activity
 
 [Activity](https://d.android.com/reference/android/app/Activity)  
-[OnBackPressedDispatcher](https://d.android.com/reference/androidx/activity/OnBackPressedDispatcher)  
 [Activity Manifest Attributes](https://d.android.com/guide/topics/manifest/activity-element)
 
 |Lifecycle Method|Summary|
@@ -318,16 +310,16 @@ addOnBackStackChangeListener -
 # Sensor
 
 [**Sensor**](https://d.android.com/reference/android/hardware/Sensor)  
-Предоставляет методы для определения возможностей, которые доступны конкретному датчику.
+Предоставляет методы для определения возможностей, которые доступны конкретному датчику
 
 [**SensorManager**](https://d.android.com/reference/android/hardware/SensorManager)  
-Предоставляет методы регистрации активности с датчиков и их калибровки.
+Предоставляет методы регистрации активности с датчиков и их калибровки
 
 [**SensorEvent**](https://d.android.com/reference/android/hardware/SensorEvent)  
-Предоставляет необработанные данные датчика, включая информацию о точности.
+Предоставляет необработанные данные датчика, включая информацию о точности
 
 [**SensorEventListener**](https://d.android.com/reference/android/hardware/SensorEventListener)  
-Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика.
+Интерфейс, который определяет методы обратного вызова, которые будут получать уведомления о событиях датчика
 
 
 
@@ -387,25 +379,6 @@ Spannable – это интерфейс, характеризующий текс
 
 **Compound Drawable**  
 Это drawable, который можно добавить в TextView. Эффективнее, чем использовать LinearLayout
-
-
-
-# Media
-
-[Managing Audio Focus](https://d.android.com/guide/topics/media-apps/audio-focus)
-
-
-
-# ANRs
-
-[ANRs](https://d.android.com/topic/performance/vitals/anr)  
-
-Application Not Responding – это системный диалог, который показывается пользователю, когда андроид-приложение зависает. Система показывает ANR-диалог если:
-1: Не поступает ответа на UI-событие, например нажатие на экран, в течение 5 секунд;  
-2: BroadcastReceiver не завершил свое выполнение в течение 10 секунд.  
-
-Частая причина возникновения ANR – это выполнение I/O операций, таких как чтение и запись в базу данных, в UI потоке.
-Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в бэкграунд потоке.
 
 
 
