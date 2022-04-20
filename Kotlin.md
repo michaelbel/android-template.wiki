@@ -1,7 +1,3 @@
-[Android’s Kotlin-first approach](https://d.android.com/kotlin/first)  
-[Kotlin style guide](https://d.android.com/kotlin/style-guide)  
-[RedMadRobot Kotlin Style Guide](https://github.com/RedMadRobot/kotlin-style-guide)
-
 **Features**  
 Null safety, интерполяция строк ($), выведение типов (val number = 10), extensions, lambdas, data classes, inline classes, delegates
 
