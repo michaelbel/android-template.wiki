@@ -186,38 +186,45 @@ DEX файл – это результат компиляции кода Android
 
 # Lint
 
-[Improve your code with lint checks](https://d.android.com/studio/write/lint)  
-[Lint Issue Index](http://googlesamples.github.io/android-custom-lint-rules/checks/index.md)
+[**Lint**](https://d.android.com/studio/write/lint)  
+Инструмент сканирования кода
+```shell
+./gradlew lint
+```
 
 
 
 # Ktlint
 
-[Ktlint Github](https://github.com/pinterest/ktlint)
+[**Ktlint**](https://github.com/pinterest/ktlint)  
+Линтер Kotlin со встроенным средством форматирования
+```shell
+./gradlew ktlintCheck
+```
 
 
 
 # Detekt
 
-[Detekt GitHub](https://github.com/detekt/detekt)
+[**Detekt**](https://github.com/detekt/detekt)  
+Статический анализатор кода для Kotlin
 
-**`./gradlew detekt`**  
-Запустить анализ кода.
-
-**`./gradlew DetektGenerateConfig`**  
-Detekt легко настраивается в соответствии с требованиями вашей команды. Чтобы начать конфигурацию, сгенерируйте файл конфигурации, запустив команду. Созданный файл будет в <project-root>/config/detekt/detekt.yml.
+```shell
+./gradlew detekt // запустить
+./gradlew DetektGenerateConfig // сгенерировать файл конфигурации
+```
 
 
 
 # Spotless
 
-[Spotless GitHub](https://github.com/diffplug/spotless)
+[**Spotless**](https://github.com/diffplug/spotless)  
+Плагин для форматирования кода
 
-**`./gradlew spotlessCheck`**  
-Запускает проверки и выдает ошибку, если какая-то проверка не прошла.
-
-**`./gradlew spotlessApply`**  
-Запускает автоформатирование кода.
+```shell
+./gradlew spotlessCheck // запускает проверки и выдает ошибку, если какая-то проверка не прошла
+./gradlew spotlessApply // запускает автоформатирование кода
+```
 
 
 
@@ -239,14 +246,6 @@ Detekt легко настраивается в соответствии с тр
 Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
 
 **Получить текущий Build Type**  
-`def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"`
-
-**Git Commits Count**  
 ```groovy
-static def generateVersionCode() {
-    def result = "git rev-list HEAD --count".execute().text.trim() // unix
-    if (result.empty) result = "PowerShell -Command git rev-list HEAD --count".execute().text.trim() // windows
-    if (result.empty) throw new RuntimeException("Could not generate versioncode on this platform? Cmd output: ${result.text}")
-    return result.toInteger()
-}
+def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
 ```
