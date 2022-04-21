@@ -1,4 +1,5 @@
-## Codeowners
+# Codeowners
+
 .github/codeowners  
 ```yml
 * @michaelbel
@@ -6,7 +7,8 @@
 
 
 
-## Pull Request Template
+# Pull Request Template
+
 .github/pull_request_template
 ```yml
 **Task:**
@@ -16,7 +18,8 @@
 
 
 
-## Dependabot
+# Dependabot
+
 .github/dependabot.yml
 ```yml
 version: 2
@@ -35,7 +38,7 @@ updates:
 
 
 
-## GitHub Actions
+# GitHub Actions
 
 > Несколько Jobs запускаются параллельно
 
