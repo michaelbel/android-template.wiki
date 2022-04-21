@@ -3,7 +3,6 @@
 [Android Jetpack](https://github.com/michaelbel/android-app-template/wiki/Android-Jetpack) • 
 [Android Releases](https://github.com/michaelbel/android-app-template/wiki/Android-Releases) • 
 [Android SDK](https://github.com/michaelbel/android-app-template/wiki/Android-SDK) • 
-[Android Studio IDE & Build](https://github.com/michaelbel/android-app-template/wiki/Android-Studio-IDE-&-Build) • 
 [Android Views](https://github.com/michaelbel/android-app-template/wiki/Android-Views) • 
 [Design](https://github.com/michaelbel/android-app-template/wiki/Design) • 
 [Develop](https://github.com/michaelbel/android-app-template/wiki/Develop) • 
