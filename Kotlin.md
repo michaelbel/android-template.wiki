@@ -763,10 +763,6 @@ fun Float.dp() = this * resources.displayMetrics.dencity
 
 
 
-# Parcelable
-
-
-
 # Type-safe builders (DSL)
 
 Типобезопасные статически-типизированные билдеры 
