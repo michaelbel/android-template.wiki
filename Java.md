@@ -1,26 +1,3 @@
-**Abstraction**  
-Abstraction is the concept of object-oriented programming that “shows” only essential attributes and “hides” unnecessary information.
-
-**Inheritance**  
-It is a mechanism where you can derive a class from another class for a hierarchy of classes that share a set of attributes and methods.
-
-**Polymorphism**  
-Polymorphism is the method in an object-oriented programming language that performs different things as per the object’s class.
-
-**Interface**  
-An interface is a programming structure/syntax that allows the computer to enforce certain properties on an object (class).
-
-**static**  
-Static is a keyword is used to define the class member that can be used independently of any object of that class.
-
-**final**  
-The final keyword is used to declare, a constant variable, a method that can not be overridden, and a class that can not be inherited.
-
-**Singleton**  
-A singleton class is a class that can have only one object (an instance of the class) at a time.
-
-
-
 # Object Class
 
 В Java определен один специальный класс, называемый Object. Все остальные классы являются подклассами, производными от этого класса, даже если в объявлении это явно не указано. В классе Object определен ряд методов, которые доступны всем классам языка Java
@@ -122,10 +99,10 @@ ArrayList это список, реализованный на основе ма
 # Serialization
 
 **Serializable**  
-Стандартный интерфейс Java. Java будет автоматически сериализовать объекты, которые реализую этот интерфейс
+Стандартный интерфейс Java. Объекты, реализующие этот интерфейс автоматически сериализуются
 
 **transient**  
-Модификатор transient используется в процессе сериализации и десериализации объектов. Сериализация - сохранение состояния объекта в последовательность байт. Это модификатор, указываемый перед полем класса (подобно другим модификаторам, таким как public, final и т.д.) для обозначения того, что данное поле не должно быть сериализовано. Пример: объект user поле password, поля, которые вычисляются программно, на основе другой информации. Не нужно сериализовывать поля, которые не являются частью информации о состоянии объекта. Сюда можно включить и поля, добавленные для дебага или для выполнения какой то служебной функции, которые не несут информации о состоянии объекта
+Используется в процессе сериализации и десериализации объектов. Указывается перед полями класса, которые должны игнорироваться при сериализации
 
 
 
