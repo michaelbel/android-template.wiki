@@ -156,8 +156,44 @@ JNA (Java Native Access) – сторонняя open-source библиотека
 
 
 
-# Build Variants
-[Configure build variants](https://d.android.com/studio/build/build-variants)
+# Build Variants & Product Flavors
+
+[**Configure build variants**](https://d.android.com/studio/build/build-variants)  
+Настраиваемые варианты сборки, для создания разных версий приложения из одного проекта. Gradle использует определенный набор правил для объединения настроек, кода и ресурсов, настроенных в ваших типах сборки и вариантах продукта
+
+```kts
+buildTypes {
+    release {
+        isMinifyEnabled = true
+        proguardFiles(getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro")
+    }
+    debug {
+        applicationIdSuffix = ".debug"
+        isDebuggable = true
+    }
+    qa {
+        initWith(getByName("debug"))
+        manifestPlaceholders["hostName"] = "internal.example.com"
+        applicationIdSuffix = ".debugStaging"
+    }
+}
+```
+
+```kotlin
+flavorDimensions += "version"
+productFlavors {
+    demo {
+        dimension = "version"
+        applicationIdSuffix = ".demo"
+        versionNameSuffix = "-demo"
+    }
+    full {
+        dimension = "version"
+        applicationIdSuffix = ".full"
+        versionNameSuffix = "-full"
+    }
+}
+```
 
 
 
