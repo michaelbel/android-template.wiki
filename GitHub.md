@@ -1,12 +1,12 @@
-# GitFlow
-
-### Codeowners
+## Codeowners
 .github/codeowners  
 ```yml
 * @michaelbel
 ```
 
-### Pull Request Template
+
+
+## Pull Request Template
 .github/pull_request_template
 ```yml
 **Task:**
@@ -14,14 +14,22 @@
 **Screenshots:**
 ```
 
-### Issue Template
-[Configuring issue templates for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository). 
 
-### Sponsorships
 
-### Discussions
+## Issue Template
+[Configuring issue templates for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 
-### Dependabot
+
+
+## Sponsorships
+
+
+
+## Discussions
+
+
+
+## Dependabot
 .github/dependabot.yml
 ```yml
 version: 2
@@ -40,10 +48,11 @@ updates:
 
 
 
-# GitHub Actions
+## GitHub Actions
+
 > Несколько Jobs запускаются параллельно
 
-### Cancel Previews Runs
+**Cancel Previews Runs**  
 ```yml
 - name: Cancel Previous Runs
   uses: styfle/cancel-workflow-action@0.9.1
@@ -51,7 +60,7 @@ updates:
     access_token: ${{ github.token }}
 ```
 
-### Checkout Repo
+**Checkout Repo**  
 Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it.  
 fetch-depth - we need to checkout with tags and commit history
 ```yml
@@ -61,7 +70,7 @@ fetch-depth - we need to checkout with tags and commit history
     fetch-depth: 0
 ```
 
-### Setup JDK
+**Setup JDK**  
 ```yml
 - name: Setup JDK 11
   uses: actions/setup-java@v1
@@ -69,7 +78,7 @@ fetch-depth - we need to checkout with tags and commit history
     java-version: 1.11
 ```
 
-### Decode Keystore File
+**Decode Keystore File**  
 Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла подписи, если он есть или из `Secrets`, если сборка происходит удаленно. Перед этим необходимо создать переменные KEY_ALIAS, KEY_PASSWORD, KEY_STORE_PASSWORD и KEY_FILE в `Settings` — `Secrets`. [Закодировать](https://www.base64decode.org) файл .jks с помощью base64
 ```groovy
 def keystoreProperties = new Properties()
@@ -134,7 +143,7 @@ env:
   run: echo "KEYSTORE_FILE=${{steps.decode_keystore_file.outputs.filePath}}" >> $GITHUB_ENV
 ```
 
-### Expose Version Name
+**Expose Version Name**  
 ```yml
 - name: Expose Version Name
   uses: michpohl/android-expose-version-name-action@v1.0.0
@@ -144,61 +153,61 @@ env:
     expose-version-code: 'true'
 ```
 
-### Run Unit Tests
+**Run Unit Tests**  
 ```yml
 - name: Unit Tests
   run: ./gradlew testDebugUnitTest
 ```
 
-### Lint
+**Lint**  
 ```yml
 - name: Lint
   run: ./gradlew lint
 ```
 
-### Ktlint
+**Ktlint**  
 ```yml
 - name: Ktlint
   run: ./gradlew ktlintCheck
 ```
 
-### Detekt
+**Detekt**  
 ```yml
 - name: Detekt
   run: ./gradlew detekt
 ```
 
-### Spotless
+**Spotless**  
 ```yml
 - name: Spotless
   run: ./gradlew spotlessCheck
 ```
 
-### Build
+**Build**  
 ```yml
 - name: Build
   run: ./gradlew compileDebugKotlin
 ```
 
-### Build Debug Artifacts
+**Build Debug Artifacts**  
 ```yml
 - name: Build Debug Artifacts
   run: ./gradlew app:assembleDebug
 ```
 
-### Build Release Artifacts
+**Build Release Artifacts**  
 ```yml
 - name: Build Release Artifacts
   run: ./gradlew app:assembleRelease
 ```
 
-### Build Bundle Artifacts
+**Build Bundle Artifacts**  
 ```yml
 - name: Build Bundle Artifacts
   run: ./gradlew app:bundleRelease
 ```
 
-### Upload Artifacts to Outputs
+**Upload Artifacts to Outputs**  
 ```yml
 - name: Upload Artifacts to Outputs
   uses: actions/upload-artifact@v2
@@ -208,7 +217,7 @@ env:
       app/build/outputs/bundle
 ```
 
-### Create GitHub Release
+**Create GitHub Release**  
 ```yml
 - name: Create GitHub Release
   uses: softprops/action-gh-release@v1
@@ -222,7 +231,7 @@ env:
       app/build/outputs/bundle/**/*.aab
 ```
 
-### Distribute APK via Firebase AppDistribution
+**Distribute APK via Firebase AppDistribution**  
 ```yml
 - name: Distribute Artifacts via Firebase
   run: ./gradlew appDistributionUploadRelease
@@ -230,7 +239,7 @@ env:
     FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
 ```
 
-### Upload Bundle to Google Play Console
+**Upload Bundle to Google Play Console**  
 ```yml
 - name: Create Service Account JSON File
   run: echo '${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}' > service_account.json
@@ -244,7 +253,7 @@ env:
     track: internal
 ```
 
-### Get Commits since Last Release
+**Get Commits since Last Release**  
 ```yml
 - name: Get Commits since last Release
   id: changes
@@ -254,7 +263,7 @@ env:
     include-hashes: true
 ```
 
-### Push Telegram Message
+**Push Telegram Message**  
 ```yml
 - name: Push Telegram Message
   uses: appleboy/telegram-action@master
