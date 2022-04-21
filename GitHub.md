@@ -40,6 +40,8 @@ updates:
 
 # GitHub Actions
 
+.github/workflows/action.yml  
+
 > Несколько Jobs запускаются параллельно
 
 **Cancel Previews Runs**  
