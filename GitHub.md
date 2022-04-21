@@ -44,6 +44,12 @@ updates:
 
 **Cancel Previews Runs**  
 ```yml
+concurrency:
+  group: environment-${{ github.ref }}
+  cancel-in-progress: true
+```
+
+```yml
 - name: Cancel Previous Runs
   uses: styfle/cancel-workflow-action@0.9.1
   with:
