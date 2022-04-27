@@ -1,11 +1,11 @@
-**RemoteViews**  
-Класс RemoteViews описывает иерархию View, которая может отрисовываться в другом процессе. Например RemoteViews используются при создании виджета или кастомного лэйаута для нотификации. При создании объекта RemoteViews в конструктор передается id лэйаута и имя пакета, в котором этот лэйаут хранится. RemoteViews позволяет обрабатывать клик ивенты. Реализуется это не с помощью листенера, а через PendingIntent. Метод RemoteViews.setOnClickPendingIntent(viewId: Int, pendingIntent: PendingIntent) выставляет PendingIntent, который будет вызван при клике на view с соответствующим id
+[**RemoteViews**](https://d.android.com/reference/kotlin/android/widget/RemoteViews)  
+View, которая может отображаться в другом процессе. Поддерживает ограниченное количество виджетов. Используется для виджетов или уведомлений. Клики обрабатываются через PendingIntent
 
 
 
 # View
 
-[Creating a View Class](https://d.android.com/training/custom-views/create-view)
+[Creating a View Class](https://d.android.com/training/custom-views/create-view)  
 [View](https://d.android.com/reference/android/view/View)  
 [ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
 [View Binding](https://d.android.com/topic/libraries/view-binding)
