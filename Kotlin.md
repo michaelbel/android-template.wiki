@@ -1,6 +1,3 @@
-**Features**  
-Null safety, интерполяция строк ($), выведение типов (val number = 10), extensions, lambdas, data classes, inline classes, delegates
-
 **Null safety**  
 Cистема типов Kotlin различает ссылки на nullable и not null. Для безопасных вызовов в используются операторы `?.` и `?:` (элвис). Для утверждающего вызова оператор `!!`
 
