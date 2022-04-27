@@ -1,4 +1,9 @@
 [Guide to app architecture](https://developer.android.com/jetpack/guide)  
+[Gson](https://github.com/google/gson)  
+[Protocol Buffers](https://github.com/protocolbuffers/protobuf)  
+[Kotlin Symbol Processing API](https://github.com/google/ksp)
+
+
 
 **What is Android?**  
 Android is an open-source operating system used on mobile devices, including smartphones and tablets. Android applications run on their processes and instances of Dalvik Virtual Machine(DVM) or Android Runtime(ART)
@@ -285,3 +290,7 @@ DEX файл – это результат компиляции кода Android
 ```groovy
 def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
 ```
+
+
+
+# ExoPlayer
