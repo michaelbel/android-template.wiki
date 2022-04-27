@@ -99,9 +99,6 @@ RecyclerView - улучшенная замена ListView. В целом Recycle
 
 # Constraintlayout
 
-[Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)  
-[ConstraintLayout in Compose](https://d.android.com/jetpack/compose/layouts/constraintlayout)
-
 **Constraintlayout**  
 ViewGroup, которая позволяет гибко размещать и изменять размеры виджетов
 
