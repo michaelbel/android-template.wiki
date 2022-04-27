@@ -110,5 +110,5 @@ flow
 
 # CoordinatorLayout
 
-Позволяет контролировать взаимодействие дочерних View между собой. Одна из задач, которая решается с помощью CoordinatorLayout – скрыть ActionBar при скролле вниз и показать при скролле вверх. Для настройки поведения дочерних View используются Behaviors-атрибуты.
-Кроме существующих реализаций Behaviors, таких как AppBarLayout.ScrollingViewBehavior, можно создавать кастомные. Для этого необходимо создать наследника класса CoordinatorLayout.Behavior и указать полное имя класса в атрибуте app:layout_behavior
+[**CoordinatorLayout**](https://d.android.com/reference/androidx/coordinatorlayout/widget/CoordinatorLayout)  
+Сверхмощный FrameLayout. Предназначен для взаимодействия дочерних виджетов между собой, например: drawer layout, floatingactionbutton
