@@ -12,13 +12,6 @@
 
 
 
-# Material
-[Material Design for Android](https://d.android.com/guide/topics/ui/look-and-feel)  
-[Getting started with Material Components for Android](https://material.io/develop/android/docs/getting-started)  
-[Responsive layouts for large screen development](https://d.android.com/large-screens)
-
-Firebase
-
 # AppDestribution
 
 [Firebase AppDestribution Introduction](https://firebase.google.com/docs/app-distribution)  
