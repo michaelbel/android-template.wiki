@@ -102,9 +102,17 @@ RecyclerView - улучшенная замена ListView. В целом Recycle
 [Constraintlayout](https://d.android.com/jetpack/androidx/releases/constraintlayout)  
 [ConstraintLayout in Compose](https://d.android.com/jetpack/compose/layouts/constraintlayout)
 
-chains
-guideline
-flow
+**Constraintlayout**  
+ViewGroup, которая позволяет гибко размещать и изменять размеры виджетов
+
+[**Guideline**](https://d.android.com/reference/androidx/constraintlayout/widget/Guideline)  
+Вспомогательный класс, работающий внутри Constraintlayout. Виджеты могут использовать Guideline для позиционирования
+
+**Flow**  
+Позволяет размещать виджеты, на которые есть ссылки, горизонтально или вертикально, подобно цепочке
+
+**chain**  
+Группа виджетов, связанных друг с другом двунаправленными ограничениями
 
 
 
