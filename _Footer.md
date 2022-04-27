@@ -8,7 +8,6 @@
 [Develop](https://github.com/michaelbel/android-app-template/wiki/Develop) • 
 [Git](https://github.com/michaelbel/android-app-template/wiki/Git) • 
 [GitHub](https://github.com/michaelbel/android-app-template/wiki/GitHub) • 
-[Google](https://github.com/michaelbel/android-app-template/wiki/Google) • 
 [Java](https://github.com/michaelbel/android-app-template/wiki/Java) • 
 [Kotlin](https://github.com/michaelbel/android-app-template/wiki/Kotlin) • 
 [Kotlin Coroutines](https://github.com/michaelbel/android-app-template/wiki/Kotlin-Coroutines) • 
