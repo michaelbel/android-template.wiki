@@ -4,7 +4,7 @@
 [Everything you need to build on Android](https://d.android.com/studio/features)  
 [Google's Maven Repository](https://maven.google.com)  
 [LeetCode](https://leetcode.com/michaelbel)  
-[Wrap app screenshots](https://mockuphone.com)
+[Wrap app screenshots](https://mockuphone.com)  
 [Google Fonts](https://fonts.google.com/icons)
 
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
