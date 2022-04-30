@@ -65,6 +65,14 @@ Canvas имеет методы для рисования простых геом
 
 
 
+# TextView
+
+[**PrecomputedText**](https://d.android.com/reference/android/text/PrecomputedText)
+```kotlin
+```
+
+
+
 # RecyclerView
 
 [RecyclerView](https://d.android.com/reference/kotlin/androidx/recyclerview/widget/RecyclerView)  
