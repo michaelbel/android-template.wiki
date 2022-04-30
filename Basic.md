@@ -44,6 +44,10 @@
 
 
 
+# Modularization
+
+
+
 # SOLID
 
 [S.O.L.I.D Principles: The Kotlin Way](https://medium.com/the-android-caf%C3%A9/solid-principles-the-kotlin-way-ff717c0d60da)
