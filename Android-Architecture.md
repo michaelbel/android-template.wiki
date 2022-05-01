@@ -292,5 +292,29 @@ def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("
 ```
 
 
+# Reflection API
+
+```kotlin
+data class Person(
+    val name: String,
+    val age: Int
+)
+
+val person = Person(
+    name = "John",
+    age = 21
+)
+
+val clazz: Class<Person> = person.javaClass
+
+val field: Field = clazz.getDeclaredField("name")
+field.isAccessible = true
+
+println(field.get(person))
+println(field.type)
+println(field.declaringClass)
+```
+
+
 
 # ExoPlayer
