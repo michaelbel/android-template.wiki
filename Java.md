@@ -178,13 +178,6 @@ A thread, in the context of Java, is the path followed when executing a program.
 
 
 
-# Reflection API
-
-**Reflection**  
-Механизм исследования данных о программе во время ее выполнения
-
-
-
 # Generics
 wildcards
 
