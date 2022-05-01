@@ -125,14 +125,13 @@ extras – объект Bundle, который содержит дополнит
 [Activity](https://d.android.com/reference/android/app/Activity)  
 [Activity Manifest Attributes](https://d.android.com/guide/topics/manifest/activity-element)
 
-|Lifecycle Method|Summary|
-|:---|:---|
-|`onCreate()`|Вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView().|
-|`onStart()`|Activity отрисована и видна пользователю.|
-|`onResume()`|Вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем.|
-|`onPause()`|Метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity.|
-|`onStop()`|Метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю.|
-|`onDestroy()`|Метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой.|
+**Lifecycle**  
+`onCreate()` – вызывается только 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
+`onStart()` – activity отрисована и видна пользователю  
+`onResume()` – вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем  
+`onPause()` – метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity  
+`onStop()` – метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю  
+`onDestroy()` – метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой
 
 **Samples**  
 1: Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume().  
@@ -157,10 +156,6 @@ extras – объект Bundle, который содержит дополнит
 
 **Как прослушивать lifecycle коллбэки всех активити в приложении?**  
 Класс Application имеет метод registerActivityLifecycleCallbacks(), который принимают параметром интерфейс ActivityLifecycleCallbacks. Этот метод позволяет зарегистрировать коллбэк, который сообщает о вызове методов жизненного цикла всех активити в приложении. Эта функциональность бывает полезна, когда вам необходимо узнать о создании активити, принадлежащей сторонней библиотеки (нет возможности изменить код активити). Также registerActivityLifecycleCallbacks() можно использовать если вы разработчик библиотеки, в которой необходимо знать о создании активити в приложении. Для удаления коллбэка используется метод unregisterActivityLifecycleCallbacks().
-
-**What is requireActivity?**  
-requireActivity() a method that returns the non-null activity instance to fragment or throws an exception.
-If you are 100% sure that in your fragment’s lifecycle, activity is not null, use requireActivity() as it needs no !! notation inside code, otherwise put it inside try-catch block to avoid NullPointerException.
 
 **Как изменилось поведение onResume() и onPause() в Android 10?**  
 В Android 10 добавлена [поддержка foldables](https://d.android.com/guide/topics/ui/foldables) и девайсов с большим экраном. В связи с этим было изменено поведение коллбэков onResume() и onPause() в режиме multi-window. В Android 9 только активити, с которой взаимодействует пользователь, находилась в состоянии resumed, а все остальные активити на экране имели состояние paused. Начиная с Android 10, все видимые активити в режиме multi-window находятся в состоянии resumed. Это поведение называется [multi-resume](https://d.android.com/guide/topics/ui/foldables#multi-resume). Активити, с которой взаимодействует пользователь, называется topmost resumed. Для того, чтобы различать resumed и topmost resumed активити, в Android 10 добавлен коллбэк onTopResumedActivityChanged(isTopResumed: Boolean). Этот метод вызывается, когда активити получает или теряет состояние topmost.
@@ -231,9 +226,7 @@ Sticky broadcasts are used to communicate between applications. Users are not no
 
 # ContentProvider
 
-[ContentProvider](https://d.android.com/reference/android/content/ContentProvider)
-
-**ContentProvider**  
+[**ContentProvider**](https://d.android.com/reference/android/content/ContentProvider)  
 Управляет доступом к структурированному набору данных. Он инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - это стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе.
 
 **Что такое и для чего используется ContentProvider?**  
@@ -294,16 +287,17 @@ Tag в методе add() присваивается фрагменту. Fragmen
 |`onDestroy()`|Вызывается перед тем, как фрагмент будет уничтожен системой.|
 |`onDetach()`|Вызывается перед тем, как фрагмент будет отсоединен от активити.|
 
-**FragmentManager** —  
+**FragmentManager**  
+Класс, отвечающий за работу с фрагментами: добавление, удаление, замена, back stack
 
-|Method|Summary|
-|:---|:---|
-|`commit()`|Асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной.|
-|`commitNow()`|Синхронный метод.|
-|`commitAllowingStateLoss()`|Это метод commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно.|
+**commit()**  
+Асинхронный метод, транзакция добавляется в очередь главного потока и выполняется при первой возможности. Если вызвать executePendingTransactions() после метода commit(), то транзакция станет синхронной
 
-setRetainInstance - 
-addOnBackStackChangeListener - 
+**commitNow()**  
+Синхронный метод
+
+**commitAllowingStateLoss()**  
+Работает как commit() + мы говорим системе, что готовы к потере состояния и исключение бросать не нужно
 
 
 
@@ -326,22 +320,20 @@ addOnBackStackChangeListener -
 # SharedPreferences
 
 [**SharedPreferences**](https://d.android.com/reference/android/content/SharedPreferences)  
-Интерфейс для доступа и изменения данных и настроек
+Интерфейс для доступа к настройкам и их изменения
 
-**commit**  
+**commit()**  
 Синхронно записывает настройки в хранилище. Когда 2 редактора одновременно изменяют настройки, побеждает тот, который последним вызвал фиксацию
 
-**apply**  
-Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit () будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены
+**apply()**  
+Асинхронно записывает изменения на диск и не уведомляет об ошибках. Если другой редактор в этом SharedPreference выполняет commit(), в то время как apply() еще не завершен - commit() будет блокироваться до тех пор, пока все асинхронные фиксации не будут завершены
 
 
 
 # Notifications
 
-[Create and Manage Notification Channels](https://d.android.com/training/notify-user/channels)  
-
-**Что такое Notification Channel?**  
-Начиная с Android 8.0 (API v26) каждому уведомлению должен быть присвоен Notification Channel. Уведомления, которые создаются без Notification Channel, не отображаются пользователю. При создании объекта NotificationChannel необходимо указать id канала, имя и приоритет. Также можно задать настройки канала, такие как звук и вибрацию. Эти настройки применяются для всех уведомлений канала, но могут быть переопределены в самом уведомлении. Созданные каналы отображаются в системных сеттингах приложения. Пользователь может отключать нотификации для определенного канала, а также изменять настройки канала
+[**Notification Channel**](https://d.android.com/training/notify-user/channels)  
+Начиная с Android 8.0 (API level 26) для каждого уведомления необходимо указывать канал. Пользователь может управлять визуальным и звуковым поведением, которое будет применяться ко всем уведомлениям в канале. Например, разные каналы в приложении часы для будильников, таймеров, секундомеров
 
 
 
