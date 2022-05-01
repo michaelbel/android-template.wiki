@@ -5,13 +5,13 @@
 
 
 
-**What is Android?**  
+**Android**  
 Android is an open-source operating system used on mobile devices, including smartphones and tablets. Android applications run on their processes and instances of Dalvik Virtual Machine(DVM) or Android Runtime(ART)
 
-**What is Android Runtime?**  
+**ART**  
 Android Runtime (ART) is an application used as a runtime environment by the Android OS. As a result, it has replaced Dalvik, a discontinued process Virtual Machine (VM). ART translates the bytecode of an application into native instructions, which are carried out by the device's runtime environment
 
-**What is APK format?**  
+**APK**  
 APK stands for Android Application Package. It is the compressed file format that is used for distributing and installing application software and middleware onto Google's Android operating system
 
 **Explain the build process in Android?**  
