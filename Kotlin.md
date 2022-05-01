@@ -751,6 +751,8 @@ val compareTo: Boolean = counter1 > counter2
 
 # Context Receivers
 
+Обеспечивают поддержку нескольких получателей, вместо одного для extension functions
+
 ```kotlin
 fun Float.dp(view: View) = this * view.resources.displayMetrics.dencity
 
