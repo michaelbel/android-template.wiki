@@ -1,5 +1,9 @@
 [RxJava: Reactive Extensions for the JVM](https://github.com/ReactiveX/RxJava)
 
+# Disposable
+
+
+
 # Observable
 Представляет собой стрим объектов. Подписчики на Observable имеют коллбэки onNext(value), onComplete(), onError(throwable). onNext() может не вызываться, или вызываться произвольное количество раз. При завершении стрима вызывается onComplete() или onError()
 
