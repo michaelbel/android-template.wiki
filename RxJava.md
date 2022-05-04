@@ -52,6 +52,12 @@
 # UnicastSubject
 Работает также как ReplaySubject, но может иметь только одного подписчика. Все последующие подписчики получают onError() с IllegalStateException
 
+
+
+***
+
+
+
 **Какие виды стримов есть в RxJava?**  
 Observable, Single, Completable, Maybe, Flowable
 
