@@ -439,6 +439,14 @@ val people: ArraySet<String> = arraySetOf("Tom", "Sam", "Bob")
 
 # Concurrency
 
+[Thread Annotations](https://developer.android.com/studio/write/annotations#thread-annotations)  
+
+Thread safe (потокобезопасный) - может быть безопасно вызван из любого потока
+
+**Main Thread**  
+
+**Worker Thread**  
+
 **Message**  
 
 **MessageQueue**  
