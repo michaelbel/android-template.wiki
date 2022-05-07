@@ -199,6 +199,17 @@ TODO("do this") // Пример функции Nothing
 
 
 
+# Properties
+
+**get**  
+
+**set**  
+
+```kotlin
+```
+
+
+
 # Lambdas
 
 ```kotlin
