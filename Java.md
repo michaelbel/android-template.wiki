@@ -187,8 +187,19 @@ wildcards
 
 
 
-# Error & Exceptions
-Типы ссылок в Java и где используются?
+# Exceptions
+
+**throw**  
+Метод явного создания исключения
+```java
+throw new IllegalArgumentException();
+```
+
+**throws**  
+Указать все исключения, которые может сгенерировать метод
+```java
+public void someMethod() throws NullPointerException, IllegalArgumentException {}
+```
 
 
 
@@ -219,3 +230,7 @@ WeakReference<StringBuilder> weakBuilder = new WeakReference(builder);
 ```java
 WeakHashMap<Int, String> map = new WeakHashMap<Int, String>();
 ```
+
+
+
+**Java Dynamic Proxy**  
