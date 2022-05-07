@@ -201,6 +201,9 @@ throw new IllegalArgumentException();
 public void someMethod() throws NullPointerException, IllegalArgumentException {}
 ```
 
+**finalize()**  
+Метод класса Object, который вызывается перед удалением объекта из памяти (перед сборкой мусора). Его можно переопределить и в теле метода указать те действия, которые должны быть выполнены перед уничтожением объекта
+
 
 
 # Enum
