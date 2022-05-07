@@ -11,6 +11,8 @@ Cовременный декларативный набор инструмент
 [**Accompanist**](https://google.github.io/accompanist)  
 Группа библиотек, целью которых является дополнение Jetpack Compose функциями, которые обычно требуются разработчикам, но пока недоступны
 
+[**Immutable**](https://d.android.com/reference/kotlin/androidx/compose/runtime/Immutable)  
+
 
 
 # Hilt
@@ -129,13 +131,13 @@ dependency.get()
 
 # Navigation
 
-[**Navigation**](https://d.android.com/guide/navigation)
+[**Navigation**](https://d.android.com/guide/navigation)  
 
 
 
 # Paging
 
-[**Paging**](https://d.android.com/topic/libraries/architecture/paging/v3-overview)
+[**Paging**](https://d.android.com/topic/libraries/architecture/paging/v3-overview)  
 
 > Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
 > viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview.
@@ -145,7 +147,11 @@ dependency.get()
 # Room
 
 **Room**  
-Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях.
+Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях
+
+**@Entity**  
+
+**@Dao**  
 
 **Room Migration**  
 [Check Room Diff](https://hrankit.github.io/RoomSQLiteDifferenceFinder)  
@@ -161,7 +167,8 @@ Room реализует уровень абстракции над базой д
 # ViewModel
 
 **ViewModel**  
-Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации
+Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации.  
+Под капотом?
 
 **AndroidViewModel**  
 ViewModel с контекстом приложения
@@ -178,11 +185,13 @@ FragmentActivity наследуется от класса ComponentActivity, к�
 
 # WorkManager
 
+Под капотом?
+
 
 
 # View Binding
 
-[View Binding](https://d.android.com/topic/libraries/view-binding)  
+[**View Binding**](https://d.android.com/topic/libraries/view-binding)  
 
 **Activity**
 ```Kotlin
