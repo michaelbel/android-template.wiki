@@ -164,9 +164,14 @@ extras – объект Bundle, который содержит дополнит
 В Android 10 введены [ограничения](https://d.android.com/guide/components/activities/background-starts) на старт активити из бэкграунда. Эти ограничения уменьшают случаи прерывания UX без активного действия со стороны пользователя. Вместо старта активити из бэкграунда предлагается использовать нотификации. Этот способ взаимодействия дает пользователю больше контроля над тем, какие приложения и когда запускаются. В случае со стартом активити приложение с foreground-сервисом рассматривается как работающее в бэкграунде. Чтобы приложение считалось запущенным в foreground, оно должно иметь активити в состоянии started. Помимо этого правила, существует [ряд исключений](https://d.android.com/guide/components/activities/background-starts#exceptions).
 
 **Как запустить стек из нескольких активити?**  
-Для старта стека из нескольких активити используется класс [TaskStackBuilder](https://d.android.com/reference/android/app/TaskStackBuilder). После вызова метода startActivities() (см. картинку), стартует только activity3. Информация об activity1 и activity2 хранится в стеке. Когда пользователь нажимает «назад», или на activity3 вызывается метод finish(), создается и стартует activity2. Этот механизм полезен для реализации роутинга при запуске приложения через deep link.
-
-<img src="https://itsobes.ru/assets/AndroidSobes/149.jpg" width="400">
+Для старта стека из нескольких активити используется класс [TaskStackBuilder](https://d.android.com/reference/android/app/TaskStackBuilder). После вызова метода startActivities() (см. картинку), стартует только activity3. Информация об activity1 и activity2 хранится в стеке. Когда пользователь нажимает «назад», или на activity3 вызывается метод finish(), создается и стартует activity2. Этот механизм полезен для реализации роутинга при запуске приложения через deep link
+```kotlin
+val taskStackBuilder = TaskStackBuilder.create(context)
+    .addNextIntent(Intent(context, Activity1::class.java))
+    .addNextIntent(Intent(context, Activity2::class.java))
+    .addNextIntent(Intent(context, Activity3::class.java))
+taskStackBuilder.startActivities()
+```
 
 [**Где хранятся данные onSaveInstanceState()?**](https://itsobes.ru/AndroidSobes/gde-khraniatsia-dannye-onsaveinstancestate/)
 
@@ -224,7 +229,10 @@ Service по умолчанию работает в главном потоке,
 Sticky broadcasts are used to communicate between applications. Users are not notified of these broadcasts. In the Android OS, applications are usually treated as separate users. For example: When you call registerReceiver() for that action — even with a null BroadcastReceiver — you receive the Intent that was the last broadcast for that action. In this way, you can determine the battery state without necessarily registering all future changes in the state of the battery.
 
 **Какие ограничения на BroadcastReceiver были введены в Android 8.0?**  
-Если ресивер зарегистрирован в андроид манифесте, приложение запускается в фоне каждый раз при отправке соответствующего броадкаст события. При отправке популярных событий системы (например CONNECTIVITY_ACTION) одновременно стартует много приложений, подписанных на эти события, что в свою очередь приводит к интенсивному использованию батарейки. Ограничения на броадкасты начали вводить в Android 7, но в 8й версии они стали более строгими и общими. Ограничения касаются приложений с targetSdkVersion = 26. Неявные (implicit) броадкасты, зарегистрированные в андроид манифесте, больше не работают (кроме некоторых исключений). Неявный броадкаст – это тот, который предназначается не для конкретного приложения. Например ACTION_LOCALE_CHANGED – неявный броадкаст, т.к. отправляется при изменении языка в системных настройках и принимается всеми приложениями с интент фильтром, содержащим этот action. Ограничения не касаются Явных (explicit) броадкастов, даже если они зарегистрированы в андроид манифесте. Пример явного броадкаста: ACTION_MY_PACKAGE_REPLACED отправляется только тому приложению, которое было обновлено. Разрешается динамическая регистрация неявных броадкастов через context.registerReceiver(). Такая регистрация действует только пока запущен процесс приложения. Ограничения не действуют на неявные броадкасты, которые требуют signature permission. Начиная с Android 8, вместо прослушивания неявных броадкастов предлагается использовать JobScheduler.
+Если ресивер зарегистрирован в андроид манифесте, приложение запускается в фоне каждый раз при отправке соответствующего броадкаст события. При отправке популярных событий системы (например CONNECTIVITY_ACTION) одновременно стартует много приложений, подписанных на эти события, что в свою очередь приводит к интенсивному использованию батарейки. Ограничения на броадкасты начали вводить в Android 7, но в 8й версии они стали более строгими и общими. Ограничения касаются приложений с targetSdkVersion = 26. Неявные (implicit) броадкасты, зарегистрированные в андроид манифесте, больше не работают (кроме некоторых исключений). Неявный броадкаст – это тот, который предназначается не для конкретного приложения. Например ACTION_LOCALE_CHANGED – неявный броадкаст, т.к. отправляется при изменении языка в системных настройках и принимается всеми приложениями с интент фильтром, содержащим этот action. Ограничения не касаются Явных (explicit) броадкастов, даже если они зарегистрированы в андроид манифесте. Пример явного броадкаста: ACTION_MY_PACKAGE_REPLACED отправляется только тому приложению, которое было обновлено. Разрешается динамическая регистрация неявных броадкастов через context.registerReceiver(). Такая регистрация действует только пока запущен процесс приложения. Ограничения не действуют на неявные броадкасты, которые требуют signature permission. Начиная с Android 8, вместо прослушивания неявных броадкастов предлагается использовать JobScheduler
+
+```kotlin
+```
 
 
 
@@ -237,7 +245,10 @@ Sticky broadcasts are used to communicate between applications. Users are not no
 ContentProvider – один из четырех компонентов андроид приложения. ContentProvider используется для предоставления доступа к хранилищу данных приложения другим приложениям. ContentProvider прописывается в андроид манифесте, как элемент <provider>. Для доступа к данным контент провайдера используется класс ContentResolver. ContentResolver предоставляет CRUD API для доступа к хранилищу данных. ContentResolver определяет к какому провайдеру направить запрос. Выбранный ContentProvider обрабатывает запрос и возвращает данные обратно резолверу. ContentResolver передает результат пользователю, вызвавшему метод.
 
 **Примеры системных контент провайдеров?**  
-Два наиболее часто используемых системных контент провайдера: [провайдер календарей](https://d.android.com/guide/topics/providers/calendar-provider) и [провайдер контактов](https://d.android.com/guide/topics/providers/contacts-provider). Контент провайдер календарей предоставляет доступ к связанным с календарями таблицам, таким как Calendars, Events, Reminders. Полный список таблиц можно найти здесь. Для работы с контент провайдером календаря нужны пользовательские разрешения: READ_CALENDAR для чтения данных и WRITE_CALENDAR для изменения. Контент провайдер контактов предоставляет доступ к таблицам Contacts, Profile и другим. Для чтения и записи в провайдер контактов необходимы разрешения READ_CONTACTS и WRITE_CONTACTS соответственно. Для работы с Profile таблицей нужно дополнительно запросить разрешения android.permission.READ_PROFILE или android.permission.WRITE_PROFILE. Системные контент провайдеры используются для совместного доступа к данным пользователя между разными приложениями. Благодаря этому механизму пользователь может установить стороннее приложение-календарь и получить доступ к событиям, которые были созданы в стандартном календаре.
+Два наиболее часто используемых системных контент провайдера: [провайдер календарей](https://d.android.com/guide/topics/providers/calendar-provider) и [провайдер контактов](https://d.android.com/guide/topics/providers/contacts-provider). Контент провайдер календарей предоставляет доступ к связанным с календарями таблицам, таким как Calendars, Events, Reminders. Полный список таблиц можно найти здесь. Для работы с контент провайдером календаря нужны пользовательские разрешения: READ_CALENDAR для чтения данных и WRITE_CALENDAR для изменения. Контент провайдер контактов предоставляет доступ к таблицам Contacts, Profile и другим. Для чтения и записи в провайдер контактов необходимы разрешения READ_CONTACTS и WRITE_CONTACTS соответственно. Для работы с Profile таблицей нужно дополнительно запросить разрешения android.permission.READ_PROFILE или android.permission.WRITE_PROFILE. Системные контент провайдеры используются для совместного доступа к данным пользователя между разными приложениями. Благодаря этому механизму пользователь может установить стороннее приложение-календарь и получить доступ к событиям, которые были созданы в стандартном календаре
+
+```kotlin
+```
 
 
 
@@ -334,11 +345,14 @@ Tag в методе add() присваивается фрагменту. Fragmen
 [**Notification Channel**](https://d.android.com/training/notify-user/channels)  
 Начиная с Android 8.0 (API level 26) для каждого уведомления необходимо указывать канал. Пользователь может управлять визуальным и звуковым поведением, которое будет применяться ко всем уведомлениям в канале. Например, разные каналы в приложении часы для будильников, таймеров, секундомеров
 
+```kotlin
+```
+
 
 
 # Bundle
 
-[Bundle](https://d.android.com/reference/android/os/Bundle)
+[**Bundle**](https://d.android.com/reference/android/os/Bundle)  
 
 Указывать параметр capacity для лучшего перфоманса
 
@@ -349,8 +363,10 @@ Intent описывает операцию к исполнению. Интент
 
 
 # Animations
-[ValueAnimator](https://d.android.com/reference/android/animation/ValueAnimator)  
-[ObjectAnimator](https://d.android.com/reference/android/animation/ObjectAnimator)
+
+[**ValueAnimator**](https://d.android.com/reference/android/animation/ValueAnimator)  
+
+[**ObjectAnimator**](https://d.android.com/reference/android/animation/ObjectAnimator)  
 
 
 
@@ -374,8 +390,10 @@ Spannable – это интерфейс, характеризующий текс
 
 
 # Testing
-[Understanding Unit Tests for Android in 2021](https://proandroiddev.com/understanding-unit-tests-for-android-in-2021-71984f370240). 
-[Toast Testing](https://avito-tech.github.io/avito-android/test/Toast)
+
+**UnitTest**  
+
+**AndroidTest**  
 
 Проверка не включены ли тестовые зависимости в релизную сборку
 ```script
