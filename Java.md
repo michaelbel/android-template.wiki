@@ -162,6 +162,12 @@ final class Cat {
 
 # Concurrency
 
+**JVM Stacks**  
+
+**Heap**  
+
+**Method Area**  
+
 **Thread**  
 A thread, in the context of Java, is the path followed when executing a program. It is a sequence of nested executed statements or method calls that allow multiple activities within a single process.
 
