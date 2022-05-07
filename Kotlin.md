@@ -384,12 +384,6 @@ val people: LinkedHashMap<Int, String> = linkedMapOf(1 to "Tom", 2 to "Sam", 3 t
 val people: HashMap<Int, String> = hashMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
 ```
 
-**ArrayList**  
-
-**LinkedList**  
-
-**HashMap**  
-
 
 
 # Sequences
