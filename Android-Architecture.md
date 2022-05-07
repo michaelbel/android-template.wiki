@@ -2,6 +2,12 @@
 [Gson](https://github.com/google/gson)  
 [Protocol Buffers](https://github.com/protocolbuffers/protobuf)
 
+[Как собирается Android-приложение?](https://itsobes.ru/AndroidSobes/kak-sobiraetsia-android-prilozhenie)  
+[Какова структура Android-проекта?](https://itsobes.ru/AndroidSobes/kakova-struktura-android-proekta)  
+[Опишите архитектуру платформы Android](https://itsobes.ru/AndroidSobes/opishite-arhitekturu-platformy-android)  
+[**Что происходит, когда пользователь кликает на иконку приложения?**](https://itsobes.ru/AndroidSobes/chto-proiskhodit-kogda-polzovatel-klikaet-na-ikonku-prilozheniia)  
+[**Как система создает новый процесс и стартует приложение?**](https://itsobes.ru/AndroidSobes/kak-sistema-sozdaet-novyi-protsess-i-startuet-prilozhenie)
+
 
 
 **Android**  
@@ -10,84 +16,12 @@
 **ART**  
 Android Runtime (ART) is an application used as a runtime environment by the Android OS. As a result, it has replaced Dalvik, a discontinued process Virtual Machine (VM). ART translates the bytecode of an application into native instructions, which are carried out by the device's runtime environment
 
-**APK**  
-APK stands for Android Application Package. It is the compressed file format that is used for distributing and installing application software and middleware onto Google's Android operating system
+**jar**  
 
-**Explain the build process in Android?**  
-1: Compiling the resources folder using the Android Asset Packaging Tool (AAPT) is the first step. These are compiled into a single class file called R.java, which contains only constants.  
-2: The second step involves compiling the java source code into .class files using javac, which is then converted to Dalvik bytecode using the 'dx' tool inside the software development kit. Classes.ex is the final output file.  
-3: Lastly, the Android apkbuilder needs to take all the inputs and build the Android Packaging Key (APK) file.
-
-**Explain Android Architecture?**  
-Android architecture describes the different layers in the Android stack. You will find your operating system, middleware, and essential applications on this list. In an android architecture, each layer provides different services to its above-layer. Android stack includes four layers:  
-1: Android Applications  
-2: Android Framework  
-3: Libraries  
-4: Linux Kernel
-
-**Архитектуру платформы Android?**  
-Архитектура состоит из пяти слоев:  
-1: Ядро Linux. Сердце Android, в котором реализуется безопасность межпроцессного взаимодействия и низкоуровневая работа с памятью.  
-2: Hardware Abstraction Layer (HAL). Интерфейсы для работы с железом. Драйвер для USB, Bluetooth, программный интерфейс OpenGL. Уровень, который дает платформо-независимость Android.  
-3: Android Runtime и нативные библиотеки. То что выполняет пользовательский код: компиляторы, сборщик мусора, интерпретатор байткода.  
-4: Android Framework. Java API, через которое пользовательская программа взаимодействует с системой. Обеспечение жизненного цикла системных компонентов.  
-5: Android Applications. Непосредственно приложения, как пользовательские, так и системные (календарь, камера, и т.д.).
-
-**Структура APK-файла**  
-APK (Android Package) – это формат файла, который используется для распространения и установки мобильных приложений в операционной системе Android. APK представляет собой архив, который содержит следующие файлы:
-• Папка META-INF:  
-• MANIFEST.MF – манифест-файл, который содержит SHA-хэши всех файлов в APK-пакете;  
-• Сертификат приложения;  
-• Файлы с дополнительной метаинформацией.  
-• lib – папка, содержащая скомпилированный код платформенно-зависимых библиотек. lib содержит подкаталоги для соответствующих платформ: armeabi, armeabi-v7a, arm64-v8a, x86, x86_64, mips.  
-• res – папка, в которой лежат андроид-ресурсы в Binary XML формате.  
-• assets – папка, содержащая ассеты приложения.  
-• AndroidManifest.xml – манифест Андроид-приложения. Этот файл хранится в скомпилированном Binary XML формате.  
-• classes.dex – один или несколько файлов, которые представляют собой код приложения, скомпилированный в Dalvik-байткод.  
-• resources.arsc – файл, в котором хранится таблица маппинга id ресурсов в соответствующие файлы.  
-
-**Структура Android-проекта?**  
-В проекте обычно присутствуют следующие файлы и директории:
-
-• AndroidManifest.xml – определение компонентов и требуемых возможностей девайса для приложения.  
-• build.gradle – файлы конфигурации сборки для всего приложения и отдельных модулей.  
-• src – исходный код классов и ресурсы проекта.  
-• Файл .R – сгенерированный на этапе компиляции перечень всех ресурсов проекта.  
-• assets – файлы, которые должны попасть в .apk как есть, без изменений.  
-• res/drawable – директория для картинок (drawable-объектов).  
-• res/layout – директория для файлов которые определяют UI приложения.  
-• res/values – директория для различных XML-файлов с простыми ресурсами, такими как строки, цвета и числа.  
-• res/mipmap – иконки для launcher-а разных разрешений.  
-• res/menu – XML с определениями разных меню.  
-• res/font – шрифты.  
-• res/xml – XML файлы, доступные через Resources.getXML().  
-• res/raw – различные файлы, доступные в виде потоков данных через Resources.openRawResource().  
-• res/anim, res/animator – анимации.
+**aar**  
 
 **Разница между jar и aar?**  
 jar и aar являются расширениями файлов-архивов, которые содержат части программ и используются в качестве библиотек в Android-приложениях. JAR – Java Archive. Содержит файлы классов, java-ресурсы, зависимые библиотеки, и другие необходимые для приложения файлы. JAR может использоваться как в Android-приложении, так и в приложении на чистой Java. AAR – Android Archive. Так же как и JAR является zip-архивом, но может использоваться только в Android-приложении. AAR содержит скомпилированный исходный код в файле classes.jar, Android-ресурсы, AndroidManifest, и другие файлы, входящие в состав APK
-
-**Что происходит, когда пользователь кликает на иконку приложения?**  
-Иконки установленных на телефоне приложений отображаются приложением-лаунчером. Когда пользователь кликает на иконку приложения, лаунчер вызывает startActivity(), в который передается интент с main активити этого приложения. Вызов startActivity() делегируется в ActivityManagerService через [Binder IPC](https://habr.com/ru/post/176093). После этого ActivityManagerService:
-1: Получает информацию об активити методом PackageManager.resolveIntent();  
-2: Сохраняет информацию об активити в интент, чтобы не выполнять резолюшн в будущем;  
-3: Проверяет, имеет ли приложение-лаунчер достаточно прав, чтобы стартовать активити. Проверка выполняется в методе checkGrantUriPermissionLocked();  
-4: Проверяет, существует ли ProcessRecord для процесса приложения, которое нужно запустить. Если ProcessRecord null, то создается новый процесс для запуска main активити.
-
-**Как система создает новый процесс и стартует приложение?**  
-1: ActivityManagerService стартует новый процесс методом startProcessLocked().  
-2: Вызов startProcessLocked() делегируется в Process и далее делегируется в класс ZygoteProcess, который недоступен в публичном API.  
-3: Класс ZygoteProcess работает с процессом zygote через сокет соединение. Вызов ZygoteProcess.start() делегируется в startViaZygote(), в котором аргументы метода start() преобразуются в ArrayList<String> в виде флагов, подобных флагам командной строки, и их значений.  
-4: Далее список аргументов передается в метод zygoteSendArgsAndGetResult(). В этом методе осуществляется передача аргументов в процесс zygote и получение результата. Работа с сокетом происходит через класс ZygoteState, который хранит локальный сокет и input/output стримы.  
-5: Zygote форкает себя и вызывает ZygoteInit.main(), который находит статический метод main() приложения в классе ActivityThread и стартует его.  
-
-Статический метод main() – это входная точка любого Java-приложения. В приложениях под Android этот метод написан за нас и находится в классе ActivityThread. Метод ActivityThread.main() инициализирует ресурсы, необходимые для работы Android-приложения, и создает очередь сообщений главного потока. Для этого:  
-1: Вызывается статический метод Looper.prepareMainLooper(). Этот метод делегирует вызов в метод prepare() и сохраняет созданный Looper в статической переменной sMainLooper. Если при вызове prepareMainLooper() переменная sMainLooper не null, то бросается исключение  
-2: Создается объект ActivityThread. При этом на лупере главного потока создается объект Handler, который хранится как приватная переменная класса ActivityThread и реализует метод handleMessage(). Именно в этом методе обрабатываются сообщения системы, регулирующие жизненные циклы компонентов приложения  
-3: Вызывается метод Looper.loop(). На данном этапе создана очередь сообщений и связанный с ней handler. Можно сказать, что Java-приложение уже инициализировано, но еще не стартовало как Android-приложение, т.к. Application.onCreate() еще не вызван
-
-**Что такое flavor dimensions?**  
-В некоторых случаях нужно получить сборку, содержащую конфигурации из разных flavor. Для комбинации нескольких flavor в одном build-варианте используется атрибут flavorDimensions. Dimensions комбинируются между собой, например minApi21FreeRelease
 
 [**ANRs**](https://d.android.com/topic/performance/vitals/anr)  
 Application Not Responding – системный диалог, который показывается пользователю, когда приложение зависает. Система показывает ANR-диалог если: не поступает ответа на UI-событие, например нажатие на экран, в течение 5 секунд, broadcastReceiver не завершил свое выполнение в течение 10 секунд. Частая причина возникновения ANR – это выполнение IO-операций, таких как чтение и запись в базу данных в UI потоке.
@@ -98,22 +32,15 @@ Application Not Responding – системный диалог, который �
 
 
 
-# NDK
-
-**Android NDK** (Native Development Kit) – набор инструментов, которые помогают работать с кодом, написанным на языках C и C++. NDK предоставляет API для доступа к физическим компонентам девайса, таким как сенсоры. Кроме того NDK позволяет скомпилировать и включить в APK C/C++ код, используя Gradle. NDK часто используется в геймдеве для увеличения производительности и для ручного управления памятью. Для взаимодействия нативного и Java-кода используется JNI или JNA.
-
-**Как вызвать нативный код?**  
-Нативным (или машинным) кодом называется скомпилированный бинарный код. В него компилируется, например, код на C++. Java приложение может работать на любой платформе именно потому, что оно не компилируется в бинарник – вместо этого его байткод выполняется на виртуальной машине. Но порой нужно обратиться к готовой программе на другом языке, или воспользоваться специальными возможностями ОС. Если бинарный код поставляется в виде библиотеки (.dll в Windows, .so в Unix), у вас есть два варианта:  
-JNI (Java Native Interface) – стандартный фреймворк взаимодействия с бинарным кодом. С ним можно в Java исходнике объявить метод без тела, а реализацию брать из бинарного файла. Простой пример использования читайте на хабре.  
-JNA (Java Native Access) – сторонняя open-source библиотека, ставшая стандартом де-факто. Медленнее чем JNI, но гораздо проще в использовании. В отличие от JNI не требует кодогенерации и написания вспомогательной обвязки. Несколько примеров вызова из Java кода функций бинарных библиотек можно найти на википедии.  
-Когда нативный код исполняемый (.exe в Windows, файл с правом x в Unix), можно запустить его отдельным процессом, как было описано ранее. Но если вы разрабатываете этот бинарный код самостоятельно, то лучше сэкономить на создании отдельного процесса, и выбрать вариант сборки в библиотеку.
-
-
-
 # APK
 
 **Как уменьшить APK?**  
 Подключить к своему приложению `Proguard`. Избавиться от неиспользуемых ресурсов с помощью атрибута `shrinkResources`. Избавиться от ресурсов сторонних библиотек, которые не подходят под вашу локаль, с помощью атрибута `resConfigs`. Сконвертировать все картинки в формат webp или VectorDrawable
+
+**APK**  
+APK stands for Android Application Package. It is the compressed file format that is used for distributing and installing application software and middleware onto Google's Android operating system
+
+[Опишите структуру APK-файла](https://itsobes.ru/AndroidSobes/opishite-strukturu-apk-faila)
 
 
 
@@ -163,6 +90,18 @@ productFlavors {
 
 def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
 ```
+
+
+
+# NDK
+
+**Android NDK** (Native Development Kit) – набор инструментов, которые помогают работать с кодом, написанным на языках C и C++. NDK предоставляет API для доступа к физическим компонентам девайса, таким как сенсоры. Кроме того NDK позволяет скомпилировать и включить в APK C/C++ код, используя Gradle. NDK часто используется в геймдеве для увеличения производительности и для ручного управления памятью. Для взаимодействия нативного и Java-кода используется JNI или JNA.
+
+**Как вызвать нативный код?**  
+Нативным (или машинным) кодом называется скомпилированный бинарный код. В него компилируется, например, код на C++. Java приложение может работать на любой платформе именно потому, что оно не компилируется в бинарник – вместо этого его байткод выполняется на виртуальной машине. Но порой нужно обратиться к готовой программе на другом языке, или воспользоваться специальными возможностями ОС. Если бинарный код поставляется в виде библиотеки (.dll в Windows, .so в Unix), у вас есть два варианта:  
+JNI (Java Native Interface) – стандартный фреймворк взаимодействия с бинарным кодом. С ним можно в Java исходнике объявить метод без тела, а реализацию брать из бинарного файла. Простой пример использования читайте на хабре.  
+JNA (Java Native Access) – сторонняя open-source библиотека, ставшая стандартом де-факто. Медленнее чем JNI, но гораздо проще в использовании. В отличие от JNI не требует кодогенерации и написания вспомогательной обвязки. Несколько примеров вызова из Java кода функций бинарных библиотек можно найти на википедии.  
+Когда нативный код исполняемый (.exe в Windows, файл с правом x в Unix), можно запустить его отдельным процессом, как было описано ранее. Но если вы разрабатываете этот бинарный код самостоятельно, то лучше сэкономить на создании отдельного процесса, и выбрать вариант сборки в библиотеку
 
 
 
