@@ -1,7 +1,6 @@
 [Guide to app architecture](https://developer.android.com/jetpack/guide)  
 [Gson](https://github.com/google/gson)  
-[Protocol Buffers](https://github.com/protocolbuffers/protobuf)  
-[Kotlin Symbol Processing API](https://github.com/google/ksp)
+[Protocol Buffers](https://github.com/protocolbuffers/protobuf)
 
 
 
@@ -151,13 +150,6 @@ JNA (Java Native Access) – сторонняя open-source библиотека
 
 **Проверить новые версии зависимостей**  
 `File` - `Project Structure` — `Suggestions`
-
-
-
-# Gradle Plugin
-
-**Инкрементальная сборка**  
-Это сборка, которая позволяет избежать выполнения задач по сборке модулей, которые не изменились с момента предыдущей сборки.
 
 
 
