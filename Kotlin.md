@@ -299,10 +299,6 @@ Kotlin позволяет расширять класс путём добавл�
 ```kotlin
 val Int.toHexColor: String
     get() = String.format("#%06X", 0xFFFFFF and this)
-
-fun <T> lazyUnsafe(initializer: () -> T): Lazy<() -> T> {
-    return lazy(LazyThreadSafetyMode.NONE) { initializer }
-}
 ```
 
 
