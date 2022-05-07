@@ -271,11 +271,21 @@ DEX файл – это результат компиляции кода Android
 
 # Gradle
 
+**kapt**  
+Обработчики аннотаций поддерживаются с помощью плагина кампилятора kapt (замена annotationProcessor). Kapt использует компилятор Java для запуска обработчиков аннотаций
+
+**ksp**  
+Kotlin Symbol Processing - используется для легковесных подключаемых модулей. Работает до 2 раз быстрее kapt, не привязан к JVM, минимизирует время сборки
+
 **Java version**  
-`java -version`
+```shell
+java -version
+```
 
 **Получить SHA-1**  
-`./gradlew signinReport`
+```shell
+./gradlew signinReport
+```
 
 **No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
 Отключить offline mode и выполнить команду rebuild
@@ -290,6 +300,7 @@ DEX файл – это результат компиляции кода Android
 ```groovy
 def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
 ```
+
 
 
 # Reflection API
