@@ -189,6 +189,12 @@ wildcards
 
 # Exceptions
 
+**Checked Exceptions**  
+Проверенные (логические) исключения - ошибки при вызове стороннего API, когда мы можем повторить вызов, отменить его или обработать через try-catch. Такие исключения могут быть проверены во время компиляции: ClassNotFoundException, IOException, SQLException
+
+**Unchecked Exceptions**  
+Непроверенные исключения (runtime exceptions) - являются ошибками программирования и обычно не должны специально обрабатываться: NullPointerException, ArrayIndexOutOfBoundsException, ClassCastException
+
 **throw**  
 Метод явного создания исключения
 ```java
