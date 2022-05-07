@@ -1,9 +1,6 @@
 **Null safety**  
 Cистема типов Kotlin различает ссылки на nullable и not null. Для безопасных вызовов в используются операторы `?.` и `?:` (элвис). Для утверждающего вызова оператор `!!`
 
-**What is the difference between val and var?**  
-var — изменяемая переменная, val — постоянная переменная, которая может быть инициарована только 1 раз
-
 **What is the difference between val and const val?**  
 Оба представляют неизменяемые значения, доступные только для чтения и действующие как final в Java. Переменные val используются для объявления значений времени выполнения (run time), а const val для объявления значений времени компеляции (compile time). Const должен использоваться только с примитивными типами данных, а не для функций и конструкторов
 
@@ -20,23 +17,8 @@ val anotherNumber = Integer(1)
 number == anotherNumber // true (structural equality)  
 number === anotherNumber // false (referential equality)
 
-**How to check if lateinit property is initialized or not?**  
-С помощью метода isInitialized(). Пример: kotlin this::variableName.isInitialized
-
 **When to use lateinit and lazy keywords in kotlin?**  
 Lateinit используется с изменяемыми переменными, а lazy — с неизменяемыми. Lazy инициализирует переменную только тогда, когда это впервые необходимо. Есть определенные классы, инициализация объектов которых очень сложна и занимает так много времени, что приводит к задержке всего процесса создания класса
-
-**What is difference between companion object and object?**  
-Companion object инициализируется при загрузке класса. Объект по умолчанию инициализируется лениво — при первом обращении
-
-**Why kotlin classes are final by default?**  
-Если бы классы были открыты по умолчанию и мы бы забыли пометить класс как final могли бы возникнуть проблемы. Если мы не пометим класс как open и попытаемся расширить его — компилятор нас уведомит об ошибке
-
-**How to create a singleton in Kotlin?**  
-Just use object
-
-**What are advantages to when over switch in kotlin?**  
-Он более лаконичный и мощный, чем традиционный switch. When может использоваться как выражение или как утверждение
 
 **What are primary and secondary constructors in Kotlin?**  
 Primary constructor инициализируется в заголовке класса, идет после имени класса с использованием ключевого слова constructor. Параметры в основном конструкторе необязательны. Первичный конструктор не может содержать никакого кода, код инициализации может быть помещен в отдельный блок инициализатора с префиксом ключевого слова init. Secondary constructor - котлин может иметь один или несколько вторичных конструкторов. Вторичные конструкторы позволяют инициализировать переменные, а также предоставляют некоторую логику классу. Они начинаются с ключевого слова constructor
@@ -44,11 +26,21 @@ Primary constructor инициализируется в заголовке кл�
 **What are Higher Order Functions?**  
 Функция высшего порядка - это функция, которая принимает функции как параметры или возвращает функцию
 
+**val**  
+Постоянная переменная, которая может быть инициализирована 1 раз. Аналог final в Java
+
+**var**  
+Мутабельная переменная
+
+**const**  
+
 **varargs**  
 We can pass n number of parameters to a vararg variable of the defined data type or even of a generic type
 
 **init**  
 Это обычная inline-функция, которая обрабатывается до вызова конструктора класса
+
+**lateinit**  
 
 **object**  
 Singleton, который инициализируется один раз при первом обращении
