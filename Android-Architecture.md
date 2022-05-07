@@ -5,7 +5,7 @@
 
 
 **Android**  
-Android is an open-source operating system used on mobile devices, including smartphones and tablets. Android applications run on their processes and instances of Dalvik Virtual Machine(DVM) or Android Runtime(ART)
+ОС для смартфонов, планшетов, носимой электроники и бытовых устройств с открытым исходным кодом, основанная на ядре Linux. Android использует собственную реализацию виртуальной машины Java - ART (Android Runtime) и позволяет запускать Java-приложения, управляющие устройством через разработанные Google библиотеки
 
 **ART**  
 Android Runtime (ART) is an application used as a runtime environment by the Android OS. As a result, it has replaced Dalvik, a discontinued process Virtual Machine (VM). ART translates the bytecode of an application into native instructions, which are carried out by the device's runtime environment
@@ -89,35 +89,12 @@ jar и aar являются расширениями файлов-архивов
 **Что такое flavor dimensions?**  
 В некоторых случаях нужно получить сборку, содержащую конфигурации из разных flavor. Для комбинации нескольких flavor в одном build-варианте используется атрибут flavorDimensions. Dimensions комбинируются между собой, например minApi21FreeRelease
 
-**Как фильтровать build-варианты?**  
-При комбинации flavors и build-типов может создаваться много build-вариантов. Для фильтрации build-вариантов используется блок конфигурации variantFilter. variantFilter позволяет проитерироваться по возможным build-вариантам, проверить имена flavors и build-типа для каждого варианта и проигнорировать неиспользуемые build-варианты с помощью метода setIgnore(true)
+[**ANRs**](https://d.android.com/topic/performance/vitals/anr)  
+Application Not Responding – системный диалог, который показывается пользователю, когда приложение зависает. Система показывает ANR-диалог если: не поступает ответа на UI-событие, например нажатие на экран, в течение 5 секунд, broadcastReceiver не завершил свое выполнение в течение 10 секунд. Частая причина возникновения ANR – это выполнение IO-операций, таких как чтение и запись в базу данных в UI потоке.
+Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в background-потоке
 
-
-
-# ANRs
-
-[ANRs](https://d.android.com/topic/performance/vitals/anr)
-
-Application Not Responding – это системный диалог, который показывается пользователю, когда андроид-приложение зависает. Система показывает ANR-диалог если:
-1: Не поступает ответа на UI-событие, например нажатие на экран, в течение 5 секунд;  
-2: BroadcastReceiver не завершил свое выполнение в течение 10 секунд.  
-
-Частая причина возникновения ANR – это выполнение I/O операций, таких как чтение и запись в базу данных, в UI потоке.
-Для избежания ANR следует выполнять любые потенциально длительные операции асинхронно в бэкграунд потоке
-
-
-
-# AIDL
-
-[Android Interface Definition Language (AIDL)](https://d.android.com/guide/components/aidl)  
-
-**AIDL**  
+[**Android Interface Definition Language (AIDL)**](https://d.android.com/guide/components/aidl)  
 Язык, который используется для межпроцессного взаимодействия в Андроиде. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов, реализующих Parcelable и Serializable
-
-**Explain the Android Interface Definition Language?**  
-Android Interface Definition Language allows communication between the client and service. For the communication between processes, the data is divided into small portions that are easily recognized by Android
-
-[Configure your build](https://d.android.com/studio/build)
 
 
 
@@ -133,12 +110,6 @@ JNA (Java Native Access) – сторонняя open-source библиотека
 
 
 
-# AppBundle
-
-**App Bundle** – это формат архива, который используется для загрузки скомпилированного кода и ресурсов приложения в Google Play. Файл App Bundle имеет расширение .aab, но по сути является zip-архивом, также как .apk и .aar. По своей структуре .aab-пакет похож на .apk-файл. App Bundle содержит dex-файлы, ресурсы и ассеты приложения. App Bundle используется для сборки .apk-файлов, оптимизированных под конкретные конфигурации устройств. Если в Play Store загрузить приложение в виде .apk-файла, то этот файл будет доставляться всем пользователям, кто скачивает приложение. Каждый пользователь получит приложение с картинками для всех плотностей экрана, строками для всех языков, и т.д. Если же опубликовать приложение в виде .aab-файла, то Play Store использует загруженный App Bundle для создания нескольких .apk-файлов. Каждый .apk-файл будет отвечать конкретной конфигурации устройства. При установке приложения пользователь получит только те ресурсы, которые необходимы для корректной работы на его устройстве.
-
-
-
 # APK
 
 **Как уменьшить APK?**  
@@ -146,10 +117,9 @@ JNA (Java Native Access) – сторонняя open-source библиотека
 
 
 
-# Studio
+# AppBundle
 
-**Проверить новые версии зависимостей**  
-`File` - `Project Structure` — `Suggestions`
+**App Bundle** – это формат архива, который используется для загрузки скомпилированного кода и ресурсов приложения в Google Play. Файл App Bundle имеет расширение .aab, но по сути является zip-архивом, также как .apk и .aar. По своей структуре .aab-пакет похож на .apk-файл. App Bundle содержит dex-файлы, ресурсы и ассеты приложения. App Bundle используется для сборки .apk-файлов, оптимизированных под конкретные конфигурации устройств. Если в Play Store загрузить приложение в виде .apk-файла, то этот файл будет доставляться всем пользователям, кто скачивает приложение. Каждый пользователь получит приложение с картинками для всех плотностей экрана, строками для всех языков, и т.д. Если же опубликовать приложение в виде .aab-файла, то Play Store использует загруженный App Bundle для создания нескольких .apk-файлов. Каждый .apk-файл будет отвечать конкретной конфигурации устройства. При установке приложения пользователь получит только те ресурсы, которые необходимы для корректной работы на его устройстве
 
 
 
@@ -176,7 +146,7 @@ buildTypes {
 }
 ```
 
-```kotlin
+```groovy
 flavorDimensions += "version"
 productFlavors {
     demo {
@@ -190,6 +160,8 @@ productFlavors {
         versionNameSuffix = "-full"
     }
 }
+
+def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
 ```
 
 
@@ -197,6 +169,7 @@ productFlavors {
 # ProGuard
 
 [Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)  
+
 Proguard — инструмент оптимизации и обфускации (запутывание) Java кода. Proguard удаляет неиспользуемые классы и методы из уже скомпилированного приложения. Это позволяло решать проблему 64К методов до появления MultiDex. Java- и Dalvik-байткод легко декомпилировать. Для серверного Java-приложения это не проблема, а вот к байткоду приложения под Android доступ имеет любой пользователь.
 Proguard обфусцирует код, что усложняет задачу декомпиляции. Этот инструмент обрабатывает уже скомпилированный Java код, так что он должен работать с любым JVM языком. Точнее сказать, сам язык для Proguard безразличен, важен только байткод. Все манипуляции Proguard-а с байткодом можно разделить на 3 основных категории: Code shrinking, Optimisation и Obfuscation.
 * Code shrinking — Да, довольно странная затея писать код, а потом его удалять, но это реальность Android-разработки. Речь, конечно, не о собственноручно написанном коде (хотя и такое бывает), а о тоннах мертвого груза, который приносят библиотеки всех сортов. Guava, Apache Commons, Google Play Services и другие ребята могут раздуть размер apk файла с 500кб до пары десятков мегабайт. Порой это заходит так далеко, что программа не может скомпилироваться из-за превышения Dalvik methods limit. Proguard поможет удалить весь неиспользуемый код и сократить размер приложения обратно до нескольких мегабайт.
@@ -213,7 +186,52 @@ Dalvik – это виртуальная машина, которая испол
 DEX файл – это результат компиляции кода Android-приложения. DEX расшифровывается как Dalvik Executable, но несмотря на это используется и на устройствах со средой исполнения ART. В Java-программах каждый .java файл компилируется в отдельный .class файл. DEX аналогичен файлам .class, но содержит байткод всего приложения (или части приложения в случае Multidex), а не одного класса.
 
 **Проблема 64k методов**  
-Это ограничение на количество методов в одном .dex-файле. Максимальное количество методов в .dex-файле равно 65536. На ранних версиях Андроида приложение могло иметь только один .dex-файл. Проблема 64К ограничивала количество методов в приложении. Один класс в Java может иметь максимум 64К методов. В Андроиде .dex-файл сделан по образу .class и поэтому наследует это ограничение. Причина ограничения в том, что под индексы ссылок на методы в java- и dalvik-байткоде выделено 16 бит. Т.е. максимальное число 2^16 = 65536. На ранних версиях Андроида единственным решением было уменьшение количества методов. Для этого использовался Proguard. Сейчас проблема решается включением Multidex. В этом случае приложение может иметь более одного .dex-файла.
+Это ограничение на количество методов в одном .dex-файле. Максимальное количество методов в .dex-файле равно 65536. На ранних версиях Андроида приложение могло иметь только один .dex-файл. Проблема 64К ограничивала количество методов в приложении. Один класс в Java может иметь максимум 64К методов. В Андроиде .dex-файл сделан по образу .class и поэтому наследует это ограничение. Причина ограничения в том, что под индексы ссылок на методы в java- и dalvik-байткоде выделено 16 бит. Т.е. максимальное число 2^16 = 65536. На ранних версиях Андроида единственным решением было уменьшение количества методов. Для этого использовался Proguard. Сейчас проблема решается включением Multidex. В этом случае приложение может иметь более одного .dex-файла
+
+
+
+# Gradle
+
+**kapt**  
+Обработчики аннотаций поддерживаются с помощью плагина кампилятора kapt (замена annotationProcessor). Kapt использует компилятор Java для запуска обработчиков аннотаций
+
+**ksp**  
+Kotlin Symbol Processing - используется для легковесных подключаемых модулей. Работает до 2 раз быстрее kapt, не привязан к JVM, минимизирует время сборки
+
+**Java version**  
+```shell
+java -version
+```
+
+**Получить SHA-1**  
+```shell
+./gradlew signinReport
+```
+
+
+
+# Reflection API
+
+```kotlin
+data class Person(
+    val name: String,
+    val age: Int
+)
+
+val person = Person(
+    name = "John",
+    age = 21
+)
+
+val clazz: Class<Person> = person.javaClass
+
+val field: Field = clazz.getDeclaredField("name")
+field.isAccessible = true
+
+println(field.get(person))
+println(field.type)
+println(field.declaringClass)
+```
 
 
 
@@ -257,65 +275,6 @@ DEX файл – это результат компиляции кода Android
 ```shell
 ./gradlew spotlessCheck // запускает проверки и выдает ошибку, если какая-то проверка не прошла
 ./gradlew spotlessApply // запускает автоформатирование кода
-```
-
-
-
-# Gradle
-
-**kapt**  
-Обработчики аннотаций поддерживаются с помощью плагина кампилятора kapt (замена annotationProcessor). Kapt использует компилятор Java для запуска обработчиков аннотаций
-
-**ksp**  
-Kotlin Symbol Processing - используется для легковесных подключаемых модулей. Работает до 2 раз быстрее kapt, не привязан к JVM, минимизирует время сборки
-
-**Java version**  
-```shell
-java -version
-```
-
-**Получить SHA-1**  
-```shell
-./gradlew signinReport
-```
-
-**No cached version of com.google.dagger:dagger-compiler:2.22.1 available for offline mode**  
-Отключить offline mode и выполнить команду rebuild
-
-**error: package javax.annotation.processing does not exist import javax.annotation.processing.Generated;**  
-Обновить версию Gradle-плагина, обновить версию Kotlin.
-
-**Gradle: Download annotations-null.pom**  
-Удалить из кода compileOptions: sourceCompatibility и targetCompatibility, связанные с JavaVersion.
-
-**Получить текущий Build Type**  
-```groovy
-def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
-```
-
-
-
-# Reflection API
-
-```kotlin
-data class Person(
-    val name: String,
-    val age: Int
-)
-
-val person = Person(
-    name = "John",
-    age = 21
-)
-
-val clazz: Class<Person> = person.javaClass
-
-val field: Field = clazz.getDeclaredField("name")
-field.isAccessible = true
-
-println(field.get(person))
-println(field.type)
-println(field.declaringClass)
 ```
 
 
