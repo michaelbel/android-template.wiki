@@ -169,11 +169,13 @@ final class Cat {
 **Method Area**  
 
 **Thread**  
-A thread, in the context of Java, is the path followed when executing a program. It is a sequence of nested executed statements or method calls that allow multiple activities within a single process.
+A thread, in the context of Java, is the path followed when executing a program. It is a sequence of nested executed statements or method calls that allow multiple activities within a single process
+
+**Thread Pool**  
 
 **Runnable**  
 
-**Executor**  
+**Executors**  
 
 **Future**  
 
@@ -184,7 +186,9 @@ A thread, in the context of Java, is the path followed when executing a program.
 В процессе работы многопоточного приложения разные потоки могут кэшировать значения переменных. Возможна ситуация, когда один поток изменил значение переменной, а второй не увидел этого изменения, потому что работал со своей, кэшированной копией переменной. В Java операции чтения и записи полей всех типов, кроме long и double, являются атомарными. Если в одном потоке изменить значение перменной, а в другом попытаться ее считать, то получим либо ее старое закэшированное значение, либо новое, без промежуточных вариантов. С long и double это не работает из-за кроссплатформенности, это тяжеловесные типы, весят по 64 бита. В 32-битных платформах не реализована атомарность чтения и записи 64-битных переменных, они читаются и записываются в две операции. Сначала в переменную записываются первые 32 бита, потом еще 32. В это время и может возникнуть ошибка, которая решается ключевым словом volatile
 
 **volatile**  
-Переменная volatile всегда будет атомарно читаться и записываться. Даже если это 64-битные double или long. Java-машина не будет помещать ее в кэш. Так что ситуация, когда 10 потоков работают со своими локальными копиями исключена.
+Переменная volatile всегда будет атомарно читаться и записываться. Даже если это 64-битные double или long. Java-машина не будет помещать ее в кэш. Так что ситуация, когда 10 потоков работают со своими локальными копиями исключена
+
+**Deadlock**  
 
 
 
