@@ -246,30 +246,25 @@ ContentProvider – один из четырех компонентов андр
 1: Активити приложения видна пользователю, т.е. находится в состоянии `started`;  
 2: Запущен `foreground service`, у которого атрибут `foregroundServiceType` имеет значение `location`.  
 
-`ACCESS_BACKGROUND_LOCATION` – это runtime permission. При запросе этого разрешения пользователь видит диалог с пунктами «Allow all the time» и «Allow only while using the app». Если запрашивать только стандартные разрешения ACCESS_FINE_LOCATION или ACCESS_COARSE_LOCATION, то диалог не будет иметь опцию «Allow all the time».
+`ACCESS_BACKGROUND_LOCATION` – это runtime permission. При запросе этого разрешения пользователь видит диалог с пунктами «Allow all the time» и «Allow only while using the app». Если запрашивать только стандартные разрешения ACCESS_FINE_LOCATION или ACCESS_COARSE_LOCATION, то диалог не будет иметь опцию «Allow all the time»
+
+Что нового в Android 13?
 
 
 
 # Fragment
 
-[Fragment](https://d.android.com/reference/android/app/Fragment)  
-
-**Как получить ссылку на фрагмент из активити?**  
-Системное API предоставляет два метода для поиска и получения фрагмента внутри активити: findFragmentByTag() и findFragmentById().
-1: findFragmentByTag() принимает параметром тег, который передается в методе add() или replace() или в XML в элементе <fragment>. Возвращает null, если фрагмент не найден.  
-2: findFragmentById() принимает параметром id фрагмента. Если фрагмент добавляется методом add() или replace(), то id фрагмента – это id контейнера, который передается первым параметром. В случае добавления фрагмента через XML, id задается в элементе <fragment>. findFragmentById() возвращает null, если фрагмент не найден.
-
-**Как передать параметры в конструктор фрагмента?**  
-Параметры передаются в конструктор через Bundle, с помощью метода Fragment.setArgument(Bundle). Переданный bundle может быть получен через Fragment.getArguments() в соответствующем методе жизненного цикла фрагмента. Использование пары методов setArguments/getArguments гарантирует, что при пересоздании Bundle будет сериализован/десериализован, и данные восстановятся.
+[**Fragment**](https://d.android.com/reference/android/app/Fragment)  
+Часть UI, внутри Activity. Получить ссылку на фрагмент из activity можно через методы `findFragmentByTag()` и `findFragmentById()`
 
 **Чем отличается tag в методах add() и addToBackStack()?**  
 Tag в методе add() присваивается фрагменту. Fragment.getTag() возвращает этот тег. Тег фрагмента используется в методе findFragmentByTag(). Tag в методе addToBackStack() это на самом деле не tag, а name. Имя транзакции, которое присваивается объекту BackStackEntry и возвращается методом getName().
 
-**Для чего нужен метод Fragment.setRetainInstance()?**  
+**setRetainInstance()**  
 Метод setRetainInstance() принимает boolean параметр. По умолчанию значение retainInstance фрагмента – false. Если retainInstance выставлен в true, то фрагмент переживает пересоздание хост-активити, например при повороте экрана. Когда активити пересоздается, фрагмент с retainInstance=true отсоединяется от старой активити и присоединяется к новой. Поэтому при пересоздании активити у фрагмента не вызываются методы onDestroy() и onCreate(), но вызываются onDetach(), onAttach() и onActivityCreated(). setRetainInstance() может быть использован только на фрагментах, не добавленных в backstack.
 
-**Что такое Activity State Loss Exception? Для чего нужен commitAllowingStateLoss()?**  
-Под Activity State Loss Exception понимается исключение вида: IllegalStateException: Can not perform this action after onSaveInstanceState with MyFragment. Это исключение случается, когда метод FragmentTransaction.commit() вызывается после Activity.onSaveInstanceState(). Когда пользователь уходит с активити, состояние сохраняется на случай, если активити будет уничтожена системой. Сохранение состояния происходит в методе onSaveInstanceState(). Если транзакция применяется после сохранения состояния, то транзакция не может быть сохранена и система бросает исключение. Метод commitAllowingStateLoss() делает то же, что и метод commit(), но говорит системе, что мы готовы к потере состояния и исключение бросать не нужно. Использование commitAllowingStateLoss() приводит к ситуациям такого вида: Пользователь возвращается на активити, которая была уничтожена системой. Пользователь ожидает увидеть UI, который отображался перед тем как он покинул активити, но транзакция с добавлением или удалением фрагмента не сохранилась и пользователь видит пустой экран или активити в неверном состоянии. Хорошей практикой считается использование commit(), а не commitAllowingStateLoss(). Если вы получаете репорты о state loss крэшах, пробуйте решить корень проблемы. Для этого не вызывайте commit() в onPause() или следующих после него методах. Тема Activity State Loss хорошо раскрывается в [этом посте](https://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html).
+**Activity State Loss Exception? Для чего нужен commitAllowingStateLoss()?**  
+Это исключение вида: IllegalStateException: Can not perform this action after onSaveInstanceState with MyFragment. Генерируется, когда метод FragmentTransaction.commit() вызывается после Activity.onSaveInstanceState(). Когда пользователь уходит с активити, состояние сохраняется на случай, если активити будет уничтожена системой. Сохранение состояния происходит в методе onSaveInstanceState(). Если транзакция применяется после сохранения состояния, то транзакция не может быть сохранена и система бросает исключение. Метод commitAllowingStateLoss() делает то же, что и метод commit(), но говорит системе, что мы готовы к потере состояния и исключение бросать не нужно. Использование commitAllowingStateLoss() приводит к ситуациям такого вида: Пользователь возвращается на активити, которая была уничтожена системой. Пользователь ожидает увидеть UI, который отображался перед тем как он покинул активити, но транзакция с добавлением или удалением фрагмента не сохранилась и пользователь видит пустой экран или активити в неверном состоянии. Хорошей практикой считается использование commit(), а не commitAllowingStateLoss(). Если вы получаете репорты о state loss крэшах, пробуйте решить корень проблемы. Для этого не вызывайте commit() в onPause() или следующих после него методах. Тема Activity State Loss хорошо раскрывается в [этом посте](https://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html).
 
 |Lifecycle Method|Summary|
 |:---|:---|
