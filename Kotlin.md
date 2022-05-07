@@ -299,6 +299,12 @@ Kotlin позволяет расширять класс путём добавл�
 ```kotlin
 val Int.toHexColor: String
     get() = String.format("#%06X", 0xFFFFFF and this)
+
+fun <T> MutableList<T>.swap(index1: Int, index2: Int) {
+    val tmp = this[index1]
+    this[index1] = this[index2]
+    this[index2] = tmp
+}
 ```
 
 
