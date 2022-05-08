@@ -89,7 +89,9 @@ productFlavors {
     }
 }
 
-def buildType = gradle.startParameter.taskNames.any{ it.toLowerCase().contains("debug") } ? "debug" : "release"
+def buildType = gradle.startParameter.taskNames.any { 
+    it.toLowerCase().contains("debug") 
+} ? "debug" : "release"
 ```
 
 
