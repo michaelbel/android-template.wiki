@@ -211,7 +211,3 @@ println(field.declaringClass)
 ./gradlew spotlessCheck // запускает проверки и выдает ошибку, если какая-то проверка не прошла
 ./gradlew spotlessApply // запускает автоформатирование кода
 ```
-
-
-
-# ExoPlayer
