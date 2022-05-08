@@ -107,7 +107,7 @@ Native Development Kit – набор инструментов, которые �
 [Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)  
 
 **Proguard**  
-[Что такое Consumer Proguard?](https://itsobes.ru/AndroidSobes/chto-takoe-consumer-proguard)
+[Что такое Consumer Proguard?](https://itsobes.ru/AndroidSobes/chto-takoe-consumer-proguard)  
 Инструмент оптимизации и обфускации (запутывание) Java кода. Proguard удаляет неиспользуемые классы и методы из уже скомпилированного приложения. Это позволяло решать проблему 64К методов до появления MultiDex. Java- и Dalvik-байткод легко декомпилировать. Для серверного Java-приложения это не проблема, а вот к байткоду приложения под Android доступ имеет любой пользователь. Proguard обфусцирует код, что усложняет задачу декомпиляции. Этот инструмент обрабатывает уже скомпилированный Java код, так что он должен работать с любым JVM языком. Сам язык для Proguard безразличен, важен только байткод. Все манипуляции Proguard с байткодом можно разделить на 3 основных категории: Code shrinking, Optimisation и Obfuscation
 
 **R8**  
