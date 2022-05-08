@@ -199,6 +199,7 @@ FragmentActivity наследуется от класса ComponentActivity, к�
 # View Binding
 
 [**View Binding**](https://d.android.com/topic/libraries/view-binding)  
+Привязка, упрощающая взаимодействие с view, объявленными в XML. Объявляется в Gradle-модуле и создает класс привязки для каждого файла разметки. Экземпляр класса привязки содержит прямые ссылки на все представления, имеющие идентификатор в соответствующем макете
 
 **Activity**
 ```Kotlin
