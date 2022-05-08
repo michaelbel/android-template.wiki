@@ -17,7 +17,10 @@ Cовременный декларативный набор инструмент
 
 # Hilt
 
-[Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)  
+[Dependency injection with Hilt](https://d.android.com/training/dependency-injection/hilt-android)
+
+Достоинства: валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает.  
+Недостатки: кодогенерация, замедляющая время сборки
 
 **@HiltAndroidApp**  
 Запускает генерацию кода Hilt. Базовый класс приложения служит контейнером зависимостей на уровне приложения
@@ -66,9 +69,6 @@ Cовременный декларативный набор инструмент
 | View annotated with @WithFragmentBindings | ViewWithFragmentComponent | @ViewScoped |
 | Service | ServiceComponent | @ServiceScoped |
 
-**Features**  
-Валидация графа в момент компиляции. Если приложение запустилось, то как минимум всех зависимостей хватает. Минусы Dagger - кодогенерация, замедляющая время сборки
-
 **Отложенная инициализация**  
 Одна из распространенных наших разработческих проблем — это долгий старт приложения. Обычно причина в одном — мы слишком много всего грузим и инициализируем при старте. Кроме того, Dagger2 строит граф зависимостей в основном потоке. И часто далеко не все конструируемые Даггером объекты нужны сразу же. Поэтому библиотека дает нам возможность отложить инициализацию объекта до первого вызова с помощью интерфейсов `Provider<>` и `Lazy<>`
 
@@ -99,11 +99,11 @@ dependency.get()
 Подкласс LiveData, который может наблюдать за другими объектами LiveData и реагировать на изменения в них. Объединяет несколько LiveData в один объект
 
 **В чем разница между LiveData.observe() и LiveData.observeForever()?**  
-Метод `LiveData.observe()` принимает два параметра: `lifecycleOwner` и `observer`. LiveData следит за жизненным циклом lifecycleOwner, доставляет ивенты только активным подписчикам и удаляет подписчиков, которые перешли в состояние DESTROYED. Метод `LiveData.observeForever()` принимает один параметр: observer. Этот метод реализует классическую схему шаблона Observer-Observable. Ивенты доставляются подписчику всегда, незавимо от его состояния. Также существует симметричный метод LiveData.removeObserver(), созданный для ручного удаления подписчиков. Обычно метод observeForever() используется в тестах, а не в коде приложения.
+Метод `LiveData.observe()` принимает два параметра: `lifecycleOwner` и `observer`. LiveData следит за жизненным циклом lifecycleOwner, доставляет ивенты только активным подписчикам и удаляет подписчиков, которые перешли в состояние DESTROYED. 
+Метод `LiveData.observeForever()` принимает один параметр: observer. Этот метод реализует классическую схему шаблона Observer-Observable. Ивенты доставляются подписчику всегда, незавимо от его состояния. Также существует симметричный метод LiveData.removeObserver(), созданный для ручного удаления подписчиков. Обычно метод observeForever() используется в тестах, а не в коде приложения.
 
-**Как правильно подписываться на LiveData во фрагментах?**  
-Класс Fragment реализует интерфейс LifecycleOwner, поэтому в метод LiveData.observe() первым параметром можно передавать this, также как в Activity. Но жизненный цикл View отличается от жизненного цикла фрагмента. Ивент из LiveData может прийти после вызова метода onDestroyView(). В этом случае View фрагмента занулится, и при попытке обновления UI будет брошен NullPointerException. Поэтому рекомендуется использовать метод getViewLifecycleOwner(), который возвращает объект LifecycleOwner, ассоциированный с жизненным циклом View.
-В этом случае подписываться необходимо в методе onCreateView(), а после вызова onDestroyView() подписчик перейдет в состояние DESTROYED и автоматически отпишется от обновлений LiveData.
+**viewLifecycleOwner**  
+Класс Fragment реализует интерфейс LifecycleOwner, поэтому в метод LiveData.observe() первым параметром можно передавать this, также как в Activity. Но жизненный цикл View отличается от жизненного цикла фрагмента. Ивент из LiveData может прийти после вызова метода onDestroyView(). В этом случае View фрагмента занулится, и при попытке обновления UI будет брошен NullPointerException. Поэтому рекомендуется использовать метод viewLifecycleOwner, который возвращает объект LifecycleOwner, ассоциированный с жизненным циклом View
 
 **Какие трансформации возможны на LiveData?**  
 Трансформации LiveData производятся утилитным классом Transformations. Этот класс имеет три статических функции:
@@ -111,21 +111,23 @@ dependency.get()
 * switchMap() преобразует каждый элемент исходной LiveData в новый промежуточный LiveData-стрим. Аналогичен switchMap() в RxJava.
 * distinctUntilChanged() не принимает параметров и возвращает новый объект LiveData, который уведомляет об обновлении только если следующий элемент не равен предыдущему. Для сравнения используется equals().
 
-Помимо использования статических методов класса Transformations, можно подключить KTX расширения библиотеки LiveData и получить методы в качестве extension-функций.
+**setValue(T)**  
+Устанавливает значение в LiveData. Если есть активные наблюдатели, значение будет отправлено им. Этот метод должен вызываться из главного потока
 
-**Как объединить несколько LiveData?**  
-Для объединения нескольких LiveData используется класс MediatorLiveData. Метод MediatorLiveData.addSource() принимает два параметра: исходный LiveData и функциональный интерфейс Observer, который вызывается при обновлении исходного LiveData. Для объединения двух LiveData нужно добавить исходные LiveData методом addSource(), и на каждый ивент обновлять значение в MediatorLiveData.
-Пример на картинке.
+**postValue(T)**  
+Устанавливает значение в LiveData. Метод можно вызвать из фонового потока
 
-**Как создать кастомный transform-оператор LiveData?**  
-Кастомный transform-оператор для LiveData создается следующим образом:
-1. Объявляется extension-функция на классе LiveData, которая принимает функциональный тип как параметр.
-2. Создается MediatorLiveData.
-3. На MediatorLiveData вызывается метод addSource(). В этот метод первым аргументом передается LiveData, на который вызывается transform-оператор (т.е. this).
-4. Вторым аргументом реализуется логика transform-оператора, с использованием функции, переданной в качестве параметра.
+```kotlin
+private val numberMutableLiveData: MutableLiveData<Number> = MutableLiveData(0)
+val numberLiveData: LiveData<Number> = numberMutableLiveData
 
-**What is Difference between setValue() and PostValue() in MutableLiveData?**  
-Метод setValue должен вызываться из основного потока (main thread). Если нужно установить значение из фонового потока следует использовать postValue().
+numberMutableLiveData.value = 100
+numberMutableLiveData.postValue(100)
+
+numberLiveData.observe(viewLifecycleOwner, Observer { number: Number ->
+    println(number)
+})
+```
 
 
 
