@@ -173,20 +173,14 @@ Room реализует уровень абстракции над базой д
 
 # ViewModel
 
+[How ViewModels survive configuration changes](https://arkadiuszchmura.com/posts/how-viewmodels-survive-configuration-changes)  
+[Как ViewModel переживает пересоздание фрагмента?](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta)
+
 **ViewModel**  
-Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации.  
-Под капотом?
+Предназначен для хранения данных, связанных с Ui и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации
 
 **AndroidViewModel**  
 ViewModel с контекстом приложения
-
-**Является ли ViewModel заменой onSaveInstanceState()?**  
-Нет. ViewModel и onSaveInstanceState() используются в разных ситуациях. onSaveInstanceState() предназначен для сохранения небольшого количества данных, которые позволяют восстановить состояние UI в следующих случаях: остановка процесса приложения для восстановления ресурсов памяти и изменение конфигурации. Не следует использовать onSaveInstanceState() для сохранения больших массивов данных. ViewModel переживает только изменение конфигурации, но уничтожается при остановке процесса. Это делает ViewModel менее универсальным механизмом, чем onSaveInstanceState(), но позволяет сохранять большие объекты во время изменения конфигурации и пересоздания активити.
-
-**Как ViewModel переживает пересоздание активити?**  
-FragmentActivity наследуется от класса ComponentActivity, который реализует метод getViewModelStore(): ViewModelStore интерфейса ViewModelStoreOwner. ComponentActivity использует переопределенный метод Activity.onRetainNonConfigurationInstance() для сохранения объекта ViewModelStore. Этот метод вызывается между onStop() и onDestroy() и возвращает произвольный объект, который сохраняется системой во время пересоздания активити. При вызове getViewModelStore(), ComponentActivity получает сохраненный ViewModelStore с помощью метода getLastNonConfigurationInstance().
-
-[**Как ViewModel переживает пересоздание фрагмента?**](https://itsobes.ru/AndroidSobes/kak-viewmodel-perezhivaet-peresozdanie-fragmenta)
 
 
 
