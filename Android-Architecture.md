@@ -14,14 +14,13 @@
 ОС для смартфонов, планшетов, носимой электроники и бытовых устройств с открытым исходным кодом, основанная на ядре Linux. Android использует собственную реализацию виртуальной машины Java - ART (Android Runtime) и позволяет запускать Java-приложения, управляющие устройством через разработанные Google библиотеки
 
 **ART**  
-Android Runtime (ART) is an application used as a runtime environment by the Android OS. As a result, it has replaced Dalvik, a discontinued process Virtual Machine (VM). ART translates the bytecode of an application into native instructions, which are carried out by the device's runtime environment
+Android Runtime (ART) - среда выполнения приложений Android, замена Dalvik, преобразовывает байт-код приложений в собственные инструкции, которые выполняются на устройстве
 
 **jar**  
+Java Archive. Содержит классы Java, может использоваться как в Android-приложениях, так и в чистой Java
 
-**aar**  
-
-**Разница между jar и aar?**  
-jar и aar являются расширениями файлов-архивов, которые содержат части программ и используются в качестве библиотек в Android-приложениях. JAR – Java Archive. Содержит файлы классов, java-ресурсы, зависимые библиотеки, и другие необходимые для приложения файлы. JAR может использоваться как в Android-приложении, так и в приложении на чистой Java. AAR – Android Archive. Так же как и JAR является zip-архивом, но может использоваться только в Android-приложении. AAR содержит скомпилированный исходный код в файле classes.jar, Android-ресурсы, AndroidManifest, и другие файлы, входящие в состав APK
+[**aar**](https://d.android.com/studio/projects/android-library)  
+Android Archive. Аналогичен модулю приложения Android. Может включать исходный код (классы и методы Java), файлы ресурсов, манифест. Может содержать библиотеки C/C++
 
 [**ANRs**](https://d.android.com/topic/performance/vitals/anr)  
 Application Not Responding – системный диалог, который показывается пользователю, когда приложение зависает. Система показывает ANR-диалог если: не поступает ответа на UI-событие, например нажатие на экран, в течение 5 секунд, broadcastReceiver не завершил свое выполнение в течение 10 секунд. Частая причина возникновения ANR – это выполнение IO-операций, таких как чтение и запись в базу данных в UI потоке.
