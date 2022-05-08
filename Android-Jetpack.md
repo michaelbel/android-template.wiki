@@ -153,20 +153,21 @@ numberLiveData.observe(viewLifecycleOwner, Observer { number: Number ->
 # Room
 
 **Room**  
-Room реализует уровень абстракции над базой данных SQLite. API библиотеки Room заточено под использование для кэширования данных, полученных с бэкенда. Сегодня Room – это стандарт де-факто при работе с базой данных в Android-приложениях
+Представляет уровень абстракции над SQLite. Проверяет SQL-запросы во время компиляции, удобные аннотации, которые минимизируют повторяющийся и подверженный ошибкам шаблонный код, упрощенная миграция
 
-**@Entity**  
+**Types**  
+`TEXT` for String  
+`INTEGER` for Int, Long, Boolean  
+`REAL` for Double, Float
 
-**@Dao**  
+[**@Dao**](https://d.android.com/reference/kotlin/androidx/room/Dao)  
+Data Access Object. Абстрактный класс или интерфейс, в котором описаны методы запросов к бд. Во время компиляции Room генерирует реализацию этого класса. Рекомендуется иметь несколько классов Dao в зависимости от таблиц, с которыми они связаны
 
-**Room Migration**  
-[Check Room Diff](https://hrankit.github.io/RoomSQLiteDifferenceFinder)  
-Чтобы узнать что за ошибки в миграции необходимо взять из Android Logcat Expected и Found версии миграции и сравнить их через сайт. В Found необходимо заранее убрать ''null'', заменив на 'null'. Как правильно создана таблица можно увидеть в файле миграции, который генерирует студия.
-|Type|Summary|
-|:---|:---|
-|TEXT|val it: String|
-|INTEGER|val it: Int, val it: Long, val it: Boolean|
-|REAL|val it: Double, val it: Float|
+[**@Entity**](https://d.android.com/reference/kotlin/androidx/room/Entity)  
+Маркирует класс как сущность, которая будет иметь сопоставленную таблицу SQLite в бд. Должен иметь PrimaryKey
+
+**Migration**  
+Чтобы узнать что за ошибки в миграции необходимо взять из Android Logcat Expected и Found версии миграции и сравнить их через сайт. В Found необходимо заранее убрать ''null'', заменив на 'null'. Как правильно создана таблица можно увидеть в файле миграции, который генерирует студия
 
 
 
