@@ -139,15 +139,14 @@ numberLiveData.observe(viewLifecycleOwner, Observer { number: Number ->
 # Navigation
 
 [**Navigation**](https://d.android.com/guide/navigation)  
+Библиотека для навигация между экранами в приложении. Поддерживает appbar и drawer
 
 
 
 # Paging
 
 [**Paging**](https://d.android.com/topic/libraries/architecture/paging/v3-overview)  
-
-> Чтобы при возврате на фрагмент с пагинацией восстановилась правильная позиция прокрутки нужно избавиться от flatMapLatest.
-> viewLifecycleOwner.addRepeatingJob(Lifecycle.State.CREATED) в некоторых случаях может ломать сохранение позиции recyclerview.
+Библиотека для постраничной загрузки больших наборов данных из сети или локального хранилища. Позволяет приложению более эффективно использовать пропускную способность сети и системные ресурсы. Paging разработана для удобной интеграции с другими компонентами Jetpack
 
 
 
