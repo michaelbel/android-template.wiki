@@ -77,7 +77,7 @@ extras – объект Bundle, который содержит дополнит
 
 [Context](https://d.android.com/reference/android/content/Context)
 
-**Чем отличается Activity Context от Application Context**  
+**Application Context vs Activity Context**  
 Оба они являются экземплярами Context, но экземпляр приложения привязан к жизненному циклу приложения, а экземпляр Activity привязан к жизненному циклу Activity. Таким образом, они имеют доступ к разной информации о среде приложения.
 
 **Что такое утечка context?**  
@@ -118,7 +118,7 @@ extras – объект Bundle, который содержит дополнит
 # Activity
 
 [Activity](https://d.android.com/reference/android/app/Activity)  
-[Activity Manifest Attributes](https://d.android.com/guide/topics/manifest/activity-element)
+[Restrictions on starting activities from the background](https://d.android.com/guide/components/activities/background-starts)
 
 **Lifecycle**  
 `onCreate()` – вызывается 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
@@ -133,8 +133,7 @@ extras – объект Bundle, который содержит дополнит
 2: Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume().  
 3: Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume().
 
-**Launch Mode**  
-
+**Launch Modes**  
 `standart` - Режим по умолчанию. Поведение Activity, установленного в этот режим, будет всегда создавать новую Activity, чтобы работать отдельно с каждым отправленным Intent. По сути, если для составления электронного письма отправлено 10 Intent-ов, должно быть запущено 10 Activity, чтобы обслуживать каждый Intent отдельно. В результате на устройстве может быть запущено неограниченное количество таких Activity  
 `singleTop` - Он ведет себя почти так же, как и standard, что означает, что экземпляров singleTop Activity можно создать столько, сколько мы захотим. Единственное отличие состоит в том, что если уже есть экземпляр Activity с таким же типом наверху стека в вызывающей задаче, не будет создано никакого нового Activity, вместо этого Intent будет отправлен существующему экземпляру Activity через метод onNewIntent()  
 `singleTask` - Activity с singleTask launchMode разрешено иметь только один экземпляр в системе (аля синглтон). Если в системе уже существует экземпляр Activity, вся задача, удерживающая экземпляр, будет перемещен наверх, а Intent будет предоставлен через метод onNewIntent(). В противном случае будет создано новое Activity и помещено в соответствующую задачу. Если в системе еще не было экземпляра singleTask Activity, будет создан новый, и он будет просто помещен вверх стека в той же задаче  
@@ -143,20 +142,14 @@ extras – объект Bundle, который содержит дополнит
 **Как пережить поворот экрана?**  
 При повороте экрана активити уничтожается и создается заново. Вызываются коллбэки `onPause()`, `onStop()`, `onSaveInstanceState()`, `onDestroy()` – `onCreate()`, `onStart()`, `onRestoreInstanceState()`, `onResume()`. Чтобы сохранить состояние активити, вы должны переопределить метод `onSaveInstanceState()` и положить данные в `Bundle`. При реинициализации активити, Bundle с сохраненным состоянием передается в `onCreate()` и в `onRestoreInstanceState()`. Система вызывает `onSaveInstanceState()` и `onRestoreInstanceState()` только в том случае, когда необходимо сохранить состояние, например при повороте экрана или при убийстве активити для освобождения памяти. Данные коллбэки не вызываются, если пользователь выходит из активити нажав Back или если активити убивается вызовом `finish()`. `onSaveInstanceState()` вызывается после `onStop()` на версии API ≥ 28. На API < 28 этот коллбэк вызывается перед `onStop()` и нет гарантий до или после `onPause()`. `onRestoreInstanceState()` вызывается после `onStart()`.
 
-**В каком случае onDestroy вызовется без onPause и onStop?**  
+**Когда onDestroy вызовется без onPause и onStop?**  
 finish() в onCreate()
 
-**Нужно ли думать о сохранении состояния, если приложение поддерживает только портретную ориентацию?**  
-Да. Поворот экрана – это частный случай Configuration Changes. Другой пример – изменение языка системы или переход в multiwindow. Кроме того система может уничтожить активити, чтобы использовать занятые ей ресурсы. В этом случае состояние сохраняется и восстанавливается при пересоздании активити.
-
-**Как прослушивать lifecycle коллбэки всех активити в приложении?**  
+**registerActivityLifecycleCallbacks()**  
 Класс Application имеет метод registerActivityLifecycleCallbacks(), который принимают параметром интерфейс ActivityLifecycleCallbacks. Этот метод позволяет зарегистрировать коллбэк, который сообщает о вызове методов жизненного цикла всех активити в приложении. Эта функциональность бывает полезна, когда вам необходимо узнать о создании активити, принадлежащей сторонней библиотеки (нет возможности изменить код активити). Также registerActivityLifecycleCallbacks() можно использовать если вы разработчик библиотеки, в которой необходимо знать о создании активити в приложении. Для удаления коллбэка используется метод unregisterActivityLifecycleCallbacks().
 
 **Как изменилось поведение onResume() и onPause() в Android 10?**  
-В Android 10 добавлена [поддержка foldables](https://d.android.com/guide/topics/ui/foldables) и девайсов с большим экраном. В связи с этим было изменено поведение коллбэков onResume() и onPause() в режиме multi-window. В Android 9 только активити, с которой взаимодействует пользователь, находилась в состоянии resumed, а все остальные активити на экране имели состояние paused. Начиная с Android 10, все видимые активити в режиме multi-window находятся в состоянии resumed. Это поведение называется [multi-resume](https://d.android.com/guide/topics/ui/foldables#multi-resume). Активити, с которой взаимодействует пользователь, называется topmost resumed. Для того, чтобы различать resumed и topmost resumed активити, в Android 10 добавлен коллбэк onTopResumedActivityChanged(isTopResumed: Boolean). Этот метод вызывается, когда активити получает или теряет состояние topmost.
-
-**Какие ограничения на старт активити введены в Android 10?**  
-В Android 10 введены [ограничения](https://d.android.com/guide/components/activities/background-starts) на старт активити из бэкграунда. Эти ограничения уменьшают случаи прерывания UX без активного действия со стороны пользователя. Вместо старта активити из бэкграунда предлагается использовать нотификации. Этот способ взаимодействия дает пользователю больше контроля над тем, какие приложения и когда запускаются. В случае со стартом активити приложение с foreground-сервисом рассматривается как работающее в бэкграунде. Чтобы приложение считалось запущенным в foreground, оно должно иметь активити в состоянии started. Помимо этого правила, существует [ряд исключений](https://d.android.com/guide/components/activities/background-starts#exceptions).
+В Android 10 добавлена [поддержка foldables](https://d.android.com/guide/topics/ui/foldables) и девайсов с большим экраном. В связи с этим было изменено поведение коллбэков onResume() и onPause() в режиме multi-window. В Android 9 только активити, с которой взаимодействует пользователь, находилась в состоянии resumed, а все остальные активити на экране имели состояние paused. Начиная с Android 10, все видимые активити в режиме multi-window находятся в состоянии resumed. Это поведение называется [multi-resume](https://d.android.com/guide/topics/ui/foldables#multi-resume). Активити, с которой взаимодействует пользователь, называется topmost resumed. Для того, чтобы различать resumed и topmost resumed активити, в Android 10 добавлен коллбэк onTopResumedActivityChanged(isTopResumed: Boolean). Этот метод вызывается, когда активити получает или теряет состояние topmost
 
 **Как запустить стек из нескольких активити?**  
 Для старта стека из нескольких активити используется класс [TaskStackBuilder](https://d.android.com/reference/android/app/TaskStackBuilder). После вызова метода startActivities() (см. картинку), стартует только activity3. Информация об activity1 и activity2 хранится в стеке. Когда пользователь нажимает «назад», или на activity3 вызывается метод finish(), создается и стартует activity2. Этот механизм полезен для реализации роутинга при запуске приложения через deep link
@@ -234,10 +227,10 @@ Sticky broadcasts are used to communicate between applications. Users are not no
 # ContentProvider
 
 [**ContentProvider**](https://d.android.com/reference/android/content/ContentProvider)  
-Управляет доступом к структурированному набору данных. Инкапсулирует данные и предоставляет механизмы для определения их безопасности. ContentProvider - стандартный интерфейс, который соединяет данные в одном процессе с кодом, запущенным в другом процессе
+Управляет доступом к структурированному набору данных. Нужен для обмена данными между несколькими приложениями. Пример: контактные данные
 
 **Что такое и для чего используется ContentProvider?**  
-ContentProvider – один из четырех компонентов андроид приложения. ContentProvider используется для предоставления доступа к хранилищу данных приложения другим приложениям. ContentProvider прописывается в андроид манифесте, как элемент <provider>. Для доступа к данным контент провайдера используется класс ContentResolver. ContentResolver предоставляет CRUD API для доступа к хранилищу данных. ContentResolver определяет к какому провайдеру направить запрос. Выбранный ContentProvider обрабатывает запрос и возвращает данные обратно резолверу. ContentResolver передает результат пользователю, вызвавшему метод.
+ContentProvider используется для предоставления доступа к хранилищу данных приложения другим приложениям. ContentProvider прописывается в андроид манифесте, как элемент <provider>. Для доступа к данным контент провайдера используется класс ContentResolver. ContentResolver предоставляет CRUD API для доступа к хранилищу данных. ContentResolver определяет к какому провайдеру направить запрос. Выбранный ContentProvider обрабатывает запрос и возвращает данные обратно резолверу. ContentResolver передает результат пользователю, вызвавшему метод.
 
 **Примеры системных контент провайдеров?**  
 Два наиболее часто используемых системных контент провайдера: [провайдер календарей](https://d.android.com/guide/topics/providers/calendar-provider) и [провайдер контактов](https://d.android.com/guide/topics/providers/contacts-provider). Контент провайдер календарей предоставляет доступ к связанным с календарями таблицам, таким как Calendars, Events, Reminders. Полный список таблиц можно найти здесь. Для работы с контент провайдером календаря нужны пользовательские разрешения: READ_CALENDAR для чтения данных и WRITE_CALENDAR для изменения. Контент провайдер контактов предоставляет доступ к таблицам Contacts, Profile и другим. Для чтения и записи в провайдер контактов необходимы разрешения READ_CONTACTS и WRITE_CONTACTS соответственно. Для работы с Profile таблицей нужно дополнительно запросить разрешения android.permission.READ_PROFILE или android.permission.WRITE_PROFILE. Системные контент провайдеры используются для совместного доступа к данным пользователя между разными приложениями. Благодаря этому механизму пользователь может установить стороннее приложение-календарь и получить доступ к событиям, которые были созданы в стандартном календаре
@@ -249,16 +242,8 @@ ContentProvider – один из четырех компонентов андр
 
 # Permissions
 
-[RequiresPermission](https://d.android.com/reference/androidx/annotation/RequiresPermission)
-
-**Как изменился location permission в Android 10?**  
-В Android 10 добавлена возможность запретить получение данных локации, когда приложение работает в бэкграунде. Для реализации этой функциональности в Android API v29 добавлен новый permission `ACCESS_BACKGROUND_LOCATION`, который влияет только на запросы локации в бэкграунде. Запрос локации считается сделанным не из бэкраунда, в двух случаях:  
-1: Активити приложения видна пользователю, т.е. находится в состоянии `started`;  
-2: Запущен `foreground service`, у которого атрибут `foregroundServiceType` имеет значение `location`.  
-
-`ACCESS_BACKGROUND_LOCATION` – это runtime permission. При запросе этого разрешения пользователь видит диалог с пунктами «Allow all the time» и «Allow only while using the app». Если запрашивать только стандартные разрешения ACCESS_FINE_LOCATION или ACCESS_COARSE_LOCATION, то диалог не будет иметь опцию «Allow all the time»
-
-Что нового в Android 13?
+[RequiresPermission](https://d.android.com/reference/androidx/annotation/RequiresPermission)  
+[Request location permissions](https://d.android.com/training/location/permissions)
 
 
 
