@@ -99,7 +99,7 @@ Model-View-Intent. Модель представляет состояние по
 Model-View-ViewModel. Модель (Model) представляет собой логику работы с данными и описание фундаментальных данных, необходимых для работы приложения. Представление (View) — Выступает подписчиком на событие изменения значений свойств предоставляемых Моделью Представления. В случае, если в Модели Представления изменилось какое-либо свойство, то она оповещает всех подписчиков об этом, и Представление, в свою очередь, запрашивает обновлённое значение свойства из Модели Представления. В случае, если пользователь воздействует на какой-либо элемент интерфейса, Представление вызывает соответствующую команду, предоставленную Моделью Представления. Модель Представления (ViewModel) — с одной стороны, абстракция Представления, а с другой — обёртка данных из Модели, подлежащие связыванию. То есть, она содержит Модель, преобразованную к Представлению, а также команды, которыми может пользоваться Представление, чтобы влиять на Модель
 
 **Adapter**  
-Адаптер позволяет классу работать с несовместимым интерфейсом, оборачивая его в рабочий интерфейс
+Позволяет объектам с несовместимыми интерфейсами работать вместе. Адаптер предусматривает создание класса-оболочки с требуемым интерфейсом
 ```kotlin
 /**
  * Совместимый интерфейс и его реализация
@@ -149,25 +149,118 @@ val clientAdapter = Client(adapter)
 println(clientAdapter.name) // output: John Marston
 ```
 
-**Behavioural**  
-
-**Builder**  
-
-**Command**  
-
 **Decorator**  
-Структурный паттерн, который позволяет добавлять объектам новые поведения на лету, помещая их в объекты-обёртки. Предназначен для динамического подключения дополнительного поведения к объекту. Как насчёт того, чтобы каждый раз при добавлении нового ключа в HashMap, мы получали сообщение об этом?
+Динамически добавляет новую функциональность объекту, используя класс-обертку. Пример: при добавлении нового ключа в HashMap, сообщать об этом
+```kotlin
+interface Name {
+    fun getName(firstName: String): String
+}
 
-**Dependency Injection**  
+class SimpleName: Name {
+    override fun getName(firstName: String): String {
+        return firstName
+    }
+}
+
+open class NameDecorator(
+    protected var name: Name
+): Name {
+    override fun getName(firstName: String): String {
+        return name.getName(firstName)
+    }
+}
+
+class FullName(
+    name: Name
+): NameDecorator(name) {
+
+    val lastName: String = "Marston"
+ 
+    override fun getName(firstName: String): String {
+        return name.getName(firstName) + " " + lastName
+    }
+}
+
+val firstName: String = "John"
+
+val name: Name = SimpleName()
+println(name.getName(firstName)) // output: John
+
+val nameDecorator: Name = NameDecorator(name)
+println(nameDecorator.getName(firstName)) // output: John
+
+val fullName: Name = FullName(name)
+println(fullName.getName(firstName)) // output: John Marston
+```
 
 **Facade**  
+Оборачивает сложную подсистему более простым интерфейсом. Предоставляет унифицированный интерфейс вместо набора интерфейсов некоторой подсистемы. Определяет интерфейс более высокого уровня, упрощающий использование подсистемы
+```kotlin
+interface Name {
+    fun getName(): String
+}
+class NameImp: Name {
+    override fun getName(): String = "John"
+}
 
-**Observer**  
+interface FullName {
+    fun getFullName(): String
+}
+class FullNameImp: FullName {
+    override fun getFullName(): String = "John Marston"
+}
+
+class FacadeName(
+    private val name: Name,
+    private val fullName: FullName
+) {
+    fun getName(): String = name.getName()
+
+    fun getFullName(): String = fullName.getFullName()
+}
+
+val name: Name = NameImp()
+val fullName: FullName = FullNameImp()
+val facade = FacadeName(name, fullName)
+println(facade.getName()) // output: John
+println(facade.getFullName()) // output: John Marston
+```
+
+**Composite**  
+Компоновщик. Позволяет обращаться к отдельным объектам и к группам объектов одинаково. Объединяет объекты в древовидную структуру для представления иерархии от частного к целому
+```kotlin
+open class Person(
+    private val name: String
+) {
+    open fun getName(): String = name
+}
+
+class John: Person("John")
+class Arthur: Person("Arthur")
+
+open class Composite(
+    private val name: String
+): Person(name) {
+
+    private val persons: MutableList<Person> = mutableListOf()
+
+    fun add(person: Person) {
+        persons.add(person)
+    }
+
+    override fun getName(): String {
+        return name + ", " + persons.joinToString(", ") { it.getName() }
+    }
+}
+
+val composite = Composite("Sadie")
+composite.add(John())
+composite.add(Arthur())
+println(composite.getName()) // output: Sadie, John, Arthur
+```
 
 **Singleton**  
 Когда нам необходим один экземппляр объекта и глобальная точка доступа к нему. Пример: класс Application в Android
-
-**Structural** 
 
 
 
