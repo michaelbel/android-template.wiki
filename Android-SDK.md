@@ -226,17 +226,12 @@ Sticky broadcasts are used to communicate between applications. Users are not no
 
 # ContentProvider
 
+[Content provider basics](https://d.android.com/guide/topics/providers/content-provider-basics)  
+[Calendar provider](https://developer.android.com/guide/topics/providers/calendar-provider)  
+[Contacts Provider](https://developer.android.com/guide/topics/providers/contacts-provider)
+
 [**ContentProvider**](https://d.android.com/reference/android/content/ContentProvider)  
-Управляет доступом к структурированному набору данных. Нужен для обмена данными между несколькими приложениями. Пример: контактные данные
-
-**Что такое и для чего используется ContentProvider?**  
-ContentProvider используется для предоставления доступа к хранилищу данных приложения другим приложениям. ContentProvider прописывается в андроид манифесте, как элемент <provider>. Для доступа к данным контент провайдера используется класс ContentResolver. ContentResolver предоставляет CRUD API для доступа к хранилищу данных. ContentResolver определяет к какому провайдеру направить запрос. Выбранный ContentProvider обрабатывает запрос и возвращает данные обратно резолверу. ContentResolver передает результат пользователю, вызвавшему метод.
-
-**Примеры системных контент провайдеров?**  
-Два наиболее часто используемых системных контент провайдера: [провайдер календарей](https://d.android.com/guide/topics/providers/calendar-provider) и [провайдер контактов](https://d.android.com/guide/topics/providers/contacts-provider). Контент провайдер календарей предоставляет доступ к связанным с календарями таблицам, таким как Calendars, Events, Reminders. Полный список таблиц можно найти здесь. Для работы с контент провайдером календаря нужны пользовательские разрешения: READ_CALENDAR для чтения данных и WRITE_CALENDAR для изменения. Контент провайдер контактов предоставляет доступ к таблицам Contacts, Profile и другим. Для чтения и записи в провайдер контактов необходимы разрешения READ_CONTACTS и WRITE_CONTACTS соответственно. Для работы с Profile таблицей нужно дополнительно запросить разрешения android.permission.READ_PROFILE или android.permission.WRITE_PROFILE. Системные контент провайдеры используются для совместного доступа к данным пользователя между разными приложениями. Благодаря этому механизму пользователь может установить стороннее приложение-календарь и получить доступ к событиям, которые были созданы в стандартном календаре
-
-```kotlin
-```
+Предоставляет контент для приложений через единый интерфейс. Пример: доступ к словарям пользователя, хранилищу, контактам, календарям
 
 
 
