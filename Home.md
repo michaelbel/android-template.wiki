@@ -5,7 +5,8 @@
 [Google's Maven Repository](https://maven.google.com)  
 [LeetCode](https://leetcode.com/michaelbel)  
 [Wrap app screenshots](https://mockuphone.com)  
-[Google Fonts](https://fonts.google.com/icons)
+[Google Fonts](https://fonts.google.com/icons)  
+[Google Play SDK Index](https://play.google.com/sdks)
 
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
