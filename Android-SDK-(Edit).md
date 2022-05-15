@@ -236,11 +236,11 @@ onDestroy() – вызывается после onUnbind(), перед тем к
 # ContentProvider
 
 [Content provider basics](https://d.android.com/guide/topics/providers/content-provider-basics)  
-[Calendar provider](https://developer.android.com/guide/topics/providers/calendar-provider)  
-[Contacts Provider](https://developer.android.com/guide/topics/providers/contacts-provider)
+[Calendar provider](https://d.android.com/guide/topics/providers/calendar-provider)  
+[Contacts Provider](https://d.android.com/guide/topics/providers/contacts-provider)
 
 [**ContentProvider**](https://d.android.com/reference/android/content/ContentProvider)  
-Предоставляет контент для приложений через единый интерфейс. Пример: доступ к словарям пользователя, хранилищу, контактам, календарям
+Предоставляет контент для приложений через единый интерфейс. Пример: доступ к словарям пользователя, хранилищу, контактам, календарям. ContentProvider работает как ворота: может дать доступ к файлу, или не дать, позволяет удалять файлы, проверяет permissions, которые рекомендуется использовать меньше, если это не файловый менеджер, для файлов есть специальный FileProvider, который может временно предоставлять доступ к файлу по uri, эта модель безопасна, когда в onActivityResult возвращается intent там есть флаг GRANT_URI_PERMISSION
 
 
 
