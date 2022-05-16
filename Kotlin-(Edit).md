@@ -218,6 +218,35 @@ var dependency: MyDependency? = null
 
 # Inline Properties
 
+Как и встроенные функции, мы также можем объявить свойства как встроенные или методы доступа к свойствам как встроенные
+
+```kotlin
+val password: String
+    inline get() = "qwerty"
+
+inline var complexProperty: Int
+    get() {
+        val x = 2
+        val y = 4
+        return x + y
+    }
+    set(value) {
+        val adjustedValue = value + 10
+        println("Setting adjusted value $adjustedValue")
+    }
+
+var complexProperty: Int
+    inline get() {
+        val x = 2
+        val y = 4
+        return x + y
+    }
+    inline set(value) {
+        val adjustedValue = value + 10
+        println("Setting adjusted value $adjustedValue")
+    }
+```
+
 
 
 # Lambdas
