@@ -719,7 +719,7 @@ interface Comparable<in T> {
 
 fun demo(x: Comparable<Number>) {
     x.compareTo(1.0) // 1.0 имеет тип Double, расширяющий Number
-    val y: Comparable<Double> = x // Таким образом, мы можем присвоить значение x переменной типа Comparable<Double>
+    val y: Comparable<Double> = x // Можем присвоить значение x переменной типа Comparable<Double>
 }
 ```
 
