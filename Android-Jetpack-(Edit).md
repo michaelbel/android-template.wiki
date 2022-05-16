@@ -11,8 +11,6 @@ Cовременный декларативный набор инструмент
 [**Accompanist**](https://google.github.io/accompanist)  
 Группа библиотек, дополняющие Jetpack Compose функциями, которые требуются разработчикам, но пока недоступны
 
-[**Immutable**](https://d.android.com/reference/kotlin/androidx/compose/runtime/Immutable)  
-
 
 
 # Hilt
