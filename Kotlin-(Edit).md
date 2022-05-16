@@ -385,7 +385,19 @@ inline fun <reified T> doSomething(value: T) {
 
 # Value Classes
 
+**value**  
+Ключевое слово для объявления класса значений (или встроенного класса, раньше назывались inline). Может иметь только один параметр, заданный в первичном конструкторе. Этот класс - оболочка вокруг значения это параметра без накладных расходов. Пример: удобный параметр Duration для установки времени в миллисекундах, вместо установки значения в Long, где легче ошибиться. Без value каждый раз создается объект класса и размещается в памяти, компилятор котлина убирает упаковку и обеспечивает производительность
+
 ```kotlin
+value class Duration private constructor(val millis: Long) {
+    companion object {
+        fun millis(millis: Long): Duration = Duration(millis)
+        fun seconds(seconds: Long): Duration = Duration(seconds * 1000)
+    }
+}
+
+val duration: Long = Duration.seconds(2L).millis
+val duration: Long =  Duration.millis(1200).millis
 ```
 
 
