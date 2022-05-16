@@ -84,8 +84,6 @@ Dagger инициализирует зависимость при первом �
 dependency.get()
 ```
 
-**Subcomponents**  
-
 
 
 # LiveData
