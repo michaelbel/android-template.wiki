@@ -37,6 +37,7 @@
 
 
 # Dispatchers
+
 [Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
 **Dispatcher.Default**  
@@ -62,22 +63,48 @@
 Горячий поток. Генерирует события, даже если вы не вызываете collect() на нем. Может иметь несколько подписчиков
 
 **[MutableSharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-shared-flow/index.html)**  
+Мутабельный SharedFlow
 
 **[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
 Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам
 
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
+Мутабельный StateFlow
 
 **asStateFlow**  
 ```kotlin
+Конвертирует мутабельный flow в иммутабельный (только для чтения)
 ```
 
 **stateIn**  
+Преобразует холодный поток в горячий. Возвращает оператор StateFlow. Холодные потоки создаются по запросу и выдают данные при наблюдении за ними. Горячие потоки всегда активны и могут выдавать данные независимо от того, наблюдают за ними или нет.
+
+Оператор stateInполезен в ситуациях, когда имеется холодный поток, предоставляющий обновления значения некоторого состояния, создание и/или обслуживание которого требует больших затрат, но имеется несколько подписчиков, которым необходимо собирать самое последнее значение состояния.
 ```kotlin
 ```
 
 **shareIn**  
+Преобразует холодный поток в горячий. Возвращает оператор SharedFlow
 ```kotlin
+```
+
+**callbackFlow**  
+```kotlin
+val locationsSource: Flow<Location> = callbackFlow<Location> {
+    val callback = object : LocationCallback() {
+        override fun onLocationResult(result: LocationResult?) {
+            result ?: return
+            offer(result.lastLocation)
+        }
+    }
+    requestLocationUpdates(createLocationRequest(), callback, Looper.getMainLooper())
+        .addOnFailureListener { e ->
+            close(e) // in case of exception, close the Flow
+        }
+    awaitClose { // clean up when Flow collection ends
+        removeLocationUpdates(callback)
+    }
+}
 ```
 
 **flowOf**  
