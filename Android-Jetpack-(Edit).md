@@ -182,7 +182,11 @@ ViewModel с контекстом приложения
 
 # WorkManager
 
-Под капотом?
+[Getting started with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager/basics)  
+[Schedule tasks with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager)
+
+**WorkManager**  
+Инструмент планирования отложенных асинхронных задач, которые должны надежно выполняться
 
 
 
