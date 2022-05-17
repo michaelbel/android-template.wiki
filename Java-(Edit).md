@@ -31,15 +31,15 @@
 Базовый интерфейс для всех коллекций и других интерфейсов коллекций
 
 **Queue**  
-Представляет функционал для структур данных в виде очереди. Наследует Collection
+Представляет функционал для структур данных в виде очереди. Наследуется от Collection
 
 **Deque**  
-Представляет функционал для двунаправленных очередей. Наследует Queue
+Представляет функционал для двунаправленных очередей. Наследуется от Queue
 
 **List**  
 Представляет функциональность простых упорядоченных списков. Объекты хранятся в порядке их добавления. Доступ осуществляется по индексу. Наследует Collection
 ```java
-ArrayList<String> people = new ArrayList<>();
+List<String> people = new ArrayList<>();
 ```
 
 **Set**  
@@ -75,34 +75,57 @@ Map под капотом?
 
 **ArrayList**  
 Простой список объектов
+```java
+ArrayList<String> list = new ArrayList<>();
+```
 
 **LinkedList**  
 Представляет связанный список
 ```java
+LinkedList<String> list = new LinkedList<>();
 ```
 
 **ArrayDeque**  
 Класс двунаправленной очереди, в которой мы можем произвести вставку и удаление как в начале коллекции, так и в ее конце
+```java
+ArrayDeque<String> array = new ArrayDeque<>();
+```
 
 **HashSet**  
 Набор объектов или хеш-множество, где каждый элемент имеет ключ - уникальный хеш-код
+```java
+HashSet<String> set = new HashSet<>();
+```
 
 **TreeSet**  
 Набор отсортированных объектов в виде дерева
+```java
+TreeSet<String> set = new TreeSet<>();
+```
 
 **LinkedHashSet**  
 Связанное хеш-множество
+```java
+LinkedHashSet<String> set = new LinkedHashSet<>();
+```
 
 **PriorityQueue**  
 Очередь приоритетов
+```java
+PriorityQueue<String> queue = new PriorityQueue<>();
+```
 
 **HashMap**  
 Структура данных в виде словаря, в котором каждый объект имеет уникальный ключ и некоторое значение
 ```java
+HashMap<Integer, String> map = new HashMap<>();
 ```
 
 **TreeMap**  
 Структура данных в виде дерева, где каждый элемент имеет уникальный ключ и некоторое значение
+```java
+TreeMap<Integer, String> map = new TreeMap<>();
+```
 
 **Чем отличается ArrayList от LinkedList?**  
 ArrayList это список, реализованный на основе массива, а LinkedList — это связный список, основанный на объектах с ссылками между ними. В качестве LinkedList лучше всего подходит представление вагонов поезда сцепленных последовательно.  
@@ -184,7 +207,6 @@ final class Cat {
 **Method Area**  
 
 **Thread**  
-A thread, in the context of Java, is the path followed when executing a program. It is a sequence of nested executed statements or method calls that allow multiple activities within a single process
 
 **Thread Pool**  
 
@@ -208,6 +230,7 @@ A thread, in the context of Java, is the path followed when executing a program.
 
 
 # Generics
+
 wildcards
 
 
@@ -235,6 +258,27 @@ public void someMethod() throws NullPointerException, IllegalArgumentException {
 
 
 # Enum
+
+**enum**  
+Перечесления. Набор логически связанных констант
+
+```java
+enum Color {
+    RED("#FF0000"),
+    GREEN("#00FF00"),
+    BLUE("#0000FF"), ;
+    
+    private String code;
+    
+    Color(String code) {
+        this.code = code;
+    }
+    
+    public String getCode() { 
+        return code;
+    }
+}
+```
 
 
 
