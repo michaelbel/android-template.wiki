@@ -1,16 +1,11 @@
-# Components
+[Optimize for Doze and App Standby](https://d.android.com/training/monitoring-device-state/doze-standby)
 
-[**Activity**](https://d.android.com/reference/android/app/Activity)  
-Представляет UI и функциональность, видимыe пользователю
+**Components**  
+Activity, Service, BroadcastReceiver, ContentProvider
 
-[**Service**](https://d.android.com/guide/components/services)  
-Используется для выполнения долгих операций, которые не требуют взаимодействия с пользователем
 
-[**BroadcastReceiver**](https://d.android.com/reference/android/content/BroadcastReceiver)  
-Принимает и обрабатывает события, отправляемые внутри приложения или из других приложений
 
-[**ContentProvider**](https://d.android.com/reference/android/content/ContentProvider)  
-Используется для обмена данными с другими приложениями
+***
 
 
 
@@ -91,8 +86,10 @@ extras – объект Bundle, который содержит дополнит
 
 # Activity
 
-[Activity](https://d.android.com/reference/android/app/Activity)  
 [Restrictions on starting activities from the background](https://d.android.com/guide/components/activities/background-starts)
+
+[**Activity**](https://d.android.com/reference/android/app/Activity)  
+Представляет UI и функциональность, видимыe пользователю
 
 **Lifecycle**  
 • `onCreate()` – вызывается 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
@@ -438,12 +435,3 @@ Parcelable – это интерфейс, который совместно с �
 
 **Что быстрее parcelable или serializable?**  
 Быстрее Serializable. Существует расхожее мнение, что Serializable медленнее, чем Parcelable. Serializable использует рефлекшн и создает много дополнительных объектов, а в Parcelable разработчик сам указывает какие объекты сериализовать. Исходя из этого умозаключения, рекомендуется всегда использовать Parcelable. Но на самом деле такое сравнение Serializable и Parcelable не совсем честное. Дело в том, что в Serializable тоже есть режим «ручного управления». Чтобы не использовать рефлекшн и задать сериализуемые поля вручную, нужно использовать методы writeObject() и readObject() в serializable-классе. В этом случае Serializable работает быстрее, чем Parcelable
-
-
-
-***
-
-
-
-**В чем разница между Doze Mode и App Standby?**  
-Doze и App Standby введены в Android 6.0 (API level 23). Это функции ОС, которые ограничивают работу приложений в бэкграунде для сохранения заряда батарейки. Основная разница в том, что Doze Mode – это режим операционной системы, который применяется на все установленные приложения, а App Standby – это состояние конкретного приложения. Система входит в Doze Mode, когда девайс не используется и не стоит на зарядке. Система периодически выходит из Doze для выполнения отложенных фоновых задач. Приложение, которое находится в фоне определенный период времени, входит в режим App Standby. Когда девайс ставится на зарядку все приложения выходят из состояния Standby
