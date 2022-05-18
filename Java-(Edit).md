@@ -1,6 +1,7 @@
-**String Buffer**
-
-**String Builder**
+[Собеседование по Java — типы данных, переменные, операторы, циклы, массивы (вопросы и ответы)](https://javastudy.ru/interview/basics-types-operators-arrays)  
+[Собеседование по Java — ООП (вопросы и ответы). Часть 1](https://javastudy.ru/interview/java-oop)  
+[Собеседование по Java — ООП (вопросы и ответы). Часть 2](https://javastudy.ru/interview/java-oop2)  
+[Собеседование по Java — ООП (вопросы и ответы). Часть 3](https://javastudy.ru/interview/java-oop3)
 
 
 
@@ -26,6 +27,8 @@
 
 
 # Collections
+
+[Собеседование по Java — коллекции (Collections) (вопросы и ответы)](https://javastudy.ru/interview/collections)
 
 **Collection**  
 Базовый интерфейс для всех коллекций и других интерфейсов коллекций
@@ -141,6 +144,12 @@ ArrayList это список, реализованный на основе ма
 
 
 
+# Strings
+
+[Собеседование по Java — работа со строками (String in Java) (вопросы и ответы)](https://javastudy.ru/interview/strings)
+
+
+
 # Serialization
 
 **Serializable**  
@@ -234,13 +243,15 @@ final class Cat {
 
 
 
-# Generics
+# Input - Output
 
-wildcards
+[Собеседование по Java — потоки ввода/вывода (вопросы и ответы)](https://javastudy.ru/interview/input-output)
 
 
 
 # Exceptions
+
+[Собеседование по Java — исключения (exceptions) (вопросы и ответы)](https://javastudy.ru/interview/exceptions)
 
 **Checked Exceptions**  
 Проверенные (логические) исключения - ошибки при вызове стороннего API, когда мы можем повторить вызов, отменить его или обработать через try-catch. Такие исключения могут быть проверены во время компиляции: ClassNotFoundException, IOException, SQLException
@@ -314,7 +325,3 @@ WeakReference<StringBuilder> weakBuilder = new WeakReference(builder);
 ```java
 WeakHashMap<Int, String> map = new WeakHashMap<Int, String>();
 ```
-
-
-
-**Java Dynamic Proxy**  
