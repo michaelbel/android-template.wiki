@@ -356,21 +356,25 @@ RemoteViewsService используется для создания виджет
 [**ArrayMap**](https://d.android.com/reference/android/util/ArrayMap)  
 Коллекция, предназначенная для более эффективного использования памяти, чем традиционная HashMap
 ```kotlin
-val people: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
+val map: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 ```
 
 [**ArraySet**](https://d.android.com/reference/android/util/ArraySet)  
 Универсальная структура данных, для более эффективного использования памяти, чем традиционный HashSet.
 ```kotlin
-val people: ArraySet<String> = arraySetOf("Tom", "Sam", "Bob")
+val set: ArraySet<String> = arraySetOf("Tom", "Sam", "Bob")
 ```
 
 [**ConcurrentHashMap**](https://d.android.com/reference/java/util/concurrent/ConcurrentHashMap)  
+Хэш-таблица, поддерживающая полный параллелизм извлечений и высокий ожидаемый параллелизм для обновлений.
 ```kotlin
+val map: ConcurrentHashMap<Int, String> = ConcurrentHashMap()
 ```
 
 [**CopyOnWriteArrayList**](https://d.android.com/reference/java/util/concurrent/CopyOnWriteArrayList)  
+Поточно-ориентированный вариант ArrayList в котором все изменяющие операции ( add, set, и т. д.) реализуются путем создания новой копии базового массива
 ```kotlin
+val list: CopyOnWriteArrayList<String> = CopyOnWriteArrayList()
 ```
 
 
