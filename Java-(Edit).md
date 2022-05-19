@@ -247,6 +247,15 @@ final class Cat {
 
 [Собеседование по Java — потоки ввода/вывода (вопросы и ответы)](https://javastudy.ru/interview/input-output)
 
+**InputStream/OutputStream**  
+Bite-oriented streams. Байтовые потоки. В случае ошибки - IOException
+
+**Reader/Writer**  
+Character-oriented streams. Символьные потоки. В случае ошибки - IOException
+
+**BufferedInputStream/BufferedOutputStream & BufferedReader/BufferedWriter**  
+Классы-надстройки наделяют существующий поток дополнительными свойствами. Буферизируют поток и повышают производительность
+
 
 
 # Exceptions
