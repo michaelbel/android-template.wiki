@@ -66,26 +66,34 @@
 Мутабельный SharedFlow
 
 **[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
-Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам
+Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам. Основное отличие - возможность синхронно считать последнее полученное значение value
 
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
 Мутабельный StateFlow
 
 **asStateFlow**  
-```kotlin
 Конвертирует мутабельный flow в иммутабельный (только для чтения)
-```
 
 **stateIn**  
-Преобразует холодный поток в горячий. Возвращает оператор StateFlow. Холодные потоки создаются по запросу и выдают данные при наблюдении за ними. Горячие потоки всегда активны и могут выдавать данные независимо от того, наблюдают за ними или нет.
-
-Оператор stateInполезен в ситуациях, когда имеется холодный поток, предоставляющий обновления значения некоторого состояния, создание и/или обслуживание которого требует больших затрат, но имеется несколько подписчиков, которым необходимо собирать самое последнее значение состояния.
+Преобразует холодный поток в горячий. Возвращает оператор StateFlow. Полезен в ситуациях, когда имеется холодный поток, предоставляющий обновления значения некоторого состояния, создание и/или обслуживание которого требует больших затрат, но имеется несколько подписчиков, которым необходимо собирать самое последнее значение состояния
 ```kotlin
+val stateFlow: StateFlow<Int> = flow
+    .stateIn(
+        scope = viewModelScope,
+        started = SharingStarted.WhileSubscribed(5_000),
+        initialValue = 0
+    )
 ```
 
 **shareIn**  
 Преобразует холодный поток в горячий. Возвращает оператор SharedFlow
 ```kotlin
+val sharedFlow: SharedFlow<Int> = flow
+    .shareIn(
+        scope = viewModelScope,
+        started = SharingStarted.Lazily,
+        replay = 0
+    )
 ```
 
 **callbackFlow**  
