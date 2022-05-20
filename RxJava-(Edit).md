@@ -125,7 +125,7 @@ Scheduler.from(Executors.newFixedThreadPool(n)) // ограничить коли
 Работает как Observable, но поддерживает backpressure по умолчанию
 
 **Backpressure**  
-Ситуация, когда observable выдает элементы быстрее, чем оператор или подписчик может использовать. Например Observable создает 1000 элементов в секунду, а Observer обрабатывает 1 элемент в секунду. Observable имеет бесконечный буфер, в который будут добавляться элементы до тех пор, пока не случится OutOfMemoryError. BackpressureStrategy – это enum, который задает стратегию обработки backpressure  
+Ситуация, когда observable выдает элементы быстрее, чем оператор или подписчик может использовать. Observable имеет бесконечный буфер, в который будут добавляться элементы до тех пор, пока не случится OutOfMemoryError. BackpressureStrategy – это enum, который задает стратегию обработки backpressure  
 Значения BackpressureStrategy:  
 • `BackpressureStrategy.MISSING` - стратегия не установлена      
 • `BackpressureStrategy.ERROR` - в случае backpressure бросает исключение MissingBackpressureException  
