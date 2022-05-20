@@ -125,12 +125,20 @@ Scheduler.from(Executors.newFixedThreadPool(n)) // ограничить коли
 Работает как Observable, но поддерживает backpressure по умолчанию
 
 **Backpressure**  
-Это ситуация, когда Rx-продюсер производит больше элементов, чем может обработать консьюмер. Например Observable создает 1000 элементов в секунду, а Observer обрабатывает 1 элемент в секунду. Observable имеет бесконечный буфер, в который будут добавляться элементы до тех пор, пока не случится OutOfMemoryError. В случаях когда возможна ситуация backpressure, следует использовать Flowable в качестве Rx-стрима. Flowable можно создать из Observable методом toFlowable(), который принимает объект типа BackpressureStrategy как параметр. BackpressureStrategy – это enum, который задает стратегию обработки backpressure. Значения BackpressureStrategy:  
-MISSING. Продюсер не имеет стратегию работы с backpressure. В этом случае консьюмер должен решать проблему переполнения. Эта конфигурация полезна в случае, когда обработка backpressure задается операторами onBackpressure...(). Если backpressure не обрабатывается, то будет брошено исключение MissingBackpressureException    
-• BackpressureStrategy.ERROR. В случае backpressure бросается исключение MissingBackpressureException  
-• BackpressureStrategy.BUFFER. Все элементы добавляются в буфер, пока не будут обработаны консьюмером  
-• BackpressureStrategy.DROP. Все новые элементы, которые консьюмер не успевает обработать, удаляются и не доставляются консьюмеру  
-• BackpressureStrategy.LATEST. Стратегия противоположная Drop. Консьюмер получает только самый последний элемент, созданный продюсером, когда освобождается
+Ситуация, когда observable выдает элементы быстрее, чем оператор или подписчик может использовать. Например Observable создает 1000 элементов в секунду, а Observer обрабатывает 1 элемент в секунду. Observable имеет бесконечный буфер, в который будут добавляться элементы до тех пор, пока не случится OutOfMemoryError. BackpressureStrategy – это enum, который задает стратегию обработки backpressure  
+Значения BackpressureStrategy:  
+• `BackpressureStrategy.MISSING` - стратегия не установлена      
+• `BackpressureStrategy.ERROR` - в случае backpressure бросает исключение MissingBackpressureException  
+• `BackpressureStrategy.BUFFER` - буфер будет расширяться каждый раз, когда ему потребуется больше памяти. Его первоначальный размер составляет 128 элементов  
+• `BackpressureStrategy.DROP` - если потребитель занят обработкой данных, эта стратегия буквально отбрасывает все значения, которые не могут быть обработаны  
+• `BackpressureStrategy.LATEST` - также отбрасывает неиспользуемые значения, но кэширует последнее. Его можно сравнить с БУФЕРОМ с постоянным размером в 1 элемент. Благодаря этому, когда потребитель запрашивает новое значение, он всегда получает самое последнее
+
+```kotlin
+Flowable.create<Int>({ emitter: FlowableEmitter<Int> ->
+    repeat(1_000) { count -> emitter.onNext(count) }
+}, BackpressureStrategy.BUFFER)
+    .subscribe { println(it) }
+```
 
 
 
