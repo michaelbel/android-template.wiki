@@ -59,6 +59,9 @@
 
 # Flow
 
+**Типы функций над потоками?**  
+В зависимости от того, возвращают они конкретное значение или обработанный поток функции делятся на: терминальные и промежуточные. Терминальные функции потоков представляют suspend-функции, которые позволяют получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold. Промежуточные функции принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
+
 **[Flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html)**  
 Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
 
@@ -557,11 +560,5 @@ nameFlow.onEmpty {
 } // Bob, Alice
 ```
 
-
-
-***
-
-
-
-**Типы функций над потоками?**  
-В зависимости от того, возвращают они конкретное значение или обработанный поток функции делятся на: терминальные и промежуточные. Терминальные функции потоков представляют suspend-функции, которые позволяют получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold. Промежуточные функции принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
+**conflate()**  
+В случае нескольких вызовов emit равно обработает все, но соберет только последний вызов
