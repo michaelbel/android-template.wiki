@@ -12,13 +12,52 @@ Subject – это абстрактный класс в RxJava, одноврем
 **observeOn**  
 Влияет на операторы ниже. Если указан только observeOn - все операторы будут выполняться в текущем потоке, а операторы, расположенные ниже observeOn будут переключаться на поток, указанный в observeOn
 
+**map()**  
+Обрабатывает отправленный объект и преобразует его в другой объект
+```kotlin
+Observable.just(1, 2, 3)
+    .map { number: Int -> number * number }
+    .subscribe { number: Int -> println(number) } // output: 1, 4, 9
+```
+
 **flatMap()**  
+Обрабатывает отправленный объект и преобразует его в другой объект типа Observable
+```kotlin
+Observable.just(1, 2, 3)
+    .flatMap { number: Int -> Observable.just(number * number) }
+    .subscribe { number: Int -> println(number) } // output: 1, 4, 9
+```
 
 **concatMap()**  
+Похож на flatMap
+```kotlin
+Observable.just(1, 2, 3)
+    .concatMap { number: Int -> Observable.just(number * number) }
+    .subscribe { number: Int -> println(number) } // output: 1, 4, 9
+```
+
+**distinct()**  
+Отфильтровать повторяющиеся события
+```kotlin
+Observable.just(1, 1, 2, 2, 3, 3)
+    .distinct()
+    .subscribe { number: Int -> println(number) } // output: 1, 2, 3
+```
 
 **switchMap()**  
 
+doOnNext()
+
+**onSubscribe()**  
+Выполняется во время подписки наблюдателя
+
+**onNext()**  
+
 **onError()**  
+Метод для отправки исключения
+
+**onComplete()**  
+Уведомляет о завершении передачи данных
 
 
 
