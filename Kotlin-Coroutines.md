@@ -1,3 +1,5 @@
+Отличие от потоков: если поток в Java чего-то ожидает - от блокируется и держит это ресурс и никому не дает его использовать: жадный, я ничего не делаю и другим ничего не дам. Корутина когда чего-то ожидает - приостанавливается и освобождает поток на котором работала, передает поток кому-то кто в нем нуждается, когда результат готов корутина найдет первый свободный поток и продолжит дальше работать на нем. Меньше блокировок - больше операций
+
 [Kotlin coroutines on Android](https://developer.android.com/kotlin/coroutines)  
 [Flows on Android](https://developer.android.com/kotlin/flow)  
 [Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)  
