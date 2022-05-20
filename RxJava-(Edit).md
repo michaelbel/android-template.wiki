@@ -21,7 +21,7 @@ Observable.just(1, 2, 3)
 ```
 
 **flatMap()**  
-Обрабатывает отправленный объект и преобразует его в другой объект типа Observable
+Обрабатывает отправленный объект и преобразует его в другой объект типа Observable. Может чередовать элементы при генерировании, т.е. порядок генерируемых элементов не сохраняется
 ```kotlin
 Observable.just(1, 2, 3)
     .flatMap { number: Int -> Observable.just(number * number) }
@@ -29,11 +29,19 @@ Observable.just(1, 2, 3)
 ```
 
 **concatMap()**  
-Похож на flatMap
+Похож на flatMap, но сохраняет порядок элементов
 ```kotlin
 Observable.just(1, 2, 3)
     .concatMap { number: Int -> Observable.just(number * number) }
     .subscribe { number: Int -> println(number) } // output: 1, 4, 9
+```
+
+**switchMap()**  
+Отменяет подписку на предыдущий исходный Observable всякий раз, когда начинает испускаться новый элемент, таким образом всегда испуская элементы из текущего Observable
+```kotlin
+Observable.just(1, 2, 3)
+    .switchMap { number: Int -> Observable.just(number * number) }
+    .subscribe { number: Int -> println(number) } // output: 1, 2, 3
 ```
 
 **distinct()**  
@@ -43,21 +51,6 @@ Observable.just(1, 1, 2, 2, 3, 3)
     .distinct()
     .subscribe { number: Int -> println(number) } // output: 1, 2, 3
 ```
-
-**switchMap()**  
-
-doOnNext()
-
-**onSubscribe()**  
-Выполняется во время подписки наблюдателя
-
-**onNext()**  
-
-**onError()**  
-Метод для отправки исключения
-
-**onComplete()**  
-Уведомляет о завершении передачи данных
 
 
 
