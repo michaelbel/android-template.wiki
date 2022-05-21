@@ -70,10 +70,10 @@ Hot observable. Всегда активны и выдают данные нез�
 # Architecture Patterns
 
 **MVP**  
-Model-View-Presenter. Взаимодействие Presenter и View построено через интерфейс
+Model-View-Presenter. Взаимодействие Presenter и View построено через интерфейс. View знает про Presenter и наоборот. Two-way binding
 
 **MVVM**  
-Model-View-ViewModel. Взаимодействие ViewModel и View построено через LiveData. ViewModel ничего не знает про View
+Model-View-ViewModel. Взаимодействие ViewModel и View построено через LiveData. ViewModel ничего не знает про View. Unidirectional data flow
 
 
 
