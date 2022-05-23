@@ -22,11 +22,11 @@ Java Archive. Содержит классы Java, может использов�
 [**aar**](https://d.android.com/studio/projects/android-library)  
 Android Archive. Аналогичен модулю приложения Android. Может включать исходный код (классы и методы Java), файлы ресурсов, манифест. Может содержать библиотеки C/C++
 
-[**ANRs**](https://d.android.com/topic/performance/vitals/anr)  
+[**ANR**](https://d.android.com/topic/performance/vitals/anr)  
 Application Not Responding – системный диалог для пользователя, когда приложение зависает. Отображается если: не поступает ответа от UI (нажатие на экран) за 5 сек, broadcastReceiver не завершил выполнение за 10 сек. Частая причина ANR – IO-операции в главном потоке (чтение/запись в бд)
 
-[**Android Interface Definition Language (AIDL)**](https://d.android.com/guide/components/aidl)  
-Язык межпроцессного взаимодействия. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов Parcelable и Serializable
+[**AIDL**](https://d.android.com/guide/components/aidl)  
+Android Interface Definition Language. Язык межпроцессного взаимодействия. Разные процессы не имеют общего пространства памяти, поэтому данные между процессами передаются через сообщения. Интерфейс передачи данных создается на языке AIDL. AIDL поддерживает передачу объектов Parcelable и Serializable
 
 
 
@@ -132,16 +132,6 @@ Native Development Kit – набор инструментов, которые �
 
 **ksp**  
 Kotlin Symbol Processing - используется для легковесных подключаемых модулей. Работает до 2 раз быстрее kapt, не привязан к JVM, минимизирует время сборки
-
-**Java version**  
-```shell
-java -version
-```
-
-**Получить SHA-1**  
-```shell
-./gradlew signinReport
-```
 
 
 
