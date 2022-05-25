@@ -415,3 +415,29 @@ Parcelable – это интерфейс, который совместно с �
 
 **Что быстрее parcelable или serializable?**  
 Быстрее Serializable. Существует расхожее мнение, что Serializable медленнее, чем Parcelable. Serializable использует reflection и создает много дополнительных объектов, а в Parcelable разработчик сам указывает какие объекты сериализовать. Исходя из этого, рекомендуется всегда использовать Parcelable. Но на самом деле такое сравнение Serializable и Parcelable не совсем честное. Дело в том, что в Serializable тоже есть режим «ручного управления». Чтобы не использовать reflection и задать сериализуемые поля вручную, нужно использовать методы writeObject() и readObject() в serializable-классе. В этом случае Serializable работает быстрее, чем Parcelable
+
+
+
+# LruCache
+
+[**LruCache**](https://d.android.com/reference/android/util/LruCache)  
+Кэш, который содержит ссылки на ограниченное количество значений. При каждом доступе к объекту оно перемещается в начало очереди. При добавлении объекта, если кэш переполнен, значение в конце вытесняется и может быть собрано сборщиком мусора. По умолчанию размер кэша измеряется количеством записей. Следует использовать, когда загрузка ресурсов влияет на отзывчивость приложения (хранить эскизы изображений)
+```kotlin
+val maxMemory: Long = Runtime.getRuntime().maxMemory() / 1024
+val cacheSize: Int = (maxMemory / 8).toInt()
+
+val lruCache: BitmapCache = BitmapCache(cacheSize)
+
+class BitmapCache(maxSize: Int): LruCache<String, Bitmap>(maxSize) {
+
+    fun getBitmapFromMemory(key: String): Bitmap? {
+        return this.get(key)
+    }
+
+    fun setBitmapToMemory(key: String, bitmap: Bitmap) {
+        if (getBitmapFromMemory(key) == null) {
+            this.put(key, bitmap)
+        }
+    }
+}
+```
