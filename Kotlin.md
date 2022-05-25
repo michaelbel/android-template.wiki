@@ -541,15 +541,22 @@ object RuntimeError: Error
 • Могут реализовывать интерфейсы и наследоваться от других open-классов. Если имена параметров совпадают в обоих классах их можно переопределить (должны быть также open)
 
 **Methods**  
-• `equals()` - сравнивает два объекта на равенство  
+• `equals()` - сравнивает два объекта  
 • `hashCode()` - возвращает хеш-код объекта  
 • `toString()` - возвращает строковое представление объекта  
 • `copy()` - копирует данные объекта в другой объект
 
 ```kotlin
-data class Person(val name: String, val age: Int)
-val alice: Person = Person("Alice", 24)
-val (name, age) = alice // Декомпозиция на переменные
+open class Man {
+    open val name: String = "John"
+}
+
+data class Person(
+    override val name: String,
+    val age: Int
+): Man(), Serializable
+val alice: Person = Person("Alice", age = 24)
+val (name, age) = alice // декомпозиция на переменные
 ```
 
 
