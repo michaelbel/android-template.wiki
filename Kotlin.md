@@ -555,7 +555,9 @@ data class Person(
     override val name: String,
     val age: Int
 ): Man(), Serializable
+
 val alice: Person = Person("Alice", age = 24)
+
 val (name, age) = alice // декомпозиция на переменные
 ```
 
