@@ -46,7 +46,6 @@ class Car(
     var engine: Engine
 )
 ```
-```
 
 
 # Object-Oriented Programming (OOP)
