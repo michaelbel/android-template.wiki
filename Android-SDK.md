@@ -382,7 +382,8 @@ val list: CopyOnWriteArrayList<String> = CopyOnWriteArrayList()
 # Concurrent
 
 [Thread Annotations](https://developer.android.com/studio/write/annotations#thread-annotations)  
-[Как работает UI в Android. Не все так сложно](https://habr.com/ru/post/665806)
+[Как работает UI в Android. Не все так сложно](https://habr.com/ru/post/665806)  
+[Main Loop (Главный цикл) в Android Часть 1. Пишем свой цикл](https://habr.com/ru/company/cian/blog/588314)
 
 Thread safe (потокобезопасный) - может быть безопасно вызван из любого потока
 
@@ -417,8 +418,8 @@ handler.post {
 }
 ```
 
-**Activity.runOnUiThread**  
-Изменить View из фонового потока. Под капотом отправляет Runnable через Handler в Looper главного потока
+**runOnUiThread**  
+Метод Activity. Изменить View из фонового потока. Под капотом отправляет Runnable через Handler в Looper главного потока
 
 
 
