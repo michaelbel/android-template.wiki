@@ -382,6 +382,7 @@ val list: CopyOnWriteArrayList<String> = CopyOnWriteArrayList()
 # Concurrent
 
 [Thread Annotations](https://developer.android.com/studio/write/annotations#thread-annotations)  
+[Как работает UI в Android. Не все так сложно](https://habr.com/ru/post/665806)
 
 Thread safe (потокобезопасный) - может быть безопасно вызван из любого потока
 
@@ -391,20 +392,33 @@ Thread safe (потокобезопасный) - может быть безоп�
 **Worker Thread**  
 Просто еще один поток для фоновых операций, чтобы не прерывать выполнение пользовательского интерфейса
 
-[**Message**](https://d.android.com/reference/android/os/Message)  
-Определяет сообщение, содержащее описание и произвольный объект данных, которое можно отправить в Handler
+[**Looper**](https://d.android.com/reference/android/os/Looper)  
+Бесконечный цикл, который получает из очереди MessageQueue сообщения и выполняет их. Чтобы создать Looper, нужно вызвать метод [Looper.prepare()](https://developer.android.com/reference/android/os/Looper). После этого метод Looper.prepare() сохраняет созданный объект Looper в ThreadLocal. Looper у потока может быть только один
+
+**ThreadLocal**  
+Это просто ConcurrentHashMap<Thread, T>, коллекция, в которой ключом является объект потока, а значением любой объект который нам нужен. Этот Map позволяет внутри потока достать объект предназначенный для него в любой момент времени. Из любого потока можно через Looper.myLooper() получить лупер, связанный с текущим потоком. При условии, что Looper есть в этом потоке
 
 [**MessageQueue**](https://d.android.com/reference/android/os/MessageQueue)  
-Содержит список сообщений, которые должны быть отправлены Looper
+Специальная очередь из объектов Message, простой односвязный список. Модель построенная на очереди и сообщениях позволяет откладывать выполнение задачи, отменять не нужные задачи и самое важное: эта модель позволяет делать GUI в одном потоке. Один поток позволяет не париться о том, меняет ли эту View какой-то другой поток или нет
+
+[**Message**](https://d.android.com/reference/android/os/Message)  
+Сообщение, содержащее описание и произвольный объект данных, которое можно отправить в Handler. Message можно создать через обычный конструктор, однако так лучше не делать. Для создания лучше использовать метод Message.obtain(). Message.obtain() возвращает объект Message из пула. Сделано это для оптимизации, чтобы не тратить память каждый раз когда там нужен Message. В этом пуле может быть максимум 50 сообщений. Если все сообщения пула используются, то Message.obtain() создает и возвращает новый объект Message. Методы:  
+• `callback` - runnable, который выполнит Looper  
+• `next` - ссылка на следующий Message  
+• `time` - отметка времени, когда сообщение должно быть выполнено
 
 [**Handler**](https://d.android.com/reference/android/os/Handler)  
-Управляет потоками в приложении. Механизм, который позволяет работать с очередью сообщений между потоками. Он привязан к конкретному потоку и работает с его очередью. Handler умеет помещать сообщения в очередь. При этом он ставит самого себя в качестве получателя этого сообщения. И когда приходит время, система достает сообщение из очереди и отправляет его адресату (т.е. в Handler) на обработку
+Отправляет сообщения (Message) через MessageQueue в Looper. Handler предоставляет удобный API для отправки Message в Looper. В примере ниже мы создаем Runnable с вызовом метод doSmth(), далее Handler обернет этот Runnable в Message и отправит в Looper который его выполнит. Когда вызываем метод post, переданный Runnable оборачивается в Message и отправляется на Looper потока. Асинхронность UI обусловлена вызовом методов жизненного цикла через Looper. Каждый раз когда мы создаем транзакцию для показа фрагмента, после вызова метода commit эта транзакция отправляется через Handler в Looper главного потока. Эта транзакция выполняется позже. Это же происходит и с показом новой Activity, анимациями и многими другими вещами
+```kotlin
+val looper: Looper = requireNotNull(Looper.myLooper())
+val handler: Handler = Handler(looper)
+handler.post { 
+    doSmth() 
+}
+```
 
-[**HandlerThread**](https://d.android.com/reference/android/os/HandlerThread)  
-HandlerThread – это наследник класса Thread, который создан для облегчения работы с лупером. При старте потока HandlerThread, looper инициализируется методом Looper.prepare() и вызывается HandlerThread.onLooperPrepared(). Этот метод можно переопределить в наследнике класса HandlerThread и использовать для выполнения подготовки перед зацикливанием лупера. По-умолчанию onLooperPrepared() имеет пустую реализацию. После onLooperPrepared() HandlerThread вызывает looper.loop(). Метод HandlerThread.getThreadHandler() возвращает объект Handler, который создается на связанном с тредом лупере. Также HandlerThread имеет методы quit() и quitSafe(), которые делегируют вызовы на соответствующие методы класса Looper
-
-[**Looper**](https://d.android.com/reference/android/os/Looper)  
-Обрабатывает сообщения MessageQueue
+**Activity.runOnUiThread**  
+Изменить View из фонового потока. Под капотом отправляет Runnable через Handler в Looper главного потока
 
 
 
