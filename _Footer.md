@@ -4,8 +4,8 @@
 [Android Releases](https://github.com/michaelbel/android-app-template/wiki/Android-Releases) • 
 [Android SDK](https://github.com/michaelbel/android-app-template/wiki/Android-SDK) • 
 [Android Views](https://github.com/michaelbel/android-app-template/wiki/Android-Views) • 
+[Basic](https://github.com/michaelbel/android-app-template/wiki/Basic) • 
 [Design](https://github.com/michaelbel/android-app-template/wiki/Design) • 
-[Develop](https://github.com/michaelbel/android-app-template/wiki/Develop) • 
 [Git](https://github.com/michaelbel/android-app-template/wiki/Git) • 
 [GitHub](https://github.com/michaelbel/android-app-template/wiki/GitHub) • 
 [Java](https://github.com/michaelbel/android-app-template/wiki/Java) • 
