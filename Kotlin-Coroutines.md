@@ -86,6 +86,12 @@ jobs.forEach { println(it.await()) }
 
 
 
+# Exceptions
+
+**CancellationException**  
+Специальное исключение для обработки отмены выполнения корутин
+
+
 # Flow
 
 **Типы функций над потоками?**  
