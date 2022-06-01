@@ -1,7 +1,7 @@
 **Kotlin features, которых нет в Java**  
-• Null Safety  
-• Extension Functions  
-• Именованные аргументы  
+• Null safety  
+• Extension functions  
+• Named arguments  
 • Выведение типов
 
 **Basic types**  
