@@ -368,18 +368,6 @@ val map: ArrayMap<Int, String> = arrayMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 val set: ArraySet<String> = arraySetOf("Tom", "Sam", "Bob")
 ```
 
-[**ConcurrentHashMap**](https://d.android.com/reference/java/util/concurrent/ConcurrentHashMap)  
-Хэш-таблица, поддерживающая полный параллелизм извлечений и высокий ожидаемый параллелизм для обновлений.
-```kotlin
-val map: ConcurrentHashMap<Int, String> = ConcurrentHashMap()
-```
-
-[**CopyOnWriteArrayList**](https://d.android.com/reference/java/util/concurrent/CopyOnWriteArrayList)  
-Поточно-ориентированный вариант ArrayList в котором все изменяющие операции ( add, set, и т. д.) реализуются путем создания новой копии базового массива
-```kotlin
-val list: CopyOnWriteArrayList<String> = CopyOnWriteArrayList()
-```
-
 
 
 # Concurrent
