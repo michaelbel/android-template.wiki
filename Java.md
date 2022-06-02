@@ -120,7 +120,6 @@ int[] numbers = new int[10];
 ```java
 List<String> list = List.of(); // только для чтения
 List<String> list = new ArrayList<>();
-List<String> synchronizedList = Collections.synchronizedList(list); // получить синхронизированную потокобезопасную коллекцию из не синхронизированной
 ```
 
 **ArrayList**  
@@ -222,8 +221,28 @@ TreeMap<Integer, String> map = new TreeMap<>();
 
 Потокобезопасные коллекции, при итерировании не бросают ConcurrentModificationException
 
+**synchronized List**  
+Потокобезопасный List
+```java
+List<String> synchronizedList = Collections.synchronizedList(list);
+```
+
+**synchronized Set**  
+Потокобезопасный Set
+``java
+Set<String> synchronizedSet = Collections.synchronizedSet(new HashSet<>());
+```
+
+**synchronized HashMap**  
+• синхронизация на уровне объекта (дает доступ только 1 потоку и блокирует для остальных)  
+• get set приводят к блокировке (блокировка всей коллекции = расходы на производительность)  
+• можем иметь 1 null в качестве ключа и сколько угодно null значений
+```java
+Map<String, String> synchronizedMap = Collections.synchronizedMap(new HashMap<>());
+```
+
 **CopyOnWriteArrayList**  
-Потокобезопасный ArrayList
+Потокобезопасный ArrayList  
 • операции add, set, remove созданиют новую копию внутреннего массива (копируются только ссылки на объекты)  
 ```java
 List<String> list = new CopyOnWriteArrayList<>();
@@ -242,16 +261,11 @@ Set<String> set = new CopyOnWriteArraySet<>();
 • чтение происходит быстро, не требует блокировки и выполняются параллельно  
 • запись часто выполняется с блокировкой  
 • map делится на сегменты, каждый - потокобезопасная таблица  
-• если capacity - 16, значит 16 потоков могут одновременно работать с map
+• если capacity - 16, значит 16 потоков могут одновременно работать с map  
 • не допускает null в ключах и значениях
 ```java
 Map<String, String> map = new ConcurrentHashMap<>();
 ```
-
-**syncronized HashMap**  
-• синхронизация на уровне объекта (дает доступ только 1 потоку и блокирует для остальных)  
-• get set приводят к блокировке (блокировка всей коллекции = расходы на производительность)  
-• можем иметь 1 null в качестве ключа и сколько угодно null значений
 
 
 
