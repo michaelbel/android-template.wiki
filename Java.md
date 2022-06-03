@@ -229,7 +229,7 @@ List<String> synchronizedList = Collections.synchronizedList(list);
 
 **synchronized Set**  
 Потокобезопасный Set
-``java
+```java
 Set<String> synchronizedSet = Collections.synchronizedSet(new HashSet<>());
 ```
 
