@@ -3,6 +3,19 @@ View, которая может отображаться в другом про�
 
 
 
+# Animations
+
+[**ValueAnimator**](https://d.android.com/reference/android/animation/ValueAnimator)  
+Представляет механизм для запуска анимаций, вычисления анимированных значений и установки их для целевых объектов
+
+[**ObjectAnimator**](https://d.android.com/reference/android/animation/ObjectAnimator)  
+Наследуется от ValueAnimator. Обеспечивает поддержку анимации свойств целевых объектов. Анимации можно создавать из кода и xml
+
+[**ViewPropertyAnimator**](https://d.android.com/reference/android/view/ViewPropertyAnimator)  
+Вызывается через `View.animate()`. Подходит для выполнения нескольких анимаций одновременно
+
+
+
 # View
 
 [Creating a View Class](https://d.android.com/training/custom-views/create-view)  
