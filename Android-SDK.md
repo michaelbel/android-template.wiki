@@ -87,14 +87,15 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 • `onCreate()` – вызывается 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
 • `onStart()` – activity отрисована и видна пользователю  
 • `onResume()` – вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем  
-• `onPause()` – метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity  
+• `onPause()` – метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity, но она остается видимой  
 • `onStop()` – метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю  
 • `onDestroy()` – метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой
 
 **Samples**  
-• Пользователь жмет Home - вызывается onPause() - onStop, когда пользователь откроет приложение снова вызывается onStart() - onResume()  
-• Пользователь переход на другую Activity внутри приложения методом startActivity() - вызывается onPause() - onStop, пользователь возвращается на предыдущую Activity - вызывается onStart() - onResume()  
-• Пользователь меняет ориентацию экрана - Activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
+• Сворачиваем приложение: onPause() - onStop, разворачиваем: onStart() - onResume()  
+• При переходе в recent menu (task manager) никакие методы lifecycle не вызываются, onPause() редко вызывается без onStop()  
+• Переход на другую Activity внутри приложения методом startActivity() - onPause() - onStop, возвращаемся на предыдущую: onStart() - onResume()  
+• При смене ориентации экрана activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
 • Очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
 
 **Launch Modes**  
