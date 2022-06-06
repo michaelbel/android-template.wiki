@@ -40,7 +40,7 @@ startActivity(Intent(context, MainActivity::class.java))
 ```
 
 **Implicit intent**  
-Неявный интент. Не содержит информацию о конкретном компоненте. Система использует косвенные атрибуты, такие как action, type и category для выбора стартуемого компонента. Механизм поиска компонента по атрибутам неявного интента называется Intent Resolution. Чаще всего используются для старта компонентов других приложений
+Неявный интент. Не содержит информацию о конкретном компоненте. Система использует косвенные атрибуты, такие как action, type и category для выбора стартуемого компонента. Механизм поиска компонента по атрибутам неявного интента называется Intent Resolution, использует intent filters. Чаще всего используются для старта компонентов других приложений
 ```kotlin
 startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 ```
@@ -221,7 +221,7 @@ API для планирования различных типов заданий
 # Fragment
 
 [**Fragment**](https://d.android.com/reference/android/app/Fragment)  
-Часть UI, внутри Activity. Получить ссылку на фрагмент из activity можно через методы `findFragmentByTag()` и `findFragmentById()`
+Часть UI, внутри Activity с lifecycle. Получить ссылку на фрагмент из activity можно через методы `findFragmentByTag()` и `findFragmentById()`
 
 **Чем отличается tag в методах add() и addToBackStack()?**  
 Tag в методе add() присваивается фрагменту. Fragment.getTag() возвращает этот тег. Тег фрагмента используется в методе findFragmentByTag(). Tag в методе addToBackStack() это на самом деле не tag, а name. Имя транзакции, которое присваивается объекту BackStackEntry и возвращается методом getName().
