@@ -93,7 +93,7 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 
 **Samples**  
 • Сворачиваем приложение: onPause() - onStop, разворачиваем: onStart() - onResume()  
-• Если смахнем через task manager: onPause() - onStop() - OnDestroy()  
+• Если смахнем через task manager: onPause() - onStop() - onDestroy()  
 • При переходе в recent menu (task manager) никакие методы lifecycle не вызываются, onPause() редко вызывается без onStop()  
 • Переход на другую Activity внутри приложения методом startActivity() - onPause() - onStop, возвращаемся на предыдущую: onStart() - onResume()  
 • При смене ориентации экрана activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
