@@ -315,10 +315,15 @@ Tag в методе add() присваивается фрагменту. Fragmen
 # Testing
 
 **UnitTest**  
-Тестирование бизнес-логики
+Тестирование бизнес-логики  
+• [JUnit](https://github.com/junit-team/junit5) - фреймворк тестирования для JVM  
+• [Robolectric](https://github.com/robolectric/robolectric) - среда модульного тестирования для Android  
+• [Mockito](https://github.com/mockito/mockito) - фреймворк для модульных тестов
 
 **AndroidTest**  
-Тестирование пользовательского интерфейса
+Тестирование пользовательского интерфейса  
+• [Espresso](https://developer.android.com/training/testing/espresso) - Фреймворк для UI тестов  
+• [Kaspresso](https://github.com/KasperskyLab/Kaspresso) - основан на Espresso, читаемый DSL
 
 
 
