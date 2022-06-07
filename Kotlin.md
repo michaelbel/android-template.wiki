@@ -431,13 +431,15 @@ fun <T> MutableList<T>.swap(index1: Int, index2: Int) {
     this[index1] = this[index2]
     this[index2] = tmp
 }
-
-interface IPost {
-    fun createPost()
+```
+```kotlin
+interface IAction {
+    fun someA(): Int
+    fun someB(): Int
 }
 
-fun IPost.removePost() {
-    printLn("Post removed")
+fun IAction.sum(): Int {
+    return someA() + someB()
 }
 ```
 
