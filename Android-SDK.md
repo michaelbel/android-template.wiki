@@ -84,11 +84,11 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 Представляет UI и функциональность, видимыe пользователю  
 • сворачиваем приложение: onPause() - onStop, разворачиваем: onStart() - onResume()  
 • смахиваем через task manager: onPause() - onStop() - onDestroy()  
-• переходим в task manager (recent menu) - никакие методы lifecycle не вызываются  
-• переходим на другую activity внутри приложения методом startActivity() - onPause() - onStop(), возвращаемся обратно - onStart() - onResume()  
-• меняем ориентацию экрана: activity пересоздается - onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
-• открываем DialogFragment - lifecycle methods не вызываются  
-• открываем permission dialog - onPause, диалог закрывается - onResume()  
+• переходим в task manager (recent menu): lifecycle methods не вызываются  
+• переходим на другую activity внутри приложения методом startActivity(): onPause() - onStop(), возвращаемся обратно: onStart() - onResume()  
+• смена ориентации, переключение темы (activity пересоздается): onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
+• открываем DialogFragment: lifecycle methods не вызываются  
+• открываем permission dialog: onPause(), закрываем: - onResume()  
 • очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
 
 **Lifecycle**  
