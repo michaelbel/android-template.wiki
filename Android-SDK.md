@@ -216,6 +216,9 @@ API для планирования различных типов заданий
 [RequiresPermission](https://d.android.com/reference/androidx/annotation/RequiresPermission)  
 [Request location permissions](https://d.android.com/training/location/permissions)
 
+**Runtime Permissions (Dangerous)**  
+Опасные разрешения, предоставляющие доступ к данным с ограниченным доступом и действиям, которые существенно влияют на систему и другие приложения. Начиная с API 23 перед перед выполнением опасных действий нужно запросить у пользователя разрешение в runtime  
+• dangerous samples: location, contacts, storage, contacts, phone calls, camera, microphone
 
 
 # Fragment
