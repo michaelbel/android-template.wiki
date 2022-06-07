@@ -321,7 +321,7 @@ Tag в методе add() присваивается фрагменту. Fragmen
 • [Mockito](https://github.com/mockito/mockito) - фреймворк для модульных тестов
 
 **AndroidTest**  
-Тестирование пользовательского интерфейса  
+Тестирование пользовательского интерфейса. Если UI не стабилен и часто меняется, тесты начинают блокировать пайплайн и приходится тратить время на их апдейт, а не на увеличение тестового покрытия  
 • [Espresso](https://developer.android.com/training/testing/espresso) - Фреймворк для UI тестов  
 • [Kaspresso](https://github.com/KasperskyLab/Kaspresso) - основан на Espresso, читаемый DSL
 
