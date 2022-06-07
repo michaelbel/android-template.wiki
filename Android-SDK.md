@@ -68,7 +68,7 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 Базовый класс для поддержания глобального состояния приложения. Создается перед любым другим классом при создании процесса приложения
 
 **Application.onCreate()**  
-Вызывается при запуске приложения до того, как будут созданы какие-либо activities, services или receivers (за исключением ContentProvider). Реализации должны быть максимально быстрыми (например, с использованием ленивой инициализации), поскольку время, затраченное на эту функцию, напрямую влияет на производительность
+Вызывается при запуске приложения до создания activity, service или receiver (за исключением ContentProvider). Реализации должны быть максимально быстрыми (например, с использованием ленивой инициализации), поскольку время, затраченное на эту функцию, напрямую влияет на производительность
 
 **registerActivityLifecycleCallbacks()**  
 Метод, позволяющий зарегистрировать коллбэк, сообщающий о вызове методов lifecycle всех activity в приложении
@@ -77,6 +77,7 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 
 # Activity
 
+[The Activity Lifecycle](https://d.android.com/guide/components/activities/activity-lifecycle)  
 [Restrictions on starting activities from the background](https://d.android.com/guide/components/activities/background-starts)  
 [Где хранятся данные onSaveInstanceState()?](https://itsobes.ru/AndroidSobes/gde-khraniatsia-dannye-onsaveinstancestate)
 
