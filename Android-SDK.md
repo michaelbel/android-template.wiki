@@ -81,7 +81,15 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 [Где хранятся данные onSaveInstanceState()?](https://itsobes.ru/AndroidSobes/gde-khraniatsia-dannye-onsaveinstancestate)
 
 [**Activity**](https://d.android.com/reference/android/app/Activity)  
-Представляет UI и функциональность, видимыe пользователю
+Представляет UI и функциональность, видимыe пользователю  
+• сворачиваем приложение: onPause() - onStop, разворачиваем: onStart() - onResume()  
+• смахиваем через task manager: onPause() - onStop() - onDestroy()  
+• переходим в task manager (recent menu) - никакие методы lifecycle не вызываются  
+• переходим на другую activity внутри приложения методом startActivity() - onPause() - onStop(), возвращаемся обратно - onStart() - onResume()  
+• меняем ориентацию экрана: activity пересоздается - onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
+• открываем DialogFragment - lifecycle methods не вызываются  
+• открываем permission dialog - onPause, диалог закрывается - onResume()  
+• очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
 
 **Lifecycle**  
 • `onCreate()` – вызывается 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
@@ -90,14 +98,6 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 • `onPause()` – метод симметричный onResume(), пользователь больше не может взаимодействовать с Activity, но она остается видимой  
 • `onStop()` – метод симметричный onStart(), вызывается, когда Activity больше не видна пользователю  
 • `onDestroy()` – метод симметричный onCreate(), вызывается перед тем, как Activity будет уничтожена системой
-
-**Samples**  
-• Сворачиваем приложение: onPause() - onStop, разворачиваем: onStart() - onResume()  
-• Если смахнем через task manager: onPause() - onStop() - onDestroy()  
-• При переходе в recent menu (task manager) никакие методы lifecycle не вызываются, onPause() редко вызывается без onStop()  
-• Переход на другую Activity внутри приложения методом startActivity() - onPause() - onStop, возвращаемся на предыдущую: onStart() - onResume()  
-• При смене ориентации экрана activity пересоздается: onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
-• Очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
 
 **Launch Modes**  
 • `standart` - Режим по умолчанию. Поведение Activity, установленного в этот режим, будет всегда создавать новую Activity, чтобы работать отдельно с каждым отправленным Intent. По сути, если для составления электронного письма отправлено 10 Intent-ов, должно быть запущено 10 Activity, чтобы обслуживать каждый Intent отдельно. В результате на устройстве может быть запущено неограниченное количество таких Activity  
