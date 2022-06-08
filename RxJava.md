@@ -1,5 +1,7 @@
 [RxJava: Reactive Extensions for the JVM](https://github.com/ReactiveX/RxJava)
 
+RxJava - базука с большой огневой мощью. Обычно не используется и половины ее возможностей. RxJava - это реактивное программирование и backpressure
+
 **Streams**  
 Observable, Single, Completable, Maybe, Flowable
 
