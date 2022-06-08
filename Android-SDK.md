@@ -88,6 +88,7 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 • переходим в task manager (recent menu): lifecycle methods не вызываются  
 • переходим на другую activity внутри приложения методом startActivity(): onPause() - onStop(), возвращаемся обратно: onStart() - onResume()  
 • смена ориентации, переключение темы (activity пересоздается): onPause() - onStop() - onDestroy() - onCreate() - onStart() - onResume()  
+• если activity будет убита из-за low memory могут не вызваться killable-методы onStop() и onDestroy() (onPause() до версии 3.0)  
 • открываем DialogFragment: lifecycle methods не вызываются  
 • открываем permission dialog: onPause(), закрываем: - onResume()  
 • очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
