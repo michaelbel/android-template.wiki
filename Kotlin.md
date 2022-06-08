@@ -546,13 +546,15 @@ val y: Int = 10 add 20
 
 # Collections
 
-Коллекции - контейнеры для хранения данных. Kotlin не имеет собственной библиотеки коллекций и полностью полагается на классы коллекций, которые предоставляет Java. В то же время эти коллекции в Kotlin расширяются дополнительными возможностями. В Kotlin коллекции разделяются на изменяемые (mutable) и неизменяемые (immutable) коллекции. Mutable-коллекция может изменяться, в нее можно добавлять, в ней можно изменять, удалять элементы. Immutable-коллекция также поддерживает добавление, замену и удаление данных, однако в процессе подобных операций коллекция будет заново пересоздаваться
+Коллекции - контейнеры для хранения данных  
+• kotlin полагается на коллекции Java  
+• делятся на mutable и immutable  
 
 **Iterable**  
 Находится на вершине коллекций. Все изменяемый коллекции реализуют интерфейс MutableIterable - он представляет функцию итератора для перебора коллекции
 
 **Collection**  
-Для изменения данных определен интерфейс MutableCollection, который расширяет интерфейс Collection и предоставляет методы для удаления и добавления элементов  
+Для изменения данных определен интерфейс MutableCollection, наследуется от Collection и предоставляет методы для удаления и добавления элементов  
 • add(element): добавляет элемент  
 • remove(element): удаляет элемент  
 • addAll(elements): добавляет набор элементов  
@@ -560,30 +562,43 @@ val y: Int = 10 add 20
 • clear(): удаляет все элементы из коллекции
 
 **List**  
-Представляет обычный список. MutableList - представляет изменяемый список
+Представляет обычный список на основе массива
 ```kotlin
-val people: List<String> = listOf("Tom", "Sam", "Bob", "Mike")
-val people: MutableList<String> = mutableListOf("Tom", "Sam", "Bob", "Mike")
-val people: ArrayList<String> = arrayListOf("Tom", "Sam", "Bob", "Mike") // java collections
+val list: List<String> = listOf("Tom", "Sam", "Bob", "Mike")
+```
+
+**MutableList**  
+Изменяемый список. Под капотом ArrayList
+```kotlin
+val list: MutableList<String> = mutableListOf("Tom", "Sam", "Bob", "Mike")
 ```
 
 **Set**  
-Представляет неупорядоченную коллекцию элементов, не допускающую дублирования элементов. MutableSet - предствляет изменяемую неупорядоченную коллекцию уникальных элементов. Интерфейс MutableSet реализуется следующими типами изменяемых наборов: LinkedHashSet: объединяет возможности хеш-таблицы и связанного списка, HashSet: представляет хеш-таблицу
+Представляет неупорядоченную коллекцию элементов, не допускающую дублирования элементов. Интерфейс MutableSet реализуется следующими типами изменяемых наборов: LinkedHashSet: объединяет возможности хеш-таблицы и связанного списка, HashSet: представляет хеш-таблицу
 ```kotlin
 val people: Set<String> = setOf("Tom", "Sam", "Bob", "Mike")
-val people: MutableSet<String> = mutableSetOf("Tom", "Sam", "Bob", "Mike")
 val people: HashSet<String> = hashSetOf("Tom", "Sam", "Bob", "Mike") // java collections
 val people: LinkedHashSet<String> = linkedSetOf("Tom", "Sam", "Bob", "Mike") // java collections
 ```
 
+**MutableSet**  
+Изменяемая неупорядоченная коллекция уникальных элементов
+```kotlin
+val people: MutableSet<String> = mutableSetOf("Tom", "Sam", "Bob", "Mike")
+```
+
 **Map**  
-Не расширяет Collection и представляет набор пар ключ-значение, где каждому ключу сопоставляет некоторое значение. Все ключи в коллекции являются уникальными. Изменяемые коллекции представлены интерфейсом MutableMap. Интерфейс MutableMap реализуется рядом коллекций: 
-HashMap: простейшая реализация интерфейса MutableMap, не гарантирует порядок элементов в коллекции, LinkedHashMap: представляет комбинацию HashMap и связанного списка
+Не расширяет Collection и представляет набор пар ключ-значение, где каждому ключу сопоставляет некоторое значение. Все ключи в коллекции являются уникальными. Интерфейс MutableMap реализуется рядом коллекций - HashMap: простейшая реализация интерфейса MutableMap, не гарантирует порядок элементов в коллекции, LinkedHashMap: представляет комбинацию HashMap и связанного списка
 ```kotlin
 val people: Map<Int, String> = mapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
-val people: MutableMap<Int, String> = mutableMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 val people: LinkedHashMap<Int, String> = linkedMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
 val people: HashMap<Int, String> = hashMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob") // java collections
+```
+
+**MutableMap**  
+Изменяемая коллекция Map
+```kotlin
+val people: MutableMap<Int, String> = mutableMapOf(1 to "Tom", 2 to "Sam", 3 to "Bob")
 ```
 
 
