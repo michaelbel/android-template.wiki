@@ -330,6 +330,9 @@ var complexProperty: Int
 
 # Lambdas
 
+**Lambda**  
+Функция без названия (анонимная функция). Можно присвоить переменной и передавать как значение. Под капотом статический класс Java с 1 методом, который создается только один раз для всех вызовов
+
 ```kotlin
 val printer: (String) -> Unit = { message: String -> 
     println(message) 
