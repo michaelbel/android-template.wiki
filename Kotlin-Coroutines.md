@@ -82,7 +82,7 @@ launch(newSingleThreadContext("Custom Thread")) {
 }
 ```
 
-**newFixedThreadPoolContext**  
+**newFixedThreadPoolContext()**  
 Позволяет создать собственный отдельный пул потоков. Все корутины по умолчанию выполняются в CommonPool. Все ресурсы будут освобождены после того как программа отработает. API деликатное, использовать осторожно
 ```kotlin
 val pool: ExecutorCoroutineDispatcher = newFixedThreadPoolContext(8, "myPool")
