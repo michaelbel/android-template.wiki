@@ -124,16 +124,16 @@ val pool: ExecutorCoroutineDispatcher = newFixedThreadPoolContext(8, "myPool")
 В зависимости от того, возвращают они конкретное значение или обработанный поток функции делятся на: терминальные и промежуточные. Терминальные функции потоков представляют suspend-функции, которые позволяют получать объекты из потока или возвращают какое-то конечное значение: collect, toList, toSet first, firstOrNull, last, lastOrNull, single, singleOrNull, count, reduce, fold. Промежуточные функции принимают поток и возвращают обработанный поток: combine, drop, filter, filterNot, filterNotNull, map, onEach, take, transform, zip
 
 **[Flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html)**  
-Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
+Cold flow. Асинхронный поток данных, который последовательно выдает значения и завершается нормально или с исключением
 
 **[SharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html)**  
-Горячий поток. Генерирует события, даже если вы не вызываете collect() на нем. Может иметь несколько подписчиков
+Hot flow. Генерирует события, даже если вы не вызываете collect() на нем. Может иметь несколько подписчиков
 
 **[MutableSharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-shared-flow/index.html)**  
 Мутабельный SharedFlow
 
 **[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
-Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам. Основное отличие - возможность синхронно считать последнее полученное значение value
+Hot flow. Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам. Основное отличие - возможность синхронно считать последнее полученное значение value
 
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
 Мутабельный StateFlow
