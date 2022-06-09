@@ -74,18 +74,18 @@ jobs.forEach { println(it.await()) }
 
 [Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
-**newSingleThreadContext**  
-Вручную запускает поток с указанным именем
+**newSingleThreadContext()**  
+Вручную запускает поток с указанным именем. API деликатное, использовать осторожно
 ```kotlin
 launch(newSingleThreadContext("Custom Thread")) {
-    println("Поток корутины: ${Thread.currentThread().name}")
+    println("coroutine flow: ${Thread.currentThread().name}")"
 }
 ```
 
 **newFixedThreadPoolContext**  
-Позволяет создать собственный отдельный пул потоков. Все корутины по умолчанию выполняются в CommonPool. Все ресурсы будут освобождены после того как программа отработает
+Позволяет создать собственный отдельный пул потоков. Все корутины по умолчанию выполняются в CommonPool. Все ресурсы будут освобождены после того как программа отработает. API деликатное, использовать осторожно
 ```kotlin
-val myPool = newFixedThreadPoolContext(8, "myPool")
+val pool: ExecutorCoroutineDispatcher = newFixedThreadPoolContext(8, "myPool")
 ```
 
 **Dispatcher.Default**  
@@ -101,7 +101,7 @@ val myPool = newFixedThreadPoolContext(8, "myPool")
 Выполнит suspend функции и обычные функции на main потоке по порядку
 
 **Dispatchers.Unconfined**  
-корутина не закреплена четко за определенным потоком или пулом потоков. Она запускается в текущем потоке до первой приостановки. После возобновления работы корутина продолжает работу в одном из потоков, который сторого не фиксирован. Разработчики языка Kotlin в обычной ситуации не рекомендуют использовать данный тип
+Корутина не закреплена четко за определенным потоком или пулом потоков. Она запускается в текущем потоке до первой приостановки. После возобновления работы корутина продолжает работу в одном из потоков, который сторого не фиксирован. Разработчики языка Kotlin в обычной ситуации не рекомендуют использовать данный тип
 
 
 
