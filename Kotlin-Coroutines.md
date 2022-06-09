@@ -75,8 +75,18 @@ jobs.forEach { println(it.await()) }
 [Coroutine context and dispatchers](https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html)
 
 **newSingleThreadContext**  
+Вручную запускает поток с указанным именем
+```kotlin
+launch(newSingleThreadContext("Custom Thread")) {
+    println("Поток корутины: ${Thread.currentThread().name}")
+}
+```
+
 **newFixedThreadPoolContext**  
-Позволяют вручную задать поток/пул для выполнения корутины
+Позволяет создать собственный отдельный пул потоков. Все корутины по умолчанию выполняются в CommonPool. Все ресурсы будут освобождены после того как программа отработает
+```kotlin
+val myPool = newFixedThreadPoolContext(8, "myPool")
+```
 
 **Dispatcher.Default**  
 Диспетчер по умолчанию используется, когда в области действия явно не указан другой диспетчер. Он представлен использует общий фоновый пул потоков. Этот диспетчер оптимизирован для выполнения задач с интенсивным использованием ЦП вне основного потока. Примеры использования включают сортировку списка и синтаксический анализ JSON
