@@ -1,7 +1,7 @@
 * [Home](https://github.com/michaelbel/android-app-template/wiki)
 * [Basic](https://github.com/michaelbel/android-app-template/wiki/Basic)
 * [Architecture](https://github.com/michaelbel/android-app-template/wiki/Android-Architecture)
-* [Platform SDK](https://github.com/michaelbel/android-app-template/wiki/Android-SDK)
+* [SDK](https://github.com/michaelbel/android-app-template/wiki/Android-SDK)
 * [Jetpack](https://github.com/michaelbel/android-app-template/wiki/Android-Jetpack)
 * [Views](https://github.com/michaelbel/android-app-template/wiki/Android-Views)
 * [Releases](https://github.com/michaelbel/android-app-template/wiki/Android-Releases)
