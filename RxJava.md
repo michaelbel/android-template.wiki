@@ -66,7 +66,7 @@ Observable.just(1, 2, 3)
 Объединяет наборы элементов, испускаемых двумя или более observable, вместе с помощью указанной функции и испускает элементы на основе результатов этой функции
 ```kotlin
 Observable.just(2, 4, 8)
-    .zipWith(Observable.just(3, 6, 9)) { first, last -> first+ last }
+    .zipWith(Observable.just(3, 6, 9)) { first, last -> first + last }
     .subscribe { item -> println(item) } // output: 5, 10, 17
 ```
 
