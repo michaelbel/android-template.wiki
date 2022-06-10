@@ -174,8 +174,10 @@ Data Access Object. Абстрактный класс или интерфейс,
 
 **ViewModel**  
 Предназначен для хранения данных, связанных с UI и управления ими с учетом жизненного цикла. Позволяет данным сохраняться после изменения конфигурации. ViewModel живет в памяти процесса приложения и уничтожается вместе с ним  
-• viewModel уничтожается вместе с уничтожением activity (знают о lifecycle)  
-• можно привязать любое количество viewModel к activity/fragment
+• viewModel уничтожается вместе с уничтожением activity (знает о lifecycle)  
+• можно привязать любое количество viewModel к activity/fragment  
+• fragment не хранит никакие данные, все доставляется в viewmodel (assisted inject), fragment вызывает методы viewmodel напрямую  
+• можно использовать viewmodel как переменную в XML-разметке с помощью databinding
 
 **AndroidViewModel**  
 ViewModel с контекстом приложения
