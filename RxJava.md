@@ -54,6 +54,10 @@ Observable.just(1, 1, 2, 2, 3, 3)
     .subscribe { number: Int -> println(number) } // output: 1, 2, 3
 ```
 
+**merge**  
+
+**zip**  
+
 
 
 ***
