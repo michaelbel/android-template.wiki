@@ -188,7 +188,15 @@ ViewModel с контекстом приложения
 [Schedule tasks with WorkManager](https://d.android.com/topic/libraries/architecture/workmanager)
 
 **WorkManager**  
-Инструмент планирования отложенных асинхронных задач, которые должны надежно выполняться. Ограничение на запуск: раз в 15 минут
+Инструмент планирования отложенных асинхронных задач, которые должны надежно выполняться  
+• для описания задачи необходимо наследоваться от класса Worker и определить метод doWork(). Код внутри метода doWork() будет выполнен в рабочем потоке WorkManager  
+• работа может быть одноразовой OneTimeWorkRequestBuilder или периодической PeriodicWorkRequestBuilder  
+• ограничение на запуск: раз в 15 мин  
+• условия запуска: charging, battery level, network/wi-fi connected, device sleep, storage not low  
+• поддерживает цепочки задач и параллельное выполнение  
+• под капотом JobScheduler (API 23+), GcmNetworkManager/AlarmManager (API 14-22, has Google Play Services)  
+• использоватьдля критических задач, которые должны пережить смерть процесса приложения  
+• хранится в sqlite и может запуститься в указанное время после перезагрузки приложения
 
 
 
