@@ -55,9 +55,20 @@ Observable.just(1, 1, 2, 2, 3, 3)
 ```
 
 **merge**  
+Объединяет несколько obserbavles в один
+```kotlin
+Observable.just(1, 2, 3)
+    .mergeWith(Observable.just(4, 5, 6))
+    .subscribe { item -> println(item) } // output: 1, 2, 3, 4, 5, 6
+```
 
 **zip**  
-
+Объединяет наборы элементов, испускаемых двумя или более observable, вместе с помощью указанной функции и испускает элементы на основе результатов этой функции
+```kotlin
+Observable.just(2, 4, 8)
+    .zipWith(Observable.just(3, 6, 9)) { first, last -> first+ last }
+    .subscribe { item -> println(item) } // output: 5, 10, 17
+```
 
 
 ***
