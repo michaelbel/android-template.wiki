@@ -10,5 +10,6 @@
 * [RxJava](https://github.com/michaelbel/android-app-template/wiki/RxJava)
 * [Kotlin](https://github.com/michaelbel/android-app-template/wiki/Kotlin)
 * [Coroutines](https://github.com/michaelbel/android-app-template/wiki/Kotlin-Coroutines)
+* [KMM](https://github.com/michaelbel/android-app-template/wiki/KMM)
 * [Git](https://github.com/michaelbel/android-app-template/wiki/Git)
 * [GitHub](https://github.com/michaelbel/android-app-template/wiki/GitHub)
