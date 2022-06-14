@@ -96,20 +96,6 @@ open class Sam: Person() {
 **tilerec**  
 Сообщить компилятору о выполнении хвостовой рекурсии
 
-**expect**  
-Используется в Kotlin Multiplatform. Уведомляет компилятор о том, что код требует некоторой реализации для конкретной платформы
-```kotlin
-expect fun randomUUID(): String
-```
-
-**actual**  
-Используется в Kotlin Multiplatform. Сообщает компилятору, что мы предоставили реализацию для конкретной платформы
-```swift
-import platform.Foundation.NSUUID
-
-actual fun randomUUID(): String = NSUUID().UUIDString() // iOS
-```
-
 ```kotlin
 import java.util.UUID
 
