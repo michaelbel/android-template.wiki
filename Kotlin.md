@@ -96,12 +96,6 @@ open class Sam: Person() {
 **tilerec**  
 Сообщить компилятору о выполнении хвостовой рекурсии
 
-```kotlin
-import java.util.UUID
-
-actual fun randomUUID(): String = UUID.randomUUID().toString() // Android
-```
-
 
 
 # Types
