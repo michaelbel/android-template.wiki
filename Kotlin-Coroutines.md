@@ -186,6 +186,7 @@ scope.launch(exceptionHandler)
 **NonCancellable**  
 Использовать для освобождения ресурсов при исключении  
 • только для использования в withContext()
+```kotlin
 val inputStream: InputStream
 try {
     doSomethingLong(inputStream)
@@ -196,6 +197,7 @@ try {
         shutdown(inputStream)
     }
 }
+```
 
 ```kotlin
 try {
