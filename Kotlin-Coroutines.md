@@ -225,6 +225,8 @@ job.invokeOnCompletion { cause: Throwable? ->
 
 # Channels
 
+Обеспечивают передачу потока значений между корутинами. Похожи на BlockingQueue, но без блокирующих операций put и take
+
 
 
 # Flow
