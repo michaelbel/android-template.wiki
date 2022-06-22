@@ -881,9 +881,9 @@ class Messenger<T> where T: Serializable, T: Parcelable {
 
 
 
-# Exceptions
+# [Exceptions](https://kotlinlang.org/docs/exceptions.html)
 
-Исключение представляет событие, которое возникает при выполнении программы и нарушает ее нормальной ход. Конструкция try может возвращать значение
+Исключение представляет событие, которое возникает при выполнении программы и нарушает ее нормальной ход. Конструкция try может возвращать значение. В отличие от Java, в Kotlin нет checked exceptions, исключения не объявляются явно в сигнатурах функций
 ```kotlin
 try {
     // код, генерирующий исключение
@@ -895,9 +895,24 @@ try {
 ```
 
 **throw**  
-Генерирует исключение
+Генерирует исключение. Выражение throw имеет тип Nothing
 ```kotlin
 throw Exception("Invalid value")
+```
+
+**Throwable**  
+Базовый класс для всех исключений
+
+**@Throws**  
+Сообщает вызывающим объектам Java, что функция может выдать исключение
+```kotlin
+@Throws(IllegalArgumentException::class)
+fun addNumberToTwo(a: Any): Int {
+    if(a !is Int) {
+        throw IllegalArgumentException("Number must be an integer")
+    }
+    return 2 + a
+}
 ```
 
 
