@@ -11,6 +11,8 @@
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
+[Tinkoff Материалы для подготовки по мобильной разработке](https://www.tinkoff.ru/career/it/interview/mobile)  
+[Yandex Диагностика технических навыков для разработчиков и аналитиков](https://yandex.ru/jobs/skill-diagnostic)  
 
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
