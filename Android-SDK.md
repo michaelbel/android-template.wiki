@@ -346,6 +346,8 @@ val bundle: Bundle = bundleOf(
 
 # Testing
 
+[Full Guide to Testing Android Applications in 2022](https://maxkim.eu/full-guide-to-testing-android-applications-in-2022)
+
 **UnitTest**  
 Тестирование бизнес-логики  
 • [JUnit](https://github.com/junit-team/junit5) - фреймворк тестирования для JVM  
