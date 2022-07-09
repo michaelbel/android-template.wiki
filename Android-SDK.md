@@ -93,7 +93,7 @@ startActivity(Intent(Intent.ACTION_CALL, "tel:88005553535".toUri()))
 • открываем permission dialog: onPause(), закрываем: - onResume()  
 • очистить бэкстек при создании activity: использовать флаг FLAG_ACTIVITY_CLEAR_TOP, использовать вместе FLAG_ACTIVITY_CLEAR_TASK и FLAG_ACTIVITY_NEW_TASK
 
-**Lifecycle**  
+[**Activity Lifecycle**](https://developer.android.com/guide/components/activities/activity-lifecycle)  
 • `onCreate()` – вызывается 1 раз, когда Activity создается. Внутри него вызывается метод setContentView()  
 • `onStart()` – activity отрисована и видна пользователю  
 • `onResume()` – вызывается перед тем, как Activity станет доступна для взаимодействия с пользователем  
