@@ -152,6 +152,10 @@ val pool: ExecutorCoroutineDispatcher = newFixedThreadPoolContext(8, "myPool")
 **Dispatchers.Unconfined**  
 Корутина не закреплена четко за определенным потоком или пулом потоков. Она запускается в текущем потоке до первой приостановки. После возобновления работы корутина продолжает работу в одном из потоков, который сторого не фиксирован. Разработчики языка Kotlin в обычной ситуации не рекомендуют использовать данный тип
 
+```kotlin
+val dispatcher: CoroutineDispatcher = Dispatchers.IO.limitedParallelism(5)
+```
+
 
 
 # Exceptions
