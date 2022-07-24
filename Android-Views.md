@@ -139,6 +139,15 @@ Spannable – это интерфейс, характеризующий текс
 • использовать setHasFixedSize(), setHasStableIds(), setItemViewCacheSize()  
 • обновлять индикаторы через recyclerView.findViewHolderForAdapterPosition(), а не через DiffUtil  
 
+***
+
+[**AdapterDelegates**](https://github.com/sockeqwe/AdapterDelegates)  
+Favor composition over inheritance" for RecyclerView Adapters
+
+[**FastAdapter**](https://github.com/mikepenz/FastAdapter)  
+The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction
+
+
 
 # ScrollView
 
