@@ -142,7 +142,7 @@ Spannable – это интерфейс, характеризующий текс
 ***
 
 [**AdapterDelegates**](https://github.com/sockeqwe/AdapterDelegates)  
-Favor composition over inheritance" for RecyclerView Adapters
+Favor composition over inheritance for RecyclerView Adapters
 
 [**FastAdapter**](https://github.com/mikepenz/FastAdapter)  
 The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction
