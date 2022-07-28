@@ -33,7 +33,7 @@ Representational state transfer. Стиль архитектуры ПО для �
 
 
 
-# OkHttp
+# OkHTTP
 
 HTTP-клиент для Android
 
