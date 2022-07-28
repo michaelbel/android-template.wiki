@@ -25,6 +25,8 @@ Representational state transfer. Стиль архитектуры ПО для �
 **DELETE**  
 Удалить определенный ресурс
 
+**PATCH**  
+
 
 
 # GraphQL
