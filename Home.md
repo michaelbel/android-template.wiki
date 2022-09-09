@@ -8,13 +8,16 @@
 [Wrap app screenshots](https://mockuphone.com)  
 [Google Fonts](https://fonts.google.com/icons)  
 [Grammarly: Free Online Writing Assistant](https://www.grammarly.com)  
-[Помидорковый таймер](https://www.grammarly.com)
+[Помидорковый таймер](https://www.grammarly.com)  
 
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
 [Avito Playbook](https://github.com/avito-tech/playbook)  
 [Tinkoff Материалы для подготовки по мобильной разработке](https://www.tinkoff.ru/career/it/interview/mobile)  
 [Yandex Диагностика технических навыков для разработчиков и аналитиков](https://yandex.ru/jobs/skill-diagnostic)  
+
+[Philipp Lackner YouTube](https://www.youtube.com/c/PhilippLackner)  
+[Android Broadcast YouTube](https://www.youtube.com/c/AndroidBroadcast)  
 
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
