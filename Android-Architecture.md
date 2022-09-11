@@ -5,8 +5,8 @@
 [Как собирается Android-приложение?](https://itsobes.ru/AndroidSobes/kak-sobiraetsia-android-prilozhenie)  
 [Какова структура Android-проекта?](https://itsobes.ru/AndroidSobes/kakova-struktura-android-proekta)  
 [Опишите архитектуру платформы Android](https://itsobes.ru/AndroidSobes/opishite-arhitekturu-platformy-android)  
-[**Что происходит, когда пользователь кликает на иконку приложения?**](https://itsobes.ru/AndroidSobes/chto-proiskhodit-kogda-polzovatel-klikaet-na-ikonku-prilozheniia)  
-[**Как система создает новый процесс и стартует приложение?**](https://itsobes.ru/AndroidSobes/kak-sistema-sozdaet-novyi-protsess-i-startuet-prilozhenie)
+[Что происходит, когда пользователь кликает на иконку приложения?](https://itsobes.ru/AndroidSobes/chto-proiskhodit-kogda-polzovatel-klikaet-na-ikonku-prilozheniia)  
+[Как система создает новый процесс и стартует приложение?](https://itsobes.ru/AndroidSobes/kak-sistema-sozdaet-novyi-protsess-i-startuet-prilozhenie)
 
 
 
