@@ -1,4 +1,5 @@
 * [Home](https://github.com/michaelbel/android-app-template/wiki)
+* [Interviews](https://github.com/michaelbel/android-app-template/wiki/Interviews)
 * [Releases](https://github.com/michaelbel/android-app-template/wiki/Android-Releases)
 * [Basic](https://github.com/michaelbel/android-app-template/wiki/Basic)
 * [Architecture](https://github.com/michaelbel/android-app-template/wiki/Android-Architecture)
