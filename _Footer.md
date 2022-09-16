@@ -1,4 +1,5 @@
 [Home](https://github.com/michaelbel/android-app-template/wiki) • 
+[Interviews](https://github.com/michaelbel/android-app-template/wiki/Interviews) • 
 [Android Architecture](https://github.com/michaelbel/android-app-template/wiki/Android-Architecture) • 
 [Android Jetpack](https://github.com/michaelbel/android-app-template/wiki/Android-Jetpack) • 
 [Android Releases](https://github.com/michaelbel/android-app-template/wiki/Android-Releases) • 
