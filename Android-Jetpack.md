@@ -130,6 +130,23 @@ numberLiveData.observe(viewLifecycleOwner, Observer { number: Number ->
 })
 ```
 
+**liveData**  
+Создает LiveData со значениями, полученными в данном билдере
+```kotlin
+val data: LiveData<Int> = liveData {
+    delay(3000)
+    emit(3)
+}
+```
+
+**asLiveData**  
+Создает LiveData со значениями, созданными из Flow
+```kotlin
+val valueLiveData: LiveData<Boolean> = liveData {
+    emitSource(interactor.getValueFlow().asLiveData())
+}
+```
+
 
 
 # Navigation
