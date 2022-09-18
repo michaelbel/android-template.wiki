@@ -75,5 +75,11 @@ An XML file that defines a drawable that manages a number of alternate Drawables
 </level-list>
 ```
 
+**WindowCompat**  
+Позволяет приложению использовать всю область экрана (statusBar + navigationBar)
+```kotlin
+WindowCompat.setDecorFitsSystemWindows(window, false)
+```
+
 **Server-Driven UI**  
 SDUI. Подход для динамичного и гибкого пользовательского интерфейса, когда сервер посредством API сообщает приложению, какие компоненты и с каким контентом отображать
