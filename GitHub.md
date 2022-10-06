@@ -262,19 +262,22 @@ env:
 ```
 
 **Push Telegram Message**  
+
+• Создаем свое приложение на сайте [telegram](https://my.telegram.org/apps)  
+• Используя [botfather](https://botfather.t.me) создаем бота, придумываем ему имя, генерируем токен авторизации  
+• Обязательно нужно отправить фиктивное сообщение боту, которое должно выглядеть как команда: /my_id @my_bot, иначе бот не сможет отправлять сообщения  
+• В репозитории переходим в Settings -> Secrets -> Actions и создаем 2 переменные:  
+`TELEGRAM_TOKEN` - токен бота в формате 1234567890:ABCdif1hIgkl-m2O6HKg3TOHHxEuofKB4QN  
+`TELEGRAM_TO` - id группы, в которую добавлен бот. Его можно узнать по ссылке https://api.telegram.org/botXXX:YYYY/getUpdates (заменить XXX:YYYY своим токеном бота), предварительно переслав сообщение из группы боту
+
 ```yml
 - name: Push Telegram Message
   uses: appleboy/telegram-action@master
   with:
-    to: ${{ secrets.TELEGRAM_TO_ID }}
+    to: ${{ secrets.TELEGRAM_TO }}
     token: ${{ secrets.TELEGRAM_TOKEN }}
-    disable_notification: true
+    disable_notification: false
     disable_web_page_preview: true
     document: app/build/outputs/apk/**/*.apk
-    format: markdown
-    message: |
-      New Artifacts Available in [Repository](https://github.com/${{github.repository}})!
-      Version: ${{ env.ANDROID_VERSION_NAME }}
-      Code: ${{ env.ANDROID_VERSION_CODE }}
-      See changes: https://github.com/${{ github.repository }}/commit/${{github.sha}}
+    message_file: ./releaseNotes.txt
 ```
