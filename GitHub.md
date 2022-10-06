@@ -44,6 +44,8 @@ updates:
 
 > Несколько Jobs запускаются параллельно
 
+
+
 **Cancel Previews Runs**  
 ```yml
 concurrency:
@@ -58,6 +60,8 @@ concurrency:
     access_token: ${{ github.token }}
 ```
 
+
+
 **Checkout Repo**  
 Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it.  
 fetch-depth - we need to checkout with tags and commit history
@@ -68,6 +72,8 @@ fetch-depth - we need to checkout with tags and commit history
     fetch-depth: 0
 ```
 
+
+
 **Setup JDK**  
 ```yml
 - name: Setup JDK 11
@@ -76,7 +82,10 @@ fetch-depth - we need to checkout with tags and commit history
     java-version: 1.11
 ```
 
+
+
 **Decode Keystore File**  
+
 Настраиваем `signinConfig` в `build.gradle`. Берем переменные из локального файла подписи, если он есть или из `Secrets`, если сборка происходит удаленно. Перед этим необходимо создать переменные KEY_ALIAS, KEY_PASSWORD, KEY_STORE_PASSWORD и KEY_FILE в `Settings` — `Secrets`. [Закодировать](https://www.base64decode.org) файл .jks с помощью base64
 ```groovy
 def keystoreProperties = new Properties()
@@ -141,6 +150,8 @@ env:
   run: echo "KEYSTORE_FILE=${{steps.decode_keystore_file.outputs.filePath}}" >> $GITHUB_ENV
 ```
 
+
+
 **Expose Version Name**  
 ```yml
 - name: Expose Version Name
@@ -151,11 +162,15 @@ env:
     expose-version-code: 'true'
 ```
 
+
+
 **Run Unit Tests**  
 ```yml
 - name: Unit Tests
   run: ./gradlew testDebugUnitTest
 ```
+
+
 
 **Lint**  
 ```yml
@@ -163,11 +178,15 @@ env:
   run: ./gradlew lint
 ```
 
+
+
 **Ktlint**  
 ```yml
 - name: Ktlint
   run: ./gradlew ktlintCheck
 ```
+
+
 
 **Detekt**  
 ```yml
@@ -175,11 +194,15 @@ env:
   run: ./gradlew detekt
 ```
 
+
+
 **Spotless**  
 ```yml
 - name: Spotless
   run: ./gradlew spotlessCheck
 ```
+
+
 
 **Build**  
 ```yml
@@ -187,11 +210,15 @@ env:
   run: ./gradlew compileDebugKotlin
 ```
 
+
+
 **Build Debug Artifacts**  
 ```yml
 - name: Build Debug Artifacts
   run: ./gradlew app:assembleDebug
 ```
+
+
 
 **Build Release Artifacts**  
 ```yml
@@ -199,11 +226,15 @@ env:
   run: ./gradlew app:assembleRelease
 ```
 
+
+
 **Build Bundle Artifacts**  
 ```yml
 - name: Build Bundle Artifacts
   run: ./gradlew app:bundleRelease
 ```
+
+
 
 **Upload Artifacts to Outputs**  
 ```yml
@@ -214,6 +245,8 @@ env:
       app/build/outputs/apk
       app/build/outputs/bundle
 ```
+
+
 
 **Create GitHub Release**  
 ```yml
@@ -229,6 +262,8 @@ env:
       app/build/outputs/bundle/**/*.aab
 ```
 
+
+
 **Distribute APK via Firebase AppDistribution**  
 ```yml
 - name: Distribute Artifacts via Firebase
@@ -236,6 +271,8 @@ env:
   env:
     FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
 ```
+
+
 
 **Upload Bundle to Google Play Console**  
 ```yml
@@ -251,15 +288,7 @@ env:
     track: internal
 ```
 
-**Get Commits since Last Release**  
-```yml
-- name: Get Commits since last Release
-  id: changes
-  uses: simbo/changes-since-last-release-action@v1
-  with:
-    line-prefix: "• "
-    include-hashes: true
-```
+
 
 **Push Telegram Message**  
 
