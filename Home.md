@@ -9,6 +9,7 @@
 [Google Fonts](https://fonts.google.com/icons)  
 [Grammarly: Free Online Writing Assistant](https://www.grammarly.com)  
 [Помидорковый таймер](https://www.grammarly.com)  
+[App Shortcuts Icon Generator](https://romannurik.github.io/AndroidAssetStudio/icons-app-shortcut.html)  
 
 [Android Developer Roadmap 2022](https://github.com/skydoves/android-developer-roadmap)  
 [Teamlead Roadmap](https://github.com/tlbootcamp/tlroadmap)  
