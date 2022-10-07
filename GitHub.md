@@ -265,6 +265,10 @@ env:
 
 
 **Distribute APK via Firebase AppDistribution**  
+
+• Получаем Firebase Token как в [инструкции](https://firebase.google.com/docs/cli), в cmd печатаем команду `firebase login:ci`, авторизуемся в браузере и получаем токен в формате 1//0cu_SL0giwEw2CgYIARAAGAwSNwF-L9IrgUdNUyp6c649n1N5yo2ehsGnklOEXMUND2ej0bddOS5XCDi3EwE1CAgOosw71NFYgxM  
+• В репозитории переходим в Settings -> Secrets -> Actions и создаем переменную `FIREBASE_TOKEN`  
+
 ```yml
 - name: Distribute Artifacts via Firebase
   run: ./gradlew appDistributionUploadRelease
