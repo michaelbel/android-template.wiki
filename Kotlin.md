@@ -142,6 +142,17 @@ open class Sam: Person() {
 **Number**  
 Суперкласс для всех классов платформы, представляющих числовые значения
 
+**Open-ended ranges `..<`**  
+Оператор для выражения диапазона значений. Работает как `until`. Дает понять, что верхняя граница не включена
+```kotlin
+when (value) {
+    in 0.0..<0.25 -> // first quarter
+    in 0.25..<0.5 -> // second quarter
+    in 0.5..<0.75 -> // third quarter
+    in 0.75..1.0 ->  // last quarter  <- note closed range here
+}
+```
+
 **Float vs Double?**  
 Точность Double в 2 раза выше, чем Float. Double занимает 64 бит и может содержать 15 чисел после запятой, Float - 32 бит и 7 чисел после запятой
 
