@@ -615,6 +615,14 @@ val duration: Long = Duration.seconds(2L).millis
 val duration: Long =  Duration.millis(1200).millis
 ```
 
+**Generic inline classes**  
+```kotlin
+@JvmInline
+value class UserId<T>(val value: T)
+
+fun compute(s: UserId<String>)
+```
+
 
 
 # Sealed Classes
