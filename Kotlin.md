@@ -2,7 +2,7 @@
 • Null safety  
 • Extension functions  
 • Named arguments  
-• Выведение типов
+• Type inference
 
 **Basic types**  
 Примитивные типы. В kotlin нет примитивных типов данных, все является объектами. Byte, Short, Int, Double, Char, Float, Long, Boolean - все это объекты, наследуются от Any и переопределяют его методы
