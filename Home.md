@@ -16,8 +16,12 @@
 [Avito Playbook](https://github.com/avito-tech/playbook)  
 [Tinkoff Материалы для подготовки по мобильной разработке](https://www.tinkoff.ru/career/it/interview/mobile)  
 [Yandex Диагностика технических навыков для разработчиков и аналитиков](https://yandex.ru/jobs/skill-diagnostic)  
+[Тестовые задания для самостоятельного выполнения от разных it компаний](https://github.com/Hexlet/ru-test-assignments)  
 [StartAndroid](https://startandroid.ru/ru/uroki/vse-uroki-spiskom.html)  
 [Google Developers Codelabs](https://codelabs.developers.google.com/?product=android)  
+[Simple basic isolated apps, for budding android devs](https://github.com/nisrulz/android-examples)  
+[Android Repositories](https://github.com/orgs/android/repositories)  
+[A simple framework for mobile system design interviews](https://github.com/weeeBox/mobile-system-design)  
 
 [Philipp Lackner YouTube](https://www.youtube.com/c/PhilippLackner)  
 [Android Broadcast YouTube](https://www.youtube.com/c/AndroidBroadcast)  
