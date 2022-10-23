@@ -1,6 +1,7 @@
 [Material Design Colors](https://materialdesignicons.com)  
 [Name that Color](https://chir.ag/projects/name-that-color)  
-[IconKitcher: App Icon Generator](https://icon.kitchen)
+[IconKitcher: App Icon Generator](https://icon.kitchen)  
+[HEX Colors](https://github.com/michaelbel/android-app-template/blob/master/config/hexcolors.md)
 
 **Bitmap**  
 Растровое цифровое изображение, состоящее из матрицы точек. Каждая точка соответствует отдельному пикселю на дисплее. Каждой точке может быть присвоен цвет
