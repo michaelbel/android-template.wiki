@@ -105,6 +105,21 @@ Java Native Interface. Стандартный механизм для запус
 
 
 
+# Debugger
+
+• устанавливать точки останова (поэтапное выполнение программ)  
+• проверять значения переменных  
+
+**Запустить отладку**  
+• Run -> Attach Debugger to Android Process (или иконка жука со стрелкой)  
+• Нажать иконку жука  
+• Открыть окно Debug  
+
+**Breakpoints**  
+Точки останова. Позволяют приостанавливать выполнение приложения на нужной строчке кода, проверять значения переменных и продолжать выполнение кода строчка за строчкой
+
+
+
 # Shrink, obfuscate, and optimize
 
 [Shrink, obfuscate, and optimize your app](https://d.android.com/studio/build/shrink-code)  
