@@ -1,6 +1,4 @@
-[Guide to app architecture](https://developer.android.com/jetpack/guide)  
-[Gson](https://github.com/google/gson)  
-[Protocol Buffers](https://github.com/protocolbuffers/protobuf)
+[Guide to app architecture](https://d.android.com/jetpack/guide)  
 
 [Как собирается Android-приложение?](https://itsobes.ru/AndroidSobes/kak-sobiraetsia-android-prilozhenie)  
 [Какова структура Android-проекта?](https://itsobes.ru/AndroidSobes/kakova-struktura-android-proekta)  
