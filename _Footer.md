@@ -9,6 +9,7 @@
 [Design](https://github.com/michaelbel/android-app-template/wiki/Design) • 
 [Git](https://github.com/michaelbel/android-app-template/wiki/Git) • 
 [GitHub](https://github.com/michaelbel/android-app-template/wiki/GitHub) • 
+[Gradle](https://github.com/michaelbel/android-app-template/wiki/Gradle) • 
 [Java](https://github.com/michaelbel/android-app-template/wiki/Java) • 
 [Kotlin](https://github.com/michaelbel/android-app-template/wiki/Kotlin) • 
 [Kotlin Coroutines](https://github.com/michaelbel/android-app-template/wiki/Kotlin-Coroutines) • 
