@@ -141,6 +141,8 @@ Java Native Interface. Стандартный механизм для запус
 
 # Gradle
 
+[Compatibility Matrix](https://docs.gradle.org/current/userguide/compatibility.html)
+
 Система автоматической сборки проектов
 
 **kapt**  
@@ -148,6 +150,40 @@ Java Native Interface. Стандартный механизм для запус
 
 **ksp**  
 Kotlin Symbol Processing - используется для легковесных подключаемых модулей. Работает до 2 раз быстрее kapt, не привязан к JVM, минимизирует время сборки
+
+**gradle.properties**  
+[Build Environment](https://docs.gradle.org/current/userguide/build_environment.html)
+```yml
+# When configured, Gradle will run in incubating parallel mode.
+# This option should only be used with decoupled projects. More details, visit
+# http://www.gradle.org/docs/current/userguide/multi_project_builds.html#sec:decoupled_projects
+org.gradle.parallel=true
+
+# AndroidX package structure to make it clearer which packages are bundled with the
+# Android operating system, and which are packaged with your app"s APK
+# https://developer.android.com/topic/libraries/support-library/androidx-rn
+android.useAndroidX=true
+
+# Automatically convert third-party libraries to use AndroidX
+android.enableJetifier=true
+
+# Kotlin code style for this project: "official" or "obsolete"
+kotlin.code.style=official
+
+# Access to all resources in all modules
+android.nonTransitiveRClass=false
+
+# Disable unused features for all project
+android.defaults.buildFeatures.aidl=false
+android.defaults.buildFeatures.buildConfig=false
+android.defaults.buildFeatures.compose=false
+android.defaults.buildFeatures.dataBinding=false
+android.defaults.buildFeatures.prefab=false
+android.defaults.buildFeatures.renderScript=false
+android.defaults.buildFeatures.resValues=false
+android.defaults.buildFeatures.shaders=false
+android.defaults.buildFeatures.viewBinding=false
+```
 
 
 
