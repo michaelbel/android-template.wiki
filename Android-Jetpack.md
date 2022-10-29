@@ -11,6 +11,8 @@ Cовременный декларативный набор инструмент
 [**Accompanist**](https://google.github.io/accompanist)  
 Группа библиотек, дополняющие Jetpack Compose функциями, которые требуются разработчикам, но пока недоступны
 
+**CompositionLocal**  
+
 
 
 # Hilt
