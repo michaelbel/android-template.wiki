@@ -253,6 +253,11 @@ Hot flow. Это специализация SharedFlow. Доставляет п�
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
 Мутабельный StateFlow
 
+**emit**  
+Метод передачи события, suspend function
+
+**tryEmit**  
+
 **asStateFlow**  
 Конвертирует мутабельный flow в иммутабельный (только для чтения)
 
