@@ -1103,3 +1103,16 @@ fun main() {
 
 **@JvmInline**  
 Указывает для JVM, что класс является value-классом
+
+
+
+# Math
+
+**Round a number**  
+```kotlin
+val value: Double = 3.14123456789
+val roundedValue: Double = value
+    .toBigDecimal()
+    .setScale(2, RoundingMode.HALF_EVEN)
+    .toDouble() // 3.14
+```
