@@ -242,13 +242,18 @@ job.invokeOnCompletion { cause: Throwable? ->
 Cold flow. Асинхронный поток данных, который последовательно эмитит данные и завершается успешно или с исключением. Похож на Observable в RxJava
 
 **[SharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html)**  
-Hot flow. Генерирует события, даже если вы не вызываете collect() на нем. Может иметь несколько подписчиков
+Hot flow. Генерирует события, даже если вы не вызываете collect() на нем  
+• нет возможность синхронно получить value  
+• всегда отправляет новые значения, даже если они одинаковые  
+• может иметь несколько подписчиков  
 
 **[MutableSharedFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-shared-flow/index.html)**  
 Мутабельный SharedFlow
 
 **[StateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html)**  
-Hot flow. Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам. Основное отличие - возможность синхронно считать последнее полученное значение value
+Hot flow. Это специализация SharedFlow. Доставляет последнее событие только новым подписчикам  
+• есть возможность синхронно получить value  
+• сравнивает предыдущее значение с новым, игнорирует если одинаковые  
 
 **[MutableStateFlow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-mutable-state-flow/index.html)**  
 Мутабельный StateFlow
@@ -257,6 +262,7 @@ Hot flow. Это специализация SharedFlow. Доставляет п�
 Метод передачи события, suspend function
 
 **tryEmit**  
+Попытается передать событие без приостановки
 
 **asStateFlow**  
 Конвертирует мутабельный flow в иммутабельный (только для чтения)
