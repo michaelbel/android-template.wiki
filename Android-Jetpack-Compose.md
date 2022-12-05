@@ -5,3 +5,40 @@ Cовременный декларативный набор инструмент
 Группа библиотек, дополняющие Jetpack Compose функциями, которые требуются разработчикам, но пока недоступны
 
 **CompositionLocal**  
+
+
+
+# ConstraintLayout
+
+```kotlin
+ConstraintLayout {
+    val (icon, text) = createRefs()
+
+    Icon(
+        painter = painterResource(R.drawable.ic_icon),
+        contentDescription = null,
+        modifier = Modifier
+            .constrainAs(icon) {
+                width = Dimension.value(16.dp)
+                height = Dimension.value(16.dp)
+                start.linkTo(parent.start, 16.dp)
+                top.linkTo(parent.top)
+                end.linkTo(parent.end, 16.dp)
+                bottom.linkTo(parent.bottom)
+            }
+    )
+
+    Text(
+        text = "Text",
+        modifier = Modifier
+            .constrainAs(text) {
+                width = Dimension.fillToConstraints
+                height = Dimension.wrapContent
+                start.linkTo(icon.end, 8.dp)
+                top.linkTo(icon.top)
+                end.linkTo(icon.end, 8.dp)
+                bottom.lintTo(icon.bottom)
+            }
+        )
+}
+```
