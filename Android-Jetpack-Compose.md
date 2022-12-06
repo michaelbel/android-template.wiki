@@ -44,6 +44,8 @@ ConstraintLayout {
 ```
 
 **Enforcing constraints**  
+[Stackoverflow question](https://stackoverflow.com/questions/73582825)  
+
 ```kotlin
 ConstraintLayout {
     val (row) = createRefs()
