@@ -44,3 +44,36 @@ ConstraintLayout {
 ```
 
 **Enforcing constraints**  
+```kotlin
+ConstraintLayout {
+    val (row) = createRefs()
+    
+    Row(
+        modifier = Modifier
+            .constrainAs(row) {
+                width = Dimension.fillToConstraints
+                height = Dimension.wrapContent
+                start.linkTo(parent.start, 8.dp)
+                top.linkTo(parent.top)
+                end.linkTo(parent.end, 8.dp)
+                bottom.lintTo(parent.bottom)
+            }
+    ) {
+        Text(
+            text = "Text",
+            overflow = TextOverflow.Ellipsis,
+            maxLines = 1,
+            modifier = Modifier
+                .weight(
+                    weight = 1F, 
+                    fill = false
+                )
+        )
+
+        Icon(
+            painter = painterResource(R.drawable.ic_icon),
+            contentDescription = null
+        )
+    }
+}
+```
