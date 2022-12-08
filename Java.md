@@ -111,6 +111,9 @@ int[] numbers = new int[10];
 [Собеседование по Java — коллекции (Collections) (вопросы и ответы)](https://javastudy.ru/interview/collections)  
 [Java собеседование. Коллекции](https://habr.com/ru/post/162017)  
 [Структуры данных в картинках. HashMap](https://habr.com/ru/post/128017)  
+[Структуры данных в картинках. LinkedHashMap](https://habr.com/ru/post/129037)  
+[Структуры данных в картинках. ArrayList](https://habr.com/ru/post/128269)  
+[Структуры данных в картинках. LinkedList](https://habr.com/ru/post/127864)  
 [Внутренняя работа HashMap в Java](https://habr.com/ru/post/421179)
 
 **Collection**  
