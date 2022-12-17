@@ -1060,6 +1060,32 @@ val user = user {
 
 
 
+# [Functional Interfaces](https://kotlinlang.org/docs/fun-interfaces.html)
+
+Интерфейсы только с одним абстрактным методом называются функциональными интерфейсами или Single Abstract Method (SAM) интерфейсами. Функциональный интерфейс может иметь несколько неабстрактных членов, но только один абстрактный. Для функциональных интерфейсов вы можете использовать SAM преобразования, которые помогают сделать ваш код более лаконичным и читаемым, используя лямбда-выражения.
+
+```kotlin
+fun interface IntPredicate {
+   fun accept(i: Int): Boolean
+}
+
+// без преобразования
+val isEven = object : IntPredicate {
+   override fun accept(i: Int): Boolean {
+       return i % 2 == 0
+   }
+}
+
+// с преобразованием
+val isEven = IntPredicate { it % 2 == 0 }
+
+fun main() {
+   println("Is 7 even? - ${isEven.accept(7)}")
+}
+```
+
+
+
 # Type Aliases
 
 **typealias**  
