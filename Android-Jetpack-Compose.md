@@ -83,3 +83,37 @@ ConstraintLayout {
     }
 }
 ```
+
+**Chain**  
+
+```kotlin
+ConstraintLayout {
+    val (icon, text) = createRefs()
+    createHorizontalChain(icon, text, chainStyle = ChainStyle.Packed)
+
+    Icon(
+        modifier = Modifier
+            .constrainAs(icon) {
+                width = Dimension.wrapContent
+                height = Dimension.wrapContent
+                start.linkTo(parent.start)
+                top.linkTo(parent.top)
+                end.linkTo(text.start)
+                bottom.linkTo(parent.bottom)
+            }
+    )
+
+    Text(
+        modifier = Modifier
+            .constrainAs(text) {
+                width = Dimension.wrapContent
+                height = Dimension.wrapContent
+                start.linkTo(icon.end)
+                top.linkTo(parent.top)
+                end.linkTo(parent.end)
+                bottom.linkTo(parent.bottom)
+            }
+            .padding(start = 8.dp)
+    )
+}
+```
