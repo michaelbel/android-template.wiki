@@ -12,6 +12,345 @@ Cовременный декларативный набор инструмент
 
 
 
+# Scaffold
+
+```kotlin
+Scaffold(
+    modifier = Modifier,
+    scaffoldState = ,
+    topBar = {},
+    bottomBar = {},
+    snackbarHost = {},
+    floatingActionButton = {},
+    floatingActionButtonPosition = FabPosition.End,
+    isFloatingActionButtonDocked = false,
+    backgroundColor = MaterialTheme.colorScheme.background,
+    contentColor = MaterialTheme.colorScheme.content
+) { paddingValues ->
+    
+}
+```
+
+
+
+# TopAppBar
+
+```kotlin
+```
+
+
+
+# Box
+
+```kotlin
+Box(
+    modifier = Modifier,
+    contentAlignment = Alignment.TopStart,
+    propagateMinConstraints = false
+)
+```
+
+
+
+# Row
+
+```kotlin
+```
+
+
+
+# Column
+
+```kotlin
+Column(
+    modifier = Modifier,
+    verticalArrangement = Arrangement.Top,
+    horizontalAlignment = Alignment.Start
+) {
+    
+}
+```
+
+
+
+# LazyColumn
+
+```kotlin
+LazyColumn(
+    modifier = Modifier,
+    state = rememberLazyListState(),
+    contentPadding = PaddingValues(0.dp),
+    reverseLayout = false,
+    verticalArrangement = Arrangement.Top,
+    horizontalAlignment = Alignment.Start,
+    flingBehavior = ScrollableDefaults.flingBehavior(),
+    userScrollEnabled = true
+) {
+    items()
+}
+```
+
+
+
+# Card
+
+```kotlin
+Card(
+    modifier = Modifier,
+    shape = ,
+    backgroundColor = MaterialTheme.colors.background,
+    contentColor = MaterialTheme.colors.content,
+    border = ,
+    elevation = 1.dp
+)
+```
+
+
+
+# Text
+
+```kotlin
+Text(
+    text = stringResource(R.string.text),
+    modifier = Modifier,
+    color = MaterialTheme.colorScheme.primary,
+    fontSize = ,
+    fontStyle = ,
+    fontWeight = ,
+    fontFamily = ,
+    textAlign = TextAlign.Center,
+    overflow = TextOverflow.Ellipsis,
+    maxLines = 3,
+    style = MaterialTheme.typography.titleLarge
+)
+```
+
+
+
+# Icon
+
+```kotlin
+Icon(
+   imageVector = Icons.Filled.Info,
+   contentDescription = null,
+   modifier = Modifier,
+   tint = MaterialTheme.colorScheme.primary
+)
+
+Icon(
+    painter = painterResource(R.drawable.ic_language_24),
+    contentDescription = null,
+    modifier = Modifier,
+    tint = MaterialTheme.colorScheme.primary
+)
+```
+
+
+
+# Image
+
+```kotlin
+Image(
+    imageVector = Icons.Filled.Info,
+    contentDescription = null,
+    modifier = Modifier,
+    alignment = Alignment.Center,
+    contentScale = ContentScale.Fit,
+    colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.primary)
+)
+
+Image(
+    painter = painterResource(R.drawable.icon),
+    contentDescription = null,
+    modifier = Modifier,
+    alignment = Alignment.Center,
+    contentScale = ContentScale.Fit,
+    alpha = 1F,
+    colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.primary)
+)
+```
+
+
+
+# AsyncImage
+
+```kotlin
+AsyncImage(
+    model = ImageRequest.Builder(context)
+        .data(movie.backdropPath)
+        .crossfade(true)
+        .build(),
+    contentDescription = null,
+    modifier = Modifier,
+    onState = { state -> },
+    contentScale = ContentScale.Crop
+)
+```
+
+
+
+# Button
+
+```kotlin
+Button(
+    onClick = {},
+    modifier = Modifier,
+    enabled = true,
+    colors = ButtonDefaults.buttonColors(
+        backgroundColor = MaterialTheme.colors.primary,
+        contentColor = Color.White,
+        disabledBackgroundColor = ThemeColor(R.color.button_disabled_background),
+        disabledContentColor = ThemeColor(R.color.button_disabled_content)
+    ),
+    contentPadding = PaddingValues(
+        horizontal = 24.dp,
+        vertical = 0.dp
+    )
+) {
+    Text(
+        text = stringResource(R.string.text).uppercase(),            
+    )
+}
+
+OutlinedButton(
+    onClick = {},
+    modifier = Modifier
+) {
+    Text(
+        text = stringResource(R.string.text)
+    )
+}
+```
+
+
+
+# Switch
+
+```kotlin
+Switch(
+    checked = true,
+    onCheckedChange = null,
+    modifier = Modifier                
+)
+```
+
+
+
+# RadioButton
+
+```kotlin
+RadioButton(
+                    selected = currentTheme == theme,
+                    onClick = null,
+                    colors = RadioButtonDefaults.colors(
+                        selectedColor = MaterialTheme.colorScheme.primary,
+                        unselectedColor = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.6F)
+                    ),
+                    modifier = Modifier
+                        .padding(
+                            start = 16.dp
+                        )
+                )
+```
+
+
+
+# Slider
+
+```kotlin
+Slider(
+            value = sliderPosition,
+            onValueChange = { position ->
+                sliderPosition = position
+            },
+            modifier = Modifier
+                .constrainAs(slider) {
+                    width = Dimension.fillToConstraints
+                    height = Dimension.wrapContent
+                    start.linkTo(parent.start, 16.dp)
+                    top.linkTo(title.bottom, 4.dp)
+                    end.linkTo(parent.end, 16.dp)
+                    bottom.linkTo(parent.bottom, 8.dp)
+                },
+            valueRange = 0F..10000F,
+            steps = 9,
+            onValueChangeFinished = {
+                onDelayChangeFinished(sliderPosition.roundToInt())
+            },
+            colors = SliderDefaults.colors(
+                inactiveTrackColor = MaterialTheme.colorScheme.outline,
+                inactiveTickColor = MaterialTheme.colorScheme.onPrimary
+            )
+        )
+```
+
+
+
+# Divider
+
+```kotlin
+Divider(
+    modifier = Modifier,
+    color = MaterialTheme.colors.divider,
+    thickness = 1.dp,
+    startIndent = 0.dp
+)
+```
+
+
+
+# AlertDialog
+
+```kotlin
+AlertDialog(
+        onDismissRequest = onDismissRequest,
+        confirmButton = {
+            TextButton(
+                onClick = onDismissRequest,
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_action_cancel),
+                    color = MaterialTheme.colorScheme.primary,
+                    style = MaterialTheme.typography.labelLarge
+                )
+            }
+        },
+        icon = {
+            Icon(
+                painter = painterResource(MoviesIcons.Language),
+                contentDescription = null
+            )
+        },
+        title = {
+            Text(
+                text = stringResource(R.string.settings_language),
+                color = MaterialTheme.colorScheme.onSurface,
+                style = MaterialTheme.typography.headlineSmall
+            )
+        },
+        text = {
+            SettingLanguageDialogContent(
+                languages = languages,
+                currentLanguage = currentLanguage,
+                onLanguageSelect = { language ->
+                    onLanguageSelect(language)
+                    onDismissRequest()
+                }
+            )
+        },
+        shape = RoundedCornerShape(28.dp),
+        containerColor = MaterialTheme.colorScheme.surface,
+        iconContentColor = MaterialTheme.colorScheme.secondary,
+        titleContentColor = MaterialTheme.colorScheme.onSurface,
+        properties = DialogProperties(
+            dismissOnBackPress = true,
+            dismissOnClickOutside = false
+        )
+    )
+```
+
+
+
 # ConstraintLayout
 
 ```kotlin
