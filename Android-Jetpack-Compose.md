@@ -211,7 +211,9 @@ Icon(
    modifier = Modifier,
    tint = MaterialTheme.colorScheme.primary
 )
+```
 
+```kotlin
 Icon(
     painter = painterResource(R.drawable.icon),
     contentDescription = null,
@@ -233,7 +235,9 @@ Image(
     contentScale = ContentScale.Fit,
     colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.primary)
 )
+```
 
+```kotlin
 Image(
     painter = painterResource(R.drawable.icon),
     contentDescription = null,
@@ -286,7 +290,9 @@ Button(
         text = stringResource(R.string.text).uppercase(),            
     )
 }
+```
 
+```kotlin
 OutlinedButton(
     onClick = {},
     modifier = Modifier,
@@ -301,7 +307,9 @@ OutlinedButton(
         text = stringResource(R.string.text)
     )
 }
+```
 
+```kotlin
 IconButton(
     onClick = {},
     modifier = Modifier,
