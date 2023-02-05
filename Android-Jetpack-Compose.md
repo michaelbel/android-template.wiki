@@ -36,6 +36,25 @@ Scaffold(
 # TopAppBar
 
 ```kotlin
+TopAppBar(
+    title = {},
+    navigationIcon = {
+        IconButton(
+            onClick = {
+                onNavigationIconClick()
+            }
+        ) {
+            Icon(
+                painter = painterResource(R.drawable.icon),
+                contentDescription = null,
+            )
+        }
+    },
+    actions = {},
+    backgroundColor = MaterialTheme.colorScheme.background,
+    contentColor = MaterialTheme.colorScheme.content,
+    elevation = 0.dp
+)
 ```
 
 
@@ -47,7 +66,9 @@ Box(
     modifier = Modifier,
     contentAlignment = Alignment.TopStart,
     propagateMinConstraints = false
-)
+) {
+    
+}
 ```
 
 
@@ -55,6 +76,13 @@ Box(
 # Row
 
 ```kotlin
+Row(
+    modifier = Modifier,
+    horizontalArrangement = Arrangement.Start,
+    verticalAlignment = Alignment.Top
+) {
+    
+}
 ```
 
 
@@ -102,7 +130,9 @@ Card(
     contentColor = MaterialTheme.colors.content,
     border = ,
     elevation = 1.dp
-)
+) {
+    
+}
 ```
 
 
@@ -259,11 +289,25 @@ Button(
 
 OutlinedButton(
     onClick = {},
-    modifier = Modifier
+    modifier = Modifier,
+    enabled = true,
+    elevation = ,
+    shape = ,
+    border = ,
+    colors = ,
+   contentPadding = ,
 ) {
     Text(
         text = stringResource(R.string.text)
     )
+}
+
+IconButton(
+    onClick = {},
+    modifier = Modifier,
+    enabled = true
+) {
+    
 }
 ```
 
@@ -275,7 +319,9 @@ OutlinedButton(
 Switch(
     checked = true,
     onCheckedChange = null,
-    modifier = Modifier                
+    modifier = Modifier,
+    enabled = true,
+    colors = 
 )
 ```
 
