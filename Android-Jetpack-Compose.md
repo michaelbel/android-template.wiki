@@ -79,7 +79,7 @@ Box(
 Row(
     modifier = Modifier,
     horizontalArrangement = Arrangement.Start,
-    verticalAlignment = Alignment.Top
+    verticalAlignment = Alignment.CenterVertically
 ) {
     
 }
