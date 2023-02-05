@@ -64,7 +64,7 @@ TopAppBar(
 ```kotlin
 Box(
     modifier = Modifier,
-    contentAlignment = Alignment.TopStart,
+    contentAlignment = Alignment.Center,
     propagateMinConstraints = false
 ) {
     
