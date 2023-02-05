@@ -209,7 +209,7 @@ Icon(
    imageVector = Icons.Filled.Info,
    contentDescription = null,
    modifier = Modifier,
-   tint = MaterialTheme.colorScheme.primary
+   tint = Color.Unspecified
 )
 ```
 
@@ -218,7 +218,7 @@ Icon(
     painter = painterResource(R.drawable.icon),
     contentDescription = null,
     modifier = Modifier,
-    tint = MaterialTheme.colorScheme.primary
+    tint = Color.Unspecified
 )
 ```
 
