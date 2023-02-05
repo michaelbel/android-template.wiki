@@ -93,7 +93,7 @@ Row(
 Column(
     modifier = Modifier,
     verticalArrangement = Arrangement.Top,
-    horizontalAlignment = Alignment.Start
+    horizontalAlignment = Alignment.CenterHorizontally
 ) {
     
 }
