@@ -12,6 +12,26 @@ Cовременный декларативный набор инструмент
 
 
 
+# Modifier
+
+```kotlin
+Modifier
+    .padding(0.dp)
+    .fillMaxSize()
+    .fillMaxWidth()
+    .fillMaxHeight()
+    .verticalScroll(rememberScrollState())
+    .clip(MaterialTheme.shapes.small)
+    .background(MaterialTheme.colorScheme.background)
+    .statusBarsPadding()
+    .clickable {}
+    .width(0.dp)
+    .height(0.dp)
+    .wrapContentHeight()
+```
+
+
+
 # Scaffold
 
 ```kotlin
