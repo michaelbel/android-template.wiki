@@ -561,3 +561,22 @@ ConstraintLayout {
     )
 }
 ```
+
+
+
+# Get Element Height
+
+```kotlin
+val dencity: Density = LocalDensity.current
+
+var columnHeightPx: Float by remember { mutableStateOf(0F) }
+var columnHeightDp: Dp by remember { mutableStateOf(0.dp) }
+
+Box(
+    modifier = Modifier
+        .onGloballyPositioned { layoutCoordinates ->
+            columnHeightPx = layoutCoordinates.size.height.toFloat()
+            columnHeightDp = with(dencity) { layoutCoordinates.size.height.toDp() }
+        }
+)
+```
