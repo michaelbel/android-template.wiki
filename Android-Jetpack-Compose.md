@@ -565,6 +565,18 @@ ConstraintLayout {
 
 
 
+# AndroidView
+
+```kotlin
+AndroidView(
+    factory = { context ->
+        View(context)
+    },
+    modifier = Modifier
+```
+
+
+
 # Get Element Height
 
 ```kotlin
