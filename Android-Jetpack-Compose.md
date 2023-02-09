@@ -573,6 +573,7 @@ AndroidView(
         View(context)
     },
     modifier = Modifier
+)
 ```
 
 
