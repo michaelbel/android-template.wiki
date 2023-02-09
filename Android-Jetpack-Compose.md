@@ -28,6 +28,7 @@ Modifier
     .width(0.dp)
     .height(0.dp)
     .wrapContentHeight()
+    .pointerInput(Unit) { detectTapGestures { offset -> } }
 ```
 
 
