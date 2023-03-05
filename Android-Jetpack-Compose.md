@@ -185,6 +185,7 @@ var titleText: String by remember { mutableStateOf("") }
 val focusManager: FocusManager = LocalFocusManager.current
 val focusRequester: FocusRequester = remember { FocusRequester() }
 val keyboardController: SoftwareKeyboardController? = LocalSoftwareKeyboardController.current
+var passwordVisible: Boolean by rememberSaveable { mutableStateOf(false) }
 
 TextField(
     value = titleText,
@@ -198,6 +199,25 @@ TextField(
             text = stringResource(R.string.label)
         )
     },
+    trailingIcon = {
+        AnimatedVisibility(
+            visible = password.isNotEmpty(),
+            enter = fadeIn(),
+            exit = fadeOut()
+        ) {
+            IconButton(
+                onClick = {
+                    passwordVisible = !passwordVisible
+                }
+            ) {
+                Icon(
+                    imageVector = if (passwordVisible) MoviesIcons.Visibility else MoviesIcons.VisibilityOff,
+                    contentDescription = null
+                )
+            }
+        }
+    },
+    visualTransformation = if (passwordVisible) VisualTransformation.None else PasswordVisualTransformation(),
     keyboardOptions = KeyboardOptions(
         keyboardType = KeyboardType.Text,
         imeAction = ImeAction.Next
