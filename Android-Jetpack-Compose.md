@@ -171,7 +171,7 @@ Text(
     fontFamily = FontFamily.Serif,
     textAlign = TextAlign.Center,
     overflow = TextOverflow.Ellipsis,
-    maxLines = 3,
+    maxLines = 1,
     style = MaterialTheme.typography.titleLarge
 )
 ```
