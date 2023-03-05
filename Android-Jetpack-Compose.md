@@ -507,7 +507,7 @@ ConstraintLayout {
                 start.linkTo(parent.start, 8.dp)
                 top.linkTo(parent.top)
                 end.linkTo(parent.end, 8.dp)
-                bottom.lintTo(parent.bottom)
+                bottom.linkTo(parent.bottom)
             }
     ) {
         Text(
