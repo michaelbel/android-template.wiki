@@ -301,7 +301,14 @@ AsyncImage(
         .crossfade(true)
         .build(),
     contentDescription = null,
-    modifier = Modifier,
+    modifier = Modifier
+        .size(24.dp)
+        .clip(CircleShape)
+        .border(
+            width = 1.dp,
+            color = MaterialTheme.colorScheme.onPrimaryContainer,
+            shape = CircleShape
+        ),
     onState = { state -> },
     contentScale = ContentScale.Crop
 )
