@@ -422,6 +422,18 @@ Slider(
 
 
 
+# CircularProgressIndicator
+
+```kotlin
+CircularProgressIndicator(
+    modifier = Modifier,
+    color = MaterialTheme.colorScheme.primary,
+    strokeWidth = 1.dp
+)
+```
+
+
+
 # Divider
 
 ```kotlin
