@@ -126,6 +126,28 @@ val taskStackBuilder = TaskStackBuilder.create(context)
 taskStackBuilder.startActivities()
 ```
 
+**OnBackPressedDispatcher**  
+```kotlin
+class MyFragment: Fragment() {
+  
+    override fun onAttach(context: Context) {
+        super.onAttach(context)
+    
+        val callback = object: OnBackPressedCallback(
+            true // default to enabled
+        ) {
+              override fun handleOnBackPressed() {
+                  showAreYouSureDialog()
+              }
+          }
+        requireActivity().onBackPressedDispatcher.addCallback(
+            this, // LifecycleOwner
+            callback
+        )
+    }
+}
+```
+
 
 
 # Service
