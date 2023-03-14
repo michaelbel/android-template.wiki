@@ -187,6 +187,10 @@ Queue<String> queue = new ArrayDeque<>();
 ArrayDeque<String> array = new ArrayDeque<>();
 PriorityQueue<String> queue = new PriorityQueue<>();
 ```
+```java
+ArrayDeque.peekFirst() - извлекает первый элемент Deque
+ArrayDeque.pollFirst() - извлекает первый элемент Deque и удаляет его из очереди. Возвращает NULL, если очередь пуста
+```
 
 **Map**  
 Функциональность ассоциативных массивов. Предназначен для созданий структур данных в виде словаря, где каждый элемент имеет определенный ключ и значение. Для поиска объекта по ключу их необходимо сравнивать.
