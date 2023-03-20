@@ -188,8 +188,10 @@ ArrayDeque<String> array = new ArrayDeque<>();
 PriorityQueue<String> queue = new PriorityQueue<>();
 ```
 ```java
-ArrayDeque.peekFirst() - извлекает первый элемент Deque
-ArrayDeque.pollFirst() - извлекает первый элемент Deque и удаляет его из очереди. Возвращает NULL, если очередь пуста
+peekFirst() - извлекает первый элемент
+pollFirst() - извлекает и удаляет первый элемент из очереди. Возвращает NULL, если очередь пуста
+pop() - удаляет элемент из очереди
+peek() - получает элемент из очереди
 ```
 
 **Map**  
