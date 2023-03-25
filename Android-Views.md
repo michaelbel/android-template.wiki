@@ -139,6 +139,9 @@ Spannable – это интерфейс, характеризующий текс
 • использовать setHasFixedSize(), setHasStableIds(), setItemViewCacheSize()  
 • обновлять индикаторы через recyclerView.findViewHolderForAdapterPosition(), а не через DiffUtil  
 
+**AdapterDataObserver**  
+В методе `onItemRangeInserted` отслеживать загрузку списка
+
 ***
 
 [**AdapterDelegates**](https://github.com/sockeqwe/AdapterDelegates)  
