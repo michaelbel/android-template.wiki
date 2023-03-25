@@ -12,6 +12,13 @@ Cовременный декларативный набор инструмент
 
 
 
+## StateFlow
+
+**collectAsStateWithLifecycle()**  
+Предоставляет последнее значение из StateFlow с учетом жизненного цикла. 
+
+
+
 # Modifier
 
 ```kotlin
