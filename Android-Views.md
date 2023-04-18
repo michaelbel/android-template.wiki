@@ -16,70 +16,6 @@ View, которая может отображаться в другом про�
 
 
 
-# View
-
-[Creating a View Class](https://d.android.com/training/custom-views/create-view)  
-[View](https://d.android.com/reference/android/view/View)  
-[ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
-[View Binding](https://d.android.com/topic/libraries/view-binding)  
-[How Android Draws Views](https://d.android.com/guide/topics/ui/how-android-draws)
-
-[Как создать кастомную View?](https://itsobes.ru/AndroidSobes/kak-sozdat-kastomnuiu-view)  
-[Как реализовать метод View.onMeasure()?](https://itsobes.ru/AndroidSobes/kak-realizovat-metod-view-onmeasure)  
-[Как реализовать метод View.onDraw()?](https://itsobes.ru/AndroidSobes/kak-realizovat-metod-view-ondraw)  
-[В чем разница между invalidate() и requestLayout()?](https://itsobes.ru/AndroidSobes/v-chem-raznitsa-mezhdu-invalidate-i-requestlayout)  
-[Как работает метод dispatchTouchEvent()?](https://itsobes.ru/AndroidSobes/kak-rabotaet-metod-dispatchtouchevent)  
-[Для чего нужен метод onInterceptTouchEvent()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-onintercepttouchevent)  
-[Для чего нужен метод View.forceLayout()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-view-forcelayout)  
-[Назовите основные MotionEvent Actions](https://itsobes.ru/AndroidSobes/nazovite-osnovnye-motionevent-actions)  
-[Как Touch Event доставляется до таргет-view?](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view)
-
-**Save State**  
-View сохраняет и восстанавливает свое состояние с помощью методов onSaveInstanceState() и onRestoreInstanceState()  
-• чтобы view сохраняло свое состояние при пересоздании activity нужно указать ей id
-
-**onAttachToWindow()**  
-Вызывается, когда view прикрепляется к окну
-
-**onDetachedFromWindow()**  
-Вызывается, когда view открепляется от своего окна
-
-**onMeasure()**  
-Вызывается для определения требований к размеру этого view и всех его дочерних элементов  
-• `EXACTLY` - родитель определил и передал точный размер view. View будет иметь этот размер независимо от того, какого размера view хочет быть  
-• `AT_MOST` - родитель определил и передал верхнюю границу размера view. View может быть любого размера в пределах этой границы  
-• `UNSPECIFIED` - у родителя нет предпочтений к размеру view, размер может быть произвольным. Иногда это значение используется лэйаутом при первом проходе для определения желаемых размеров каждой из view. После чего measure() вызывается еще раз, но уже с другим режимом
-
-**onLayout()**  
-Вызывается, когда view должно назначить размер и позицию всем своим дочерним элементам
-
-**requestLayout()**  
-Следует вызвать, когда изменилось что-то, что сделало макет view недейстивтельным. Необходимо вызывать реализацию суперкласса
-
-**onDraw()**  
-Вызывается, когда view должен отрисовать свое содержимое
-
-**invalidate()**  
-Вызывает перерисовку view. Результат вызова этого метода – асинхронный вызов `onDraw()`. Используется, когда нужно перерисовать view без изменения размеров, например, когда изменяется background color. Должен быть вызван из UI thread, для других потоков: postInvalidate()
-
-**forceLayout()**  
-Аналогичен requestLayout() для каждого дочернего элемента, но без прохоида вверх по иерархии view. Исключает угрозу бесконечной рекурсии
-
-
-
-# ViewGroup
-
-[**ViewGroup**](https://d.android.com/reference/android/view/ViewGroup)  
-View, которая может содержать дочерние view. Базовый класс для контейнеров FrameLayout, LinearLayout и других
-
-**onInterceptTouchEvent()**  
-Позволяет перехватить ивент во ViewGroup и не отправлять его вниз по иерархии в таргет-view
-
-**dispatchTouchEvent()**  
-Этот метод помогает доставить объект MotionEvent до View, которой он предназначен
-
-
-
 # TextView
 
 [**PrecomputedText**](https://d.android.com/reference/android/text/PrecomputedText)  
@@ -191,3 +127,94 @@ ViewGroup, которая позволяет гибко размещать и и
 
 [**CoordinatorLayout**](https://d.android.com/reference/androidx/coordinatorlayout/widget/CoordinatorLayout)  
 Сверхмощный FrameLayout. Предназначен для взаимодействия дочерних виджетов между собой, например: drawer layout, floatingactionbutton
+
+
+
+# View
+
+[Creating a View Class](https://d.android.com/training/custom-views/create-view)  
+[View](https://d.android.com/reference/android/view/View)  
+[ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
+[View Binding](https://d.android.com/topic/libraries/view-binding)  
+[How Android Draws Views](https://d.android.com/guide/topics/ui/how-android-draws)
+
+[Как создать кастомную View?](https://itsobes.ru/AndroidSobes/kak-sozdat-kastomnuiu-view)  
+[Как реализовать метод View.onMeasure()?](https://itsobes.ru/AndroidSobes/kak-realizovat-metod-view-onmeasure)  
+[Как реализовать метод View.onDraw()?](https://itsobes.ru/AndroidSobes/kak-realizovat-metod-view-ondraw)  
+[В чем разница между invalidate() и requestLayout()?](https://itsobes.ru/AndroidSobes/v-chem-raznitsa-mezhdu-invalidate-i-requestlayout)  
+[Как работает метод dispatchTouchEvent()?](https://itsobes.ru/AndroidSobes/kak-rabotaet-metod-dispatchtouchevent)  
+[Для чего нужен метод onInterceptTouchEvent()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-onintercepttouchevent)  
+[Для чего нужен метод View.forceLayout()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-view-forcelayout)  
+[Назовите основные MotionEvent Actions](https://itsobes.ru/AndroidSobes/nazovite-osnovnye-motionevent-actions)  
+[Как Touch Event доставляется до таргет-view?](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view)
+
+**Save State**  
+View сохраняет и восстанавливает свое состояние с помощью методов onSaveInstanceState() и onRestoreInstanceState()  
+• чтобы view сохраняло свое состояние при пересоздании activity нужно указать ей id
+
+**onAttachToWindow()**  
+Вызывается, когда view прикрепляется к окну
+
+**onDetachedFromWindow()**  
+Вызывается, когда view открепляется от своего окна
+
+**onMeasure()**  
+Вызывается для определения требований к размеру этого view и всех его дочерних элементов  
+• `EXACTLY` - родитель определил и передал точный размер view. View будет иметь этот размер независимо от того, какого размера view хочет быть  
+• `AT_MOST` - родитель определил и передал верхнюю границу размера view. View может быть любого размера в пределах этой границы  
+• `UNSPECIFIED` - у родителя нет предпочтений к размеру view, размер может быть произвольным. Иногда это значение используется лэйаутом при первом проходе для определения желаемых размеров каждой из view. После чего measure() вызывается еще раз, но уже с другим режимом
+
+**onLayout()**  
+Вызывается, когда view должно назначить размер и позицию всем своим дочерним элементам
+
+**requestLayout()**  
+Следует вызвать, когда изменилось что-то, что сделало макет view недейстивтельным. Необходимо вызывать реализацию суперкласса
+
+**onDraw()**  
+Вызывается, когда view должен отрисовать свое содержимое
+
+**invalidate()**  
+Вызывает перерисовку view. Результат вызова этого метода – асинхронный вызов `onDraw()`. Используется, когда нужно перерисовать view без изменения размеров, например, когда изменяется background color. Должен быть вызван из UI thread, для других потоков: postInvalidate()
+
+**forceLayout()**  
+Аналогичен requestLayout() для каждого дочернего элемента, но без прохоида вверх по иерархии view. Исключает угрозу бесконечной рекурсии
+
+
+
+# ViewGroup
+
+[**ViewGroup**](https://d.android.com/reference/android/view/ViewGroup)  
+View, которая может содержать дочерние view. Базовый класс для контейнеров FrameLayout, LinearLayout и других
+
+**onInterceptTouchEvent()**  
+Позволяет перехватить ивент во ViewGroup и не отправлять его вниз по иерархии в таргет-view
+
+**dispatchTouchEvent()**  
+Этот метод помогает доставить объект MotionEvent до View, которой он предназначен
+
+
+
+# ViewPager2
+
+**Передать currentItem как аргумент фрагменту**  
+```kotlin
+class PagerViewModel @AssistedInject constructor(
+    @Assisted private val savedStateHandle: SavedStateHandle
+): ViewModel() {
+    val tabLiveData: LiveData<Int> = savedStateHandle.getLiveData<Int>("tab")
+}
+
+override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+    super.onViewCreated(view, savedInstanceState)
+    viewModel.tabLiveData.observe(viewLifecycleOwner) { tab ->
+        view.post { binding.viewPager.setCurrentItem(tab, false) }
+    }
+}
+
+companion object {
+    fun create(tab: Int) = PagerFragment().apply {
+        arguments = bundleOf("tab" to tab)
+    }
+}
+
+```
