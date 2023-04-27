@@ -1012,13 +1012,28 @@ val compareTo: Boolean = counter1 > counter2
 
 # Context Receivers
 
-Обеспечивают поддержку нескольких получателей, вместо одного для extension functions
+Контекстные приемники. С помощью приемников контекста мы можем добавить один или несколько контекстов в наши функции или методы. Это обеспечивает функциональность объявленного контекста в нашей функции, как если бы в этой функции было еще одно this. Затем мы можем вызывать методы этого контекста, как будто наша функция является частью объекта
 
 ```kotlin
-fun Float.dp(view: View) = this * view.resources.displayMetrics.dencity
+class PrintingScope(
+    val separator: String = "________________"
+)
 
-context(View)
-fun Float.dp() = this * resources.displayMetrics.dencity
+context(PrintingScope)
+fun <K, V> Map<K, V>.customPrint() {
+    forEach { (k, v) ->
+        println("K: $k")
+        println("V: $v")
+        println(separator)
+    }
+}
+
+val mapping = mapOf("a" to 1, "b" to 2, "c" to 3)
+val scope = PrintingScope()
+
+with(scope) {
+    mapping.customPrint()
+}
 ```
 
 
