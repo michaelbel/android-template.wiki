@@ -136,7 +136,7 @@ ViewGroup, которая позволяет гибко размещать и и
 [View](https://d.android.com/reference/android/view/View)  
 [ViewGroup](https://d.android.com/reference/android/view/ViewGroup)  
 [View Binding](https://d.android.com/topic/libraries/view-binding)  
-[How Android Draws Views](https://d.android.com/guide/topics/ui/how-android-draws)
+[How Android Draws Views](https://d.android.com/guide/topics/ui/how-android-draws)  
 
 [Как создать кастомную View?](https://itsobes.ru/AndroidSobes/kak-sozdat-kastomnuiu-view)  
 [Как реализовать метод View.onMeasure()?](https://itsobes.ru/AndroidSobes/kak-realizovat-metod-view-onmeasure)  
@@ -146,7 +146,9 @@ ViewGroup, которая позволяет гибко размещать и и
 [Для чего нужен метод onInterceptTouchEvent()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-onintercepttouchevent)  
 [Для чего нужен метод View.forceLayout()?](https://itsobes.ru/AndroidSobes/dlia-chego-nuzhen-metod-view-forcelayout)  
 [Назовите основные MotionEvent Actions](https://itsobes.ru/AndroidSobes/nazovite-osnovnye-motionevent-actions)  
-[Как Touch Event доставляется до таргет-view?](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view)
+[Как Touch Event доставляется до таргет-view?](https://itsobes.ru/AndroidSobes/kak-touch-event-dostavliaetsia-do-target-view)  
+
+[CustomView Android. Кольцевая диаграмма для отображения статистики](https://habr.com/ru/articles/730924)
 
 **Save State**  
 View сохраняет и восстанавливает свое состояние с помощью методов onSaveInstanceState() и onRestoreInstanceState()  
