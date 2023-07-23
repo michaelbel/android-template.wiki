@@ -605,6 +605,15 @@ val people: Sequence<String> = sequence {
 
 ```kotlin
 value class Duration private constructor(val millis: Long) {
+
+    constructor(millis: Int): this(millis.toLong()) {
+        check(millis != 0)
+    }
+
+    init {
+        check(millis != 0L)
+    }
+
     companion object {
         fun millis(millis: Long): Duration = Duration(millis)
         fun seconds(seconds: Long): Duration = Duration(seconds * 1000)
