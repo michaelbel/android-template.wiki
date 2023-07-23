@@ -727,7 +727,7 @@ enum class Day {
 }
 
 enum class Day(val value: Int) {
-    MONDAY(1), TUESDAY(2), WEDNESDAY(3), THURSDAY(4), FRIDAY(5), SATURDAY(6), SUNDAY(7)
+    MONDAY(1), TUESDAY(2), WEDNESDAY(3), THURSDAY(4), FRIDAY(5), SATURDAY(6), SUNDAY(7);
 
     fun getDuration(day: Day): Int {
         return value - day.value;
@@ -735,8 +735,10 @@ enum class Day(val value: Int) {
 }
 
 val day: Day = Day.FRIDAY
-println(day.name)    // FRIDAY. Возвращает название константы в виде строки
+println(day.name) // FRIDAY. Возвращает название константы в виде строки
 println(day.ordinal) // 4. Возвращает порядковый номер константы
+println(Day.values().map(Day::name)) // [MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY]
+println(Day.entries) // [MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY]
 ```
 
 
