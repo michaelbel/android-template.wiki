@@ -1,4 +1,4 @@
-[Material Design Colors](https://materialdesignicons.com)  
+[Material Design Icons](https://materialdesignicons.com)  
 [Name that Color](https://chir.ag/projects/name-that-color)  
 [IconKitcher: App Icon Generator](https://icon.kitchen)  
 [HEX Colors](https://github.com/michaelbel/android-app-template/blob/master/config/hexcolors.md)  
