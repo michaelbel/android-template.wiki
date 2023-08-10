@@ -143,6 +143,9 @@ class MyFragment: Fragment() {
 }
 ```
 
+**taskAffinity**  
+
+
 
 
 # Service
