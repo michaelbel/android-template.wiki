@@ -155,9 +155,14 @@ println(field.declaringClass)
 [**Detekt**](https://github.com/detekt/detekt)  
 Статический анализатор кода для Kotlin
 
+**Запустить проверку**  
 ```shell
-./gradlew detekt // запустить
-./gradlew DetektGenerateConfig // сгенерировать файл конфигурации
+./gradlew detekt
+```
+
+**Сгенерировать файл конфигурации**  
+```shell
+./gradlew DetektGenerateConfig
 ```
 
 
