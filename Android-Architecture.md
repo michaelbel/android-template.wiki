@@ -162,7 +162,7 @@ println(field.declaringClass)
 
 **Сгенерировать файл конфигурации**  
 ```shell
-./gradlew DetektGenerateConfig
+./gradlew detektGenerateConfig
 ```
 
 
