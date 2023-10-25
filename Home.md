@@ -29,3 +29,6 @@
 [Medium Android Developers](https://medium.com/androiddevelopers)  
 [Medium Google Developer Experts](https://medium.com/google-developer-experts)  
 [Proandroiddev by Droidcon](https://proandroiddev.com)
+
+## Алгоритмы
+[Академия Яндекса. Основы алгоритмов](https://academy.yandex.ru/handbook/algorithms)
