@@ -2,7 +2,8 @@
 [Name that Color](https://chir.ag/projects/name-that-color)  
 [IconKitcher: App Icon Generator](https://icon.kitchen)  
 [HEX Colors](https://github.com/michaelbel/android-app-template/blob/master/config/hexcolors.md)  
-[Material Icons](https://fonts.google.com/icons)
+[Material Icons](https://fonts.google.com/icons)  
+[Material2 Color System](https://m2.material.io/design/color/the-color-system.html)
 
 **Bitmap**  
 Растровое цифровое изображение, состоящее из матрицы точек. Каждая точка соответствует отдельному пикселю на дисплее. Каждой точке может быть присвоен цвет
