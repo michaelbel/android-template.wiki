@@ -4,7 +4,8 @@
 [HEX Colors](https://github.com/michaelbel/android-app-template/blob/master/config/hexcolors.md)  
 [Material Icons](https://fonts.google.com/icons)  
 [Material2 Color System](https://m2.material.io/design/color/the-color-system.html)  
-[Converter PNG to SVG](https://svgconverter.com/png-to-svg)
+[Converter PNG to SVG](https://svgconverter.com/png-to-svg)  
+[Name than Color](https://chir.ag/projects/name-that-color/#FF1744)
 
 **Bitmap**  
 Растровое цифровое изображение, состоящее из матрицы точек. Каждая точка соответствует отдельному пикселю на дисплее. Каждой точке может быть присвоен цвет
