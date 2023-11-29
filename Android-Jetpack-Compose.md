@@ -529,7 +529,7 @@ if (confirmDialog.value) {
         ) {
             Text(
                 text = stringResource(R.string.text),
-                modifier = Modifier.padding(16.dp),    
+                modifier = Modifier.padding(16.dp)
             )
 
             Row(
