@@ -183,7 +183,7 @@ Text(
 )
 ```
 
-Текст фиксированной высоты + gravity center_vertical
+**Текст фиксированной высоты + gravity center_vertical**
 ```kotlin
 Text(
     text = "Text",
