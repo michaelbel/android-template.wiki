@@ -515,6 +515,47 @@ AlertDialog(
     )
 )
 ```
+```kotlin
+val confirmDialog: MutableState<Boolean> = remember { mutableStateOf(false) }
+
+if (confirmDialog.value) {
+    AlertDialog(
+        onDismissRequest = {
+            confirmDialog.value = false
+        },
+    ) {
+        Column(
+            modifier = Modifier.background(MaterialTheme.colorScheme.dialogBackground)
+        ) {
+            Text(
+                text = stringResource(R.string.text),
+                modifier = Modifier.padding(16.dp),    
+            )
+
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(end = 16.dp),
+                horizontalArrangement = Arrangement.End
+            ) {
+                TextButton(
+                    onClick = {
+                        confirmDialog.value = false
+                    },
+                    textRes = R.string.button_positive
+                )
+
+                MainTextButton(
+                    onClick = {
+                        confirmDialog.value = false
+                    },
+                    textRes = R.string.button_negative
+                )
+            }
+        }
+    }
+}
+```
 
 
 
