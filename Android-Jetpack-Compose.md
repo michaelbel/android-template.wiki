@@ -183,6 +183,21 @@ Text(
 )
 ```
 
+Текст фиксированной высоты + gravity center_vertical
+```kotlin
+Text(
+    text = "Text",
+    modifier = Modifier
+        .constrainAs(anyText) {
+            width = Dimension.wrapContent
+            height = Dimension.value(48.dp)
+            start.linkTo(parent.start)
+            top.linkTo(parent.top)
+        }
+        .wrapContentHeight(Alignment.CenterVertically)
+)
+```
+
 
 
 # TextField
