@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 [SDK Platform release notes](https://d.android.com/studio/releases/platforms)
 
 ### [Android 13 Tiramisu (API Level 33)](https://d.android.com/about/versions/13/features)
