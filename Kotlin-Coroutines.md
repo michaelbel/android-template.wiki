@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 [Kotlin coroutines on Android](https://developer.android.com/kotlin/coroutines)  
 [Flows on Android](https://developer.android.com/kotlin/flow)  
 [Use Kotlin coroutines with Architecture components](https://developer.android.com/topic/libraries/architecture/coroutines)  
