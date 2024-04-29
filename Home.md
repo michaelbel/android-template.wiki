@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ! ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
 [Android for Developers](https://d.android.com)  
 [Core App Quality Checklist](https://d.android.com/quality)  
 [AndroidX Release Notes](https://d.android.com/jetpack/androidx/versions/all-channel)  
