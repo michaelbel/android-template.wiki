@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 [Собеседование по Java — типы данных, переменные, операторы, циклы, массивы (вопросы и ответы)](https://javastudy.ru/interview/basics-types-operators-arrays)  
 [Собеседование по Java — ООП (вопросы и ответы). Часть 1](https://javastudy.ru/interview/java-oop)  
 [Собеседование по Java — ООП (вопросы и ответы). Часть 2](https://javastudy.ru/interview/java-oop2)  
