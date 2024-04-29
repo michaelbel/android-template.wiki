@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 **Kotlin features, которых нет в Java**  
 • Null safety  
 • Extension functions  
