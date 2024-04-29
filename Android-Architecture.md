@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ! ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
 [Guide to app architecture](https://d.android.com/jetpack/guide)  
 
 [Как собирается Android-приложение?](https://itsobes.ru/AndroidSobes/kak-sobiraetsia-android-prilozhenie)  
