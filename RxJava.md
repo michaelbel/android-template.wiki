@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 [RxJava: Reactive Extensions for the JVM](https://github.com/ReactiveX/RxJava)
 
 RxJava - базука с большой огневой мощью. Обычно не используется и половины ее возможностей. RxJava - это реактивное программирование и backpressure
