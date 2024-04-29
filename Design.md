@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> ВНИМАНИЕ!  
+> ЭТОТ РАЗДЕЛ БОЛЬШЕ НЕ ПОДДЕРЖИВАЕТСЯ!  
+> РОАДМАП ПЕРЕЕХАЛ В [NOTION](https://michaelbel.notion.site/ANDROID-CAREER-689a0c8ce744419f8f53446e5e68e8f1)
+
+
+
 [Material Design Icons](https://materialdesignicons.com)  
 [Name that Color](https://chir.ag/projects/name-that-color)  
 [IconKitcher: App Icon Generator](https://icon.kitchen)  
